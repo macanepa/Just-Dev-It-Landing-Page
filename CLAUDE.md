@@ -5,7 +5,7 @@
   Joaquín Espíldora (CEO) y Matías Cánepa (CTO), basada en Santiago.
 - Servicios: Context Core (capa de contexto para IA con servidores MCP), automatización RPA,
   data engineering, IA aplicada, web scraping a escala e integración de sistemas (ERP/CRM).
-  No se ofrece desarrollo web ni e-commerce (no se venden desde abril de 2025).
+  No se ofrece desarrollo web ni e-commerce.
 - Verticales objetivo: energías renovables, legal (LegalTech), minería, financiero
   (fondos, AGFs, fintech) y PropTech.
 - Producto propio: Data Inmobiliaria (datainmobiliaria.cl). Su cifra pública es la del mensaje de
@@ -23,9 +23,9 @@ Data Inmobiliaria se movieron a carpetas hermanas (fuera de este repo):
 - `../datainmobiliaria.analytics/` — todo Data Inmobiliaria (monetización, monitoreo, análisis).
 
 ## Objetivo actual del repositorio
-Desde el 10-12-2026 el SEO, la calidad y la velocidad del sitio los lleva Claude por delegación de
-Joaquín. Estado vigente y pendientes: `../Just-Dev-It-Landing-docs/estado_seo.md` y el último
-`analisis_gsc_*.md`. Lo de abajo es el diagnóstico de junio, como antecedente.
+Estado vigente y pendientes: `../Just-Dev-It-Landing-docs/estado_seo.md` y el último
+`analisis_gsc_*.md` (carpeta hermana, fuera del repo). Lo de abajo es el diagnóstico de junio,
+como antecedente.
 
 Actualización integral de marketing digital / SEO. La especificación completa con la
 auditoría y los entregables está en `../Just-Dev-It-Landing-docs/seo_spec_di_jdi.md` (Parte 2 = este
@@ -116,8 +116,6 @@ repo público — no committear datos sensibles).
   tráfico), nombres de clientes no mencionables ni referencias a documentos internos.
 
 ## Medición
-- Search Console por API: SA `search-console-lectura` (Bitwarden, nombre lógico) y
-  `../Just-Dev-It-Landing-tools/gsc_semanal.py` con `jdi con-credenciales`. Sin la SA, los
-  exports se bajan desde la interfaz.
-- Lighthouse: `../Just-Dev-It-Landing-tools/lighthouse_wsl.sh` (Node y Chromium de WSL).
-- Bing Webmaster: `BING_WEBMASTER_API_KEY` del `.env`; al 10-12-2026 Bing indexaba 1 de 21 URLs.
+- Search Console, Bing y Lighthouse: scripts en `../Just-Dev-It-Landing-tools/`
+  (`gsc_semanal.py`, `lighthouse_wsl.sh`); cómo se corren y con qué credencial, en
+  `../Just-Dev-It-Landing-docs/estado_seo.md`.
