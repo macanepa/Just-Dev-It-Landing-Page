@@ -5,6 +5,134 @@
 
 const translations = {
   es: {
+    // home5:inicio (lo escribe _src/home/construir_home.py)
+    home5: {
+      "skip": "Saltar al contenido",
+      "nav": {
+        "work": "Proyectos",
+        "ctaMobile": "Cotizar"
+      },
+      "hero": {
+        "pillTag": "Nuevo",
+        "lead": "Construimos software a medida y la capa de contexto que conecta la IA con los datos de tu empresa. <strong>Trabajas directo con quienes lo programan.</strong>",
+        "ctaSecondary": "Conoce Context Core"
+      },
+      "console": {
+        "bar": "Claude · conectado a tu Context Core",
+        "q": "¿Qué contratos con proveedores vencen este trimestre y quién es el responsable de cada uno?",
+        "t1": "Consultando el ERP",
+        "t1s": "proveedores",
+        "t2": "Leyendo contratos en Drive",
+        "t2s": "cláusulas",
+        "t3": "Cruzando con el CRM",
+        "t3s": "responsables",
+        "a": "Encontré los contratos que vencen este trimestre. Te los dejo con su responsable y la cláusula de renovación de cada uno.",
+        "c1": "[1] Contrato marco de proveedores",
+        "c2": "[2] ERP · maestro de proveedores",
+        "foot": "Solo lectura, con los permisos que cada persona ya tiene"
+      },
+      "trust": "Han confiado en nosotros",
+      "services": {
+        "kicker": "Qué hacemos",
+        "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
+        "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
+        "ccTag": "Servicio insignia",
+        "ccBody": "La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.",
+        "ccLink": "Ver Context Core",
+        "swTitle": "Software a medida",
+        "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
+        "more": "Ver más",
+        "deTitle": "Ingeniería de datos",
+        "deBody": "Unificamos fuentes dispersas en una base consultable: pipelines, data warehouse y reportería.",
+        "rpa1": "Descarga el reporte del portal",
+        "rpa2": "Valida los datos",
+        "rpa3": "Carga en el sistema",
+        "rpaTitle": "Automatización RPA",
+        "rpaBody": "Robots que hacen el trabajo manual repetitivo: portales, reportería y documentos.",
+        "agQ": "¿Cómo cerró el mes la sociedad 2?",
+        "agA": "Te lo resumo con las cifras del cierre <i>[fuente: ERP]</i>",
+        "agTitle": "Agentes de IA",
+        "agBody": "Asistentes que responden con los datos de tu empresa, de solo lectura y citando la fuente.",
+        "iaF1": "Tipo: contrato",
+        "iaF2": "Vence: marzo",
+        "iaF3": "Riesgo: bajo",
+        "iaTitle": "IA aplicada",
+        "iaBody": "Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos a escala."
+      },
+      "di": {
+        "kicker": "Producto propio",
+        "title": "Data Inmobiliaria, <span class=\"grad\">la prueba en producción</span>",
+        "sub": "Nuestra plataforma de datos del mercado inmobiliario chileno, con conector de IA para Claude y ChatGPT. La diseñamos, la construimos y la operamos: es lo mismo que hacemos para tu empresa.",
+        "sideBar": "Conector de IA",
+        "chip": "Pregúntale en palabras simples",
+        "s1": "Roles del SII",
+        "s2": "Comunas",
+        "s3": "Compraventas",
+        "s4": "Datos oficiales",
+        "cta": "Visitar Data Inmobiliaria",
+        "case": "Ver el caso técnico",
+        "press": "Citada en la prensa"
+      },
+      "data": {
+        "kicker": "Datos que dominamos",
+        "title": "Fuentes públicas de Chile, <span class=\"grad\">ya trabajadas a escala</span>",
+        "sub": "Las extraemos, las consolidamos y las dejamos consultables. Si tu negocio depende de alguna, partimos con ventaja.",
+        "d1t": "Mercado financiero (CMF)",
+        "d1": "Carteras de compañías de seguros y fondos: renta fija, acciones, fondos mutuos y derivados, con historia diaria.",
+        "d2t": "Propiedades e inmobiliario",
+        "d2": "Avalúos, contribuciones, inscripciones y compraventas de los Conservadores, geolocalizados por comuna y predio.",
+        "d3t": "Diario Oficial",
+        "d3": "Sociedades, leyes, concesiones, información judicial y derechos de agua, estructurados y consultables.",
+        "d4t": "Compras públicas",
+        "d4": "Licitaciones y adquisiciones del Estado: organismos, montos, estados y adjudicaciones.",
+        "d5t": "Energía y operación",
+        "d5": "Costos marginales y generación del Coordinador Eléctrico Nacional, cruzados con la operación de las centrales.",
+        "d6t": "Tus propias fuentes",
+        "d6": "Tu ERP, tu CRM o una fuente pública que nadie ha ordenado: armamos el pipeline y lo dejamos en tu data warehouse."
+      },
+      "how": {
+        "kicker": "Cómo trabajamos",
+        "title": "Alcance cerrado, <span class=\"grad\">entregas que se usan</span>",
+        "sub": "Propuesta a medida con alcance, precio y plazo cerrados. Trabajamos por etapas, con entregas incrementales.",
+        "cta": "Conversemos tu caso",
+        "s1t": "Diagnóstico",
+        "s1": "Partimos por entender el proceso, los datos y a las personas que los usan. Ahí se define qué se automatiza primero.",
+        "s2t": "Propuesta cerrada",
+        "s2": "Alcance, precio y plazo por escrito antes de empezar. Sin horas abiertas ni sorpresas a fin de mes.",
+        "s3t": "Construcción por etapas",
+        "s3": "Entregas incrementales que tu equipo puede usar en cada etapa, sin esperar al final del proyecto.",
+        "s4t": "Traspaso y operación",
+        "s4": "Documentación, código de propiedad de tu empresa y acompañamiento después de la entrega."
+      },
+      "work": {
+        "kicker": "Proyectos",
+        "title": "Más de 20 proyectos <span class=\"grad\">en industrias exigentes</span>",
+        "sub": "Trabajamos donde el dato es crítico y el error se paga caro. Cada industria tiene su página con casos y preguntas frecuentes.",
+        "i1tag": "Energía",
+        "i1": "Energía renovable",
+        "i1d": "Reportería al Coordinador Eléctrico Nacional, medición y costos marginales para generadoras.",
+        "see": "Ver industria",
+        "i2": "Legal y cobranza",
+        "i2d": "Automatización del Poder Judicial y del back-office legal: carga de causas y validación por RUT.",
+        "i3tag": "Minería",
+        "i3": "Minería",
+        "i3d": "Datos de faena, automatización de reportes e integración de sistemas operativos.",
+        "i4tag": "Finanzas",
+        "i4": "Finanzas y fondos",
+        "i4d": "Consolidación multi-sociedad, monitoreo de carteras y backtesting con datos reales.",
+        "more": "También construimos:",
+        "m1": "Integración ERP y CRM",
+        "m2": "Infraestructura cloud",
+        "m3": "Flujos de IA empresariales",
+        "m4": "Encriptado zero-knowledge",
+        "m5": "Apps financieras"
+      },
+      "team": {
+        "title": "Hablas con <span class=\"grad\">quienes lo construyen</span>",
+        "sub": "Just Dev It SpA nació en 2023 en Santiago. Sin capas de ventas ni intermediarios: cada proyecto lo llevamos nosotros."
+      }
+    },
+    // home5:fin
     // Meta tags y SEO - ESPAÑOL (Chile/LATAM)
     meta: {
       title: "Consultora de software, datos e IA en Chile | Just Dev It",
@@ -253,9 +381,9 @@ const translations = {
         s2Number: "+20",
         s2Label: "Proyectos ejecutados"
       },
-      title: "<span class=\"gradient-text\">Cotiza</span> Tu Proyecto",
+      title: "<span class=\"grad\">Cotiza</span> tu proyecto",
       subtitle: "Propuesta a medida con alcance, precio y plazo cerrados. Trabajamos por etapas, con entregas incrementales.",
-      location: "Las Condes, Santiago, Chile | Respuesta inmediata",
+      location: "Las Condes, Santiago, Chile",
 
       formCard: {
         title: "Envíanos un Mensaje",
@@ -263,13 +391,13 @@ const translations = {
       },
 
       calendarCard: {
-        title: "Agenda una Reunión",
+        title: "Agenda una reunión",
         description: "Reserva directamente una videollamada de 45 minutos con nuestro equipo. Sin compromiso.",
         feature1: "Videollamada de 45 minutos",
         feature2: "Hablamos de tu proyecto en detalle",
         feature3: "Recibes una propuesta personalizada",
         feature4: "Sin compromiso ni costos",
-        cta: "Agendar Reunión",
+        cta: "Agendar reunión",
         note: "Selecciona el horario que mejor te acomode"
       },
 
@@ -280,17 +408,22 @@ const translations = {
       },
 
       form: {
-        nameLabel: "Nombre",
+        nameLabel: "Nombre y apellido",
+        companyLabel: "Empresa (opcional)",
+        companyPlaceholder: "Nombre de tu empresa",
         namePlaceholder: "Tu nombre",
         lastnameLabel: "Apellido",
         lastnamePlaceholder: "Tu apellido",
         emailLabel: "Email",
         emailPlaceholder: "tu@email.com",
-        phoneLabel: "Teléfono",
+        phoneLabel: "Teléfono (opcional)",
         phonePlaceholder: "+56 9 1234 5678",
         messageLabel: "Mensaje",
         messagePlaceholder: "Cuéntanos sobre tu proyecto...",
-        submitButton: "Enviar Mensaje",
+        submitButton: "Enviar mensaje",
+        note: "Solo usamos estos datos para responderte.",
+        successTitle: "Recibimos tu mensaje",
+        successBody: "Te escribimos al correo que dejaste. Si quieres adelantar la conversación, agenda una reunión.",
         messages: {
           nameError: "El nombre debe tener al menos 2 caracteres",
           emailError: "Por favor ingresa un email válido",
@@ -513,6 +646,134 @@ const translations = {
   },
 
   en: {
+    // home5:inicio (lo escribe _src/home/construir_home.py)
+    home5: {
+      "skip": "Skip to content",
+      "nav": {
+        "work": "Projects",
+        "ctaMobile": "Get a quote"
+      },
+      "hero": {
+        "pillTag": "New",
+        "lead": "We build custom software and the context layer that connects AI to your company's data. <strong>You work directly with the people who write the code.</strong>",
+        "ctaSecondary": "Discover Context Core"
+      },
+      "console": {
+        "bar": "Claude · connected to your Context Core",
+        "q": "Which supplier contracts expire this quarter, and who owns each one?",
+        "t1": "Querying the ERP",
+        "t1s": "suppliers",
+        "t2": "Reading contracts in Drive",
+        "t2s": "clauses",
+        "t3": "Cross-checking the CRM",
+        "t3s": "owners",
+        "a": "I found the contracts that expire this quarter. Here they are with their owner and the renewal clause of each one.",
+        "c1": "[1] Supplier master agreement",
+        "c2": "[2] ERP · supplier master data",
+        "foot": "Read-only, with the permissions each person already has"
+      },
+      "trust": "Trusted by",
+      "services": {
+        "kicker": "What we do",
+        "title": "Software, data and AI <span class=\"grad\">used every single day</span>",
+        "sub": "We solve concrete operational problems, with fixed scope and timeline. Every piece talks to the systems your company already has.",
+        "ccTag": "Flagship service",
+        "ccBody": "The layer that connects Claude or ChatGPT to your documents, data and processes, with the permissions each person already has. Your team asks in plain words and every answer cites its source.",
+        "ccLink": "See Context Core",
+        "swTitle": "Custom software",
+        "swBody": "Apps, APIs and integrations built for your process, not a generic platform you have to bend.",
+        "more": "Learn more",
+        "deTitle": "Data engineering",
+        "deBody": "We unify scattered sources into one queryable base: pipelines, data warehouse and reporting.",
+        "rpa1": "Downloads the report from the portal",
+        "rpa2": "Validates the data",
+        "rpa3": "Loads it into the system",
+        "rpaTitle": "RPA automation",
+        "rpaBody": "Robots that take over repetitive manual work: portals, reporting and documents.",
+        "agQ": "How did entity 2 close the month?",
+        "agA": "Here is the summary with the closing figures <i>[source: ERP]</i>",
+        "agTitle": "AI agents",
+        "agBody": "Assistants that answer with your company's data, read-only and citing the source.",
+        "iaF1": "Type: contract",
+        "iaF2": "Expires: March",
+        "iaF3": "Risk: low",
+        "iaTitle": "Applied AI",
+        "iaBody": "Language models in real processes: classify, extract and summarize documents at scale."
+      },
+      "di": {
+        "kicker": "Our own product",
+        "title": "Data Inmobiliaria, <span class=\"grad\">proof in production</span>",
+        "sub": "Our Chilean real estate data platform, with an AI connector for Claude and ChatGPT. We designed it, built it and run it: the same thing we do for your company.",
+        "sideBar": "AI connector",
+        "chip": "Ask in plain words",
+        "s1": "SII property records",
+        "s2": "Districts",
+        "s3": "Property sales",
+        "s4": "Official data",
+        "cta": "Visit Data Inmobiliaria",
+        "case": "See the technical case",
+        "press": "Featured in the press"
+      },
+      "data": {
+        "kicker": "Data we master",
+        "title": "Chilean public sources, <span class=\"grad\">already handled at scale</span>",
+        "sub": "We extract them, consolidate them and make them queryable. If your business depends on one of them, we start ahead.",
+        "d1t": "Financial market (CMF)",
+        "d1": "Insurance company and fund portfolios: fixed income, equities, mutual funds and derivatives, with daily history.",
+        "d2t": "Property and real estate",
+        "d2": "Tax appraisals, property taxes, registry deeds and sales, geolocated by district and parcel.",
+        "d3t": "Official Gazette",
+        "d3": "Companies, laws, concessions, judicial records and water rights, structured and queryable.",
+        "d4t": "Public procurement",
+        "d4": "Government tenders and purchases: agencies, amounts, statuses and awards.",
+        "d5t": "Energy and operations",
+        "d5": "Marginal costs and generation from the National Electricity Coordinator, cross-checked with plant operations.",
+        "d6t": "Your own sources",
+        "d6": "Your ERP, your CRM or a public source nobody has organized: we build the pipeline and land it in your data warehouse."
+      },
+      "how": {
+        "kicker": "How we work",
+        "title": "Fixed scope, <span class=\"grad\">deliveries you can use</span>",
+        "sub": "Tailored proposal with fixed scope, price and timeline. We work in stages, with incremental deliveries.",
+        "cta": "Let's talk about your case",
+        "s1t": "Discovery",
+        "s1": "We start by understanding the process, the data and the people who use them. That is where we decide what to automate first.",
+        "s2t": "Fixed proposal",
+        "s2": "Scope, price and timeline in writing before we start. No open-ended hours, no surprises at the end of the month.",
+        "s3t": "Built in stages",
+        "s3": "Incremental deliveries your team can use at every stage, without waiting for the end of the project.",
+        "s4t": "Handover and operation",
+        "s4": "Documentation, code owned by your company and support after delivery."
+      },
+      "work": {
+        "kicker": "Projects",
+        "title": "Over 20 projects <span class=\"grad\">in demanding industries</span>",
+        "sub": "We work where data is critical and mistakes are expensive. Each industry has its own page with cases and FAQs.",
+        "i1tag": "Energy",
+        "i1": "Renewable energy",
+        "i1d": "Reporting to the National Electricity Coordinator, metering and marginal costs for generators.",
+        "see": "See industry",
+        "i2": "Legal and collections",
+        "i2d": "Automation of the Judiciary and legal back office: case filing and validation by tax ID.",
+        "i3tag": "Mining",
+        "i3": "Mining",
+        "i3d": "Site data, report automation and integration of operational systems.",
+        "i4tag": "Finance",
+        "i4": "Finance and funds",
+        "i4d": "Multi-entity consolidation, portfolio monitoring and backtesting with real data.",
+        "more": "We also build:",
+        "m1": "ERP and CRM integration",
+        "m2": "Cloud infrastructure",
+        "m3": "Enterprise AI workflows",
+        "m4": "Zero-knowledge encryption",
+        "m5": "Financial apps"
+      },
+      "team": {
+        "title": "You talk to <span class=\"grad\">the people who build it</span>",
+        "sub": "Just Dev It SpA was founded in 2023 in Santiago. No sales layers or middlemen: we run every project ourselves."
+      }
+    },
+    // home5:fin
     // Meta tags y SEO - ENGLISH (USA/International)
     meta: {
       title: "Software, Data and AI Consultancy in Chile | Just Dev It",
@@ -761,9 +1022,9 @@ const translations = {
         s2Number: "+20",
         s2Label: "Projects delivered"
       },
-      title: "<span class=\"gradient-text\">Quote</span> Your Project",
+      title: "<span class=\"grad\">Quote</span> your project",
       subtitle: "Tailored proposal with fixed scope, price and timeline. We work in stages, with incremental deliveries.",
-      location: "Las Condes, Santiago, Chile | Immediate response",
+      location: "Las Condes, Santiago, Chile",
 
       formCard: {
         title: "Send Us a Message",
@@ -771,13 +1032,13 @@ const translations = {
       },
 
       calendarCard: {
-        title: "Schedule a Meeting",
+        title: "Schedule a meeting",
         description: "Book a 45-minute video call directly with our team. No commitment required.",
         feature1: "45-minute video call",
         feature2: "We discuss your project in detail",
         feature3: "You receive a personalized proposal",
         feature4: "No commitment or costs",
-        cta: "Schedule Meeting",
+        cta: "Schedule a meeting",
         note: "Choose the time that works best for you"
       },
 
@@ -788,17 +1049,22 @@ const translations = {
       },
 
       form: {
-        nameLabel: "Name",
+        nameLabel: "Full name",
+        companyLabel: "Company (optional)",
+        companyPlaceholder: "Your company",
         namePlaceholder: "Your name",
         lastnameLabel: "Last Name",
         lastnamePlaceholder: "Your last name",
         emailLabel: "Email",
         emailPlaceholder: "your@email.com",
-        phoneLabel: "Phone",
+        phoneLabel: "Phone (optional)",
         phonePlaceholder: "+1 234 567 8900",
         messageLabel: "Message",
         messagePlaceholder: "Tell us about your project...",
-        submitButton: "Send Message",
+        submitButton: "Send message",
+        note: "We only use this information to reply to you.",
+        successTitle: "We got your message",
+        successBody: "We will write to the email you left. If you want to move faster, book a meeting.",
         messages: {
           nameError: "Name must be at least 2 characters",
           emailError: "Please enter a valid email",
