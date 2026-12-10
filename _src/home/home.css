@@ -384,3 +384,27 @@
 .ct5-who .av img + img { margin-left: -12px; }
 .ct5-who p { font-size: .92rem; color: var(--ink-3); }
 .ct5-who strong { color: var(--ink); font-weight: 600; }
+
+/* ===== Hero inmersivo v5.3 ===== */
+/* red de datos (canvas): aparece después de la primera pintura */
+.h5-net { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s ease; }
+.h5-net.on { opacity: 1; }
+/* profundidad: la consola y el titular se mueven levemente con el cursor */
+.h5-hero-grid { perspective: 1400px; }
+.h5-par { transform-style: preserve-3d; transform: translate3d(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -14px), 0) rotateX(calc(var(--py, 0) * 7deg)) rotateY(calc(var(--px, 0) * -9deg)); transition: transform .7s var(--ease); }
+.h5-copy { transform: translate3d(calc(var(--px, 0) * 10px), calc(var(--py, 0) * 8px), 0); transition: transform .9s var(--ease); }
+/* invitación a bajar */
+.h5-cue { position: relative; display: block; width: 28px; height: 44px; margin: clamp(40px, 5vw, 64px) auto 0; border: 1.5px solid rgba(255, 255, 255, .22); border-radius: 16px; transition: border-color .25s; }
+.h5-cue:hover { border-color: rgba(4, 199, 170, .7); }
+.h5-cue span { position: absolute; left: 50%; top: 9px; width: 4px; height: 9px; margin-left: -2px; border-radius: 2px; background: var(--gr); animation: cue 1.9s var(--ease) infinite; }
+@keyframes cue { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(15px); } }
+.h5-trust { margin-top: clamp(28px, 4vw, 48px); }
+/* al bajar, el hero se aleja */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .h5-hero-grid { animation: h5-salida linear both; animation-timeline: scroll(root); animation-range: 0px 640px; }
+    @keyframes h5-salida { to { opacity: .12; transform: translateY(70px) scale(.965); } }
+  }
+}
+@media (max-width: 960px) { .h5-cue { display: none; } }
+@media (prefers-reduced-motion: reduce) { .h5-par, .h5-copy { transform: none !important; } .h5-cue span { animation: none; opacity: 1; } }
