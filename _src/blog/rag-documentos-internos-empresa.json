@@ -1,0 +1,88 @@
+{
+  "slug": "rag-documentos-internos-empresa",
+  "title": "RAG sobre documentos internos | Just Dev It",
+  "h1": "RAG sobre tus documentos internos: respuestas de IA con cita a la fuente",
+  "description": "RAG: asistentes de IA que responden sobre tus documentos internos citando la fuente, en tu entorno y conforme a la Ley 21.719. Cotiza tu solución.",
+  "dek": "Asistentes de IA que responden sobre tus documentos internos y citan la fuente de cada respuesta.",
+  "kicker": "IA · RAG",
+  "cover": "rag",
+  "date": "2026-06-17",
+  "modified": "2026-12-10",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "agentes",
+    "ia"
+  ],
+  "lead": "<p>La respuesta a tu pregunta de negocio ya existe: está en un contrato, en un manual de procedimiento, en una norma contable o en una política interna. El problema es encontrarla. Buscar a mano entre cientos de PDF es lento, y un chatbot genérico tipo ChatGPT no conoce tus documentos y, si lo fuerzas, <strong>inventa</strong> la respuesta con total seguridad. Ninguna de las dos opciones sirve cuando una equivocación tiene consecuencias.</p><p>RAG (Retrieval-Augmented Generation) es la técnica que cierra esa brecha: un asistente de IA que responde sobre el corpus documental interno de tu empresa recuperando los documentos relevantes y respondiendo <strong>citando la fuente</strong>, para que cualquier persona pueda ir al documento original y verificar. En este artículo explicamos qué es RAG, cómo funciona, en qué se diferencia del fine-tuning y de MCP, y dónde conviene aplicarlo.</p>",
+  "sections": [
+    {
+      "h2": "El problema: el conocimiento está, pero no es consultable",
+      "html": "<p>En cualquier organización con algo de recorrido, el conocimiento crítico vive disperso en documentos: contratos con sus anexos, manuales de procedimiento, normativa que cambia cada año, políticas internas, bases de conocimiento. Toda la información necesaria para responder \"¿qué dice nuestra política de X?\" o \"¿qué obligación impone esta norma?\" está escrita en alguna parte. El cuello de botella no es que falte el dato: es que recuperarlo depende de que alguien sepa en qué archivo está y se tome el tiempo de buscarlo.</p><p>Las dos salidas habituales fallan. La primera, buscar a mano, no escala: a más documentos, más lento, y el conocimiento queda encerrado en la cabeza de unas pocas personas. La segunda, pegar el texto en un chatbot genérico, es peor: estos modelos no conocen tu corpus interno y, ante un vacío, completan con lo que suena plausible. Esa tendencia a <strong>inventar</strong> respuestas convincentes pero falsas hace que un chatbot genérico sea inservible cuando la respuesta tiene que ser correcta y verificable.</p>"
+    },
+    {
+      "h2": "La solución: RAG, recuperar primero y responder citando",
+      "html": "<p>RAG invierte el orden de un chatbot tradicional. En vez de pedirle al modelo que responda de memoria, primero <strong>recupera</strong> (retrieval) los fragmentos de tus documentos que son relevantes para la pregunta, y recién entonces le pide al modelo que <strong>genere</strong> (generation) la respuesta usando solo ese material como base. El resultado es una respuesta anclada a tus documentos reales, con la cita al documento de origen al lado.</p><p>Esa cita es el punto clave. Cada respuesta queda <strong>trazable hasta su fuente</strong>: la persona que pregunta ve de qué documento, cláusula o sección salió la información y puede abrirla para verificar. Nada queda como caja negra. En Just Dev It construimos estos asistentes RAG a medida sobre los documentos del cliente, con tres condiciones de diseño no negociables: son de <strong>solo lectura</strong> (consultan, no modifican ni borran nada), cada respuesta es <strong>trazable</strong> al documento original, y los datos <strong>permanecen en el entorno del cliente</strong>, sin salir de su infraestructura.</p>"
+    },
+    {
+      "h2": "Cómo funciona un asistente RAG, paso a paso",
+      "html": "<p>El flujo es más simple de lo que suena, y conviene entenderlo para saber qué se está comprando:</p><ul><li><strong>Indexación.</strong> Se procesan tus documentos (contratos, manuales, normativa) y se dividen en fragmentos manejables. Cada fragmento se convierte en una representación que permite buscar por significado, no solo por palabra exacta.</li><li><strong>Recuperación.</strong> Cuando alguien pregunta, el sistema busca en ese índice los fragmentos más relevantes para esa pregunta concreta. Aquí no interviene aún el modelo de lenguaje: es una búsqueda sobre tu corpus.</li><li><strong>Generación con cita.</strong> Los fragmentos recuperados se entregan al LLM como contexto, con la instrucción de responder usando solo ese material y de citar de dónde salió cada afirmación. Si la información no está en los documentos, el asistente lo dice en vez de inventar.</li></ul><p>Como la respuesta se construye sobre los documentos recuperados en cada consulta, <strong>actualizar el conocimiento es tan simple como actualizar los documentos</strong>: cambias el manual o agregas la nueva versión de una norma y el asistente responde con esa versión, sin reentrenar nada. Técnicamente esto se apoya en LLM estándar de la industria (como Claude o ChatGPT) integrados vía Python sobre tu propia infraestructura.</p>"
+    },
+    {
+      "h2": "RAG vs. fine-tuning vs. MCP: qué resuelve cada uno",
+      "html": "<p>Hay tres enfoques que suelen confundirse, y elegir mal sale caro. Cada uno resuelve un problema distinto:</p><ul><li><strong>Fine-tuning</strong> es reentrenar el modelo con tus datos para cambiar su comportamiento o estilo. Es costoso y, sobre todo, <strong>estático</strong>: el conocimiento queda \"congelado\" en el momento del entrenamiento, así que cada vez que un documento cambia habría que reentrenar. Para responder sobre documentos que se actualizan, es la peor opción.</li><li><strong>RAG</strong> no toca el modelo: le da los documentos correctos en el momento de cada pregunta. Por eso es lo más práctico cuando el conocimiento vive en documentos y esos documentos cambian.</li><li><strong>MCP</strong> (Model Context Protocol) conecta el modelo a sistemas y datos en vivo mediante herramientas acotadas: sirve cuando necesitas que el asistente consulte una base de datos o un sistema operacional en tiempo real, no un repositorio de documentos.</li></ul><p>La regla práctica: si la pregunta es sobre <strong>documentos que cambian</strong> (normativa, manuales, contratos), RAG suele ser lo más conveniente. Si la pregunta es sobre <strong>datos en vivo en un sistema</strong>, el camino es MCP. Y los enfoques se combinan: un mismo asistente puede usar RAG para los documentos y MCP para los datos transaccionales.</p>"
+    },
+    {
+      "h2": "Casos de uso reales",
+      "html": "<p>RAG aporta valor en cualquier área donde el conocimiento esté en documentos y el costo de equivocarse sea alto. Algunos casos típicos que abordamos:</p><ul><li><strong>Consulta de normativa contable.</strong> Equipos que necesitan saber qué dice una norma IFRS o un criterio específico sin recorrer cientos de páginas: preguntan en lenguaje natural y reciben la respuesta con la cita exacta a la norma.</li><li><strong>Manuales internos y procedimientos.</strong> En lugar de que cada nueva consulta dependa de una persona con experiencia, el manual se vuelve consultable: cualquiera pregunta \"¿cómo se hace X?\" y obtiene la respuesta con el procedimiento citado.</li><li><strong>Contratos y sus anexos.</strong> Resolver \"¿qué dice este contrato sobre tal cláusula?\" sobre carpetas extensas, con la respuesta apuntando al documento y la sección concreta para revisar.</li></ul><p>El patrón se repite: tareas de búsqueda y revisión que antes tomaban horas pasan a resolverse en minutos, con la diferencia clave de que la respuesta es <strong>verificable</strong>. La misma lógica de IA trazable que aplicamos en nuestro producto propio de datos, donde un asistente permite consultar 9,6 millones de roles en lenguaje natural sobre datos de solo lectura, es la que ponemos sobre tu corpus documental.</p>"
+    },
+    {
+      "h2": "Privacidad y cumplimiento: tus documentos no salen",
+      "html": "<p>Cuando hablamos de contratos, normativa interna o documentos con datos personales, dónde viven los datos no es un detalle. Por eso nuestros asistentes RAG se diseñan para que <strong>los datos permanezcan en el entorno del cliente</strong>: el corpus documental no se exporta ni se reutiliza para entrenar nada. El acceso a las fuentes es de <strong>solo lectura</strong>, y se aplican permisos granulares para que cada persona consulte únicamente lo que le corresponde.</p><p>Diseñamos la solución de forma conforme a la <strong>Ley 21.719</strong> de Protección de Datos Personales. <em>Esto es orientación general sobre cómo abordamos el diseño y no constituye asesoría legal</em>: la evaluación de cumplimiento de cada caso debe revisarla tu equipo legal. Lo que sí garantizamos en lo técnico es la arquitectura: datos en tu entorno, acceso de solo lectura y trazabilidad de cada respuesta a su fuente.</p>"
+    },
+    {
+      "h2": "Conversemos tu asistente RAG",
+      "html": "<p>Si tu organización tiene conocimiento valioso atrapado en documentos y la respuesta tiene que ser correcta y verificable, no solo plausible, un asistente RAG a medida es probablemente el camino más directo. Construimos cada solución sobre tus documentos, de solo lectura, con cita a la fuente en cada respuesta y con los datos siempre en tu entorno.</p><p>Trabajamos con desarrollo <strong>a medida</strong> y <strong>30 días de garantía post-entrega</strong>. Hablas directo con quienes construyen. <a href=\"/#contacto\">Cuéntanos qué documentos quieres volver consultables</a> y diseñamos la solución para tu caso. Si tu necesidad parte por consultar datos en vivo de tus sistemas más que documentos, revisa también nuestros <a href=\"/servicios/agentes-ia/\">agentes y copilotos de IA</a> y la <a href=\"/servicios/inteligencia-artificial/\">inteligencia artificial aplicada</a>.</p>"
+    }
+  ],
+  "pullquote": "RAG (Retrieval-Augmented Generation) recupera primero los documentos relevantes y luego genera la respuesta citando la fuente, en vez de inventar como un chatbot genérico.",
+  "pullquote_after": 2,
+  "takeaways": [
+    "RAG (Retrieval-Augmented Generation) recupera primero los documentos relevantes y luego genera la respuesta citando la fuente, en vez de inventar como un chatbot genérico.",
+    "Cada respuesta es trazable al documento de origen: cualquier persona puede abrir la fuente y verificar; nada queda como caja negra.",
+    "Frente al fine-tuning (caro y estático), RAG no reentrena el modelo: actualizar el conocimiento es tan simple como actualizar los documentos.",
+    "RAG conviene para documentos que cambian (normativa, manuales, contratos); MCP conviene para datos en vivo de sistemas. Se pueden combinar.",
+    "Diseño de solo lectura, datos en el entorno del cliente y conforme a la Ley 21.719 (orientación general, no asesoría legal). A medida, con 30 días de garantía post-entrega."
+  ],
+  "faqs": [
+    [
+      "¿Qué es RAG (Retrieval-Augmented Generation)?",
+      "RAG es una técnica de IA que permite a un asistente responder sobre los documentos internos de una empresa. En vez de responder de memoria, primero recupera (retrieval) los fragmentos de tus documentos relevantes para la pregunta y luego genera (generation) la respuesta usando solo ese material, citando el documento de origen. Así la respuesta queda anclada a tus documentos reales y es verificable, no inventada."
+    ],
+    [
+      "¿En qué se diferencia RAG de un chatbot genérico y de hacer fine-tuning?",
+      "Un chatbot genérico no conoce tus documentos y, ante un vacío, inventa respuestas plausibles pero falsas. RAG responde solo sobre tus documentos recuperados y cita la fuente. El fine-tuning, en cambio, reentrena el modelo con tus datos: es caro y estático, porque el conocimiento queda congelado y habría que reentrenar cada vez que un documento cambia. Para preguntar sobre documentos que se actualizan, RAG suele ser lo más práctico, ya que basta con actualizar los documentos."
+    ],
+    [
+      "¿El asistente inventa respuestas o cita la fuente?",
+      "Cita la fuente. El diseño de RAG construye cada respuesta a partir de los documentos recuperados, y cada respuesta queda trazable hasta su documento de origen para que puedas abrirlo y verificar. Si la información no está en tu corpus documental, el asistente lo indica en lugar de inventar. Esa trazabilidad es justamente lo que diferencia un asistente RAG bien construido de un chatbot genérico."
+    ],
+    [
+      "¿Mis documentos salen de la empresa?",
+      "No. Diseñamos los asistentes RAG para que los datos permanezcan en el entorno del cliente: el corpus documental no se exporta ni se reutiliza para entrenar otros modelos. El acceso a las fuentes es de solo lectura, con permisos granulares por usuario, y el diseño es conforme a la Ley 21.719 de Protección de Datos Personales (orientación general, no asesoría legal)."
+    ],
+    [
+      "¿Qué tipos de documentos se pueden usar?",
+      "Prácticamente cualquier documento de texto del corpus interno: contratos y sus anexos, manuales de procedimiento, normativa (por ejemplo, normas contables o IFRS), políticas internas y bases de conocimiento. El patrón funciona mejor donde el conocimiento está en documentos y el costo de una respuesta incorrecta es alto, porque cada respuesta llega con la cita para verificar."
+    ],
+    [
+      "¿RAG o MCP: cuándo conviene cada uno?",
+      "Depende de qué consultes. Si la pregunta es sobre documentos que cambian (normativa, manuales, contratos), RAG suele ser lo más conveniente, porque recupera el documento correcto en cada consulta y actualizar el conocimiento es actualizar los documentos. Si la pregunta es sobre datos en vivo dentro de un sistema (una base de datos, un sistema operacional), conviene MCP, que conecta el modelo a esos datos con herramientas acotadas. Ambos enfoques se pueden combinar en un mismo asistente."
+    ]
+  ],
+  "related": [
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "web-scraping-a-escala-chile",
+    "automatizacion-poder-judicial-pjud"
+  ]
+}
