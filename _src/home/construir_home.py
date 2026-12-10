@@ -140,7 +140,7 @@ def main() -> None:
     # 500 se pide en el menú: lo resuelve la de 400 con síntesis desactivada
     css = "".join(caras) + minificar_css((RAIZ / "_src" / "v5" / "base.css").read_text(encoding="utf-8")) + minificar_css((SRC / "home.css").read_text(encoding="utf-8"))
 
-    script = (SRC / "script.js").read_text(encoding="utf-8")
+    script = (RAIZ / "_src" / "v5" / "base.js").read_text(encoding="utf-8") + "\n" + (SRC / "script.js").read_text(encoding="utf-8")
     html = (
         "﻿" + head + f'\n    <style id="home-v5">{css}</style>\n  </head>\n  <body>\n    {noscript}\n\n'
         + cuerpo.rstrip() + "\n\n"
@@ -150,7 +150,7 @@ def main() -> None:
     )
     (RAIZ / "index.html").write_bytes(html.encode("utf-8"))
     print(f"index.html: {len(html.encode('utf-8')) // 1024} KB, {len(es)} claves home5, {len(texto)} glifos")
-    subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "inyectar_v4.py")], check=True, cwd=RAIZ)
+    subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "inyectar_v4.py"), "index.html"], check=True, cwd=RAIZ)
 
 
 if __name__ == "__main__":

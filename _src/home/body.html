@@ -41,7 +41,7 @@
             <h1 class="h5-title" id="hero-title"><span data-i18n="hero.title">Consultora de software,</span> <span class="grad" data-i18n="hero.titleAccent">datos e IA en Chile</span></h1>
             <p class="h5-lead" data-i18n-html="home5.hero.lead">Construimos software a medida y la capa de contexto que conecta la IA con los datos de tu empresa. <strong>Trabajas directo con quienes lo programan.</strong></p>
             <div class="h5-ctas">
-              <a href="#contacto" class="btn5 btn5--primary"><span data-i18n="hero.ctaPrimary">Cotizar Proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+              <a href="#contacto" class="btn5 btn5--primary magnetic"><span data-i18n="hero.ctaPrimary">Cotizar Proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
               <a href="/servicios/capa-de-contexto-ia/" class="btn5 btn5--ghost" data-i18n="home5.hero.ctaSecondary">Conoce Context Core</a>
             </div>
           </div>
@@ -92,7 +92,7 @@
           </div>
 
           <div class="bento">
-            <a class="card5 tile tile--hero rv" href="/servicios/capa-de-contexto-ia/">
+            <a class="card5 tile tile--hero rv tilt" href="/servicios/capa-de-contexto-ia/">
               <span class="tile-tag" data-i18n="home5.services.ccTag">Servicio insignia</span>
               <div class="tile-viz">
                 <svg class="cc5" viewBox="0 0 640 340" width="640" height="340" aria-hidden="true" focusable="false">
@@ -104,18 +104,18 @@
                   </defs>
                   <circle cx="320" cy="170" r="150" fill="url(#g5h)"/>
                   <g fill="none" stroke-width="2" stroke-linecap="round">
-                    <path class="ln" stroke="url(#g5in)" d="M150 58 C 205 58, 205 140, 252 140"/>
-                    <path class="ln" stroke="url(#g5in)" d="M150 132 C 200 132, 205 158, 252 158"/>
-                    <path class="ln" stroke="url(#g5in)" d="M150 208 C 200 208, 205 182, 252 182"/>
-                    <path class="ln" stroke="url(#g5in)" d="M150 282 C 205 282, 205 200, 252 200"/>
+                    <path class="ln l-erp" stroke="url(#g5in)" d="M150 58 C 205 58, 205 140, 252 140"/>
+                    <path class="ln l-crm" stroke="url(#g5in)" d="M150 132 C 200 132, 205 158, 252 158"/>
+                    <path class="ln l-drive" stroke="url(#g5in)" d="M150 208 C 200 208, 205 182, 252 182"/>
+                    <path class="ln l-bq" stroke="url(#g5in)" d="M150 282 C 205 282, 205 200, 252 200"/>
                     <path class="ln ln--out" stroke="url(#g5out)" d="M388 150 C 430 150, 430 108, 482 108"/>
                     <path class="ln ln--out" stroke="url(#g5out)" d="M388 190 C 430 190, 430 232, 482 232"/>
                   </g>
                   <g font-family="Poppins, system-ui, sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">
-                    <g><rect x="18" y="36" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="58" r="4" fill="#04C7AA"/><text x="54" y="63">ERP</text></g>
-                    <g><rect x="18" y="110" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="132" r="4" fill="#04C7AA"/><text x="54" y="137">CRM</text></g>
-                    <g><rect x="18" y="186" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="208" r="4" fill="#04C7AA"/><text x="54" y="213">Drive</text></g>
-                    <g><rect x="18" y="260" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="282" r="4" fill="#04C7AA"/><text x="54" y="287">BigQuery</text></g>
+                    <g class="nd n-erp"><rect x="18" y="36" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="58" r="4" fill="#04C7AA"/><text x="54" y="63">ERP</text></g>
+                    <g class="nd n-crm"><rect x="18" y="110" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="132" r="4" fill="#04C7AA"/><text x="54" y="137">CRM</text></g>
+                    <g class="nd n-drive"><rect x="18" y="186" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="208" r="4" fill="#04C7AA"/><text x="54" y="213">Drive</text></g>
+                    <g class="nd n-bq"><rect x="18" y="260" width="132" height="44" rx="22" fill="#141C30" stroke="rgba(4,199,170,.4)"/><circle cx="40" cy="282" r="4" fill="#04C7AA"/><text x="54" y="287">BigQuery</text></g>
                     <g><rect x="482" y="86" width="140" height="44" rx="22" fill="#141C30" stroke="rgba(196,139,208,.45)"/><text x="552" y="113" text-anchor="middle">Claude</text></g>
                     <g><rect x="482" y="210" width="140" height="44" rx="22" fill="#141C30" stroke="rgba(196,139,208,.45)"/><text x="552" y="237" text-anchor="middle">ChatGPT</text></g>
                   </g>
@@ -130,10 +130,11 @@
               </div>
               <h3>Context Core</h3>
               <p data-i18n="home5.services.ccBody">La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.</p>
+              <ul class="tile-chips" role="list"><li data-i18n="home5.services.ccChip1">Solo lectura</li><li data-i18n="home5.services.ccChip2">Permisos de cada persona</li><li data-i18n="home5.services.ccChip3">Cada respuesta con su fuente</li></ul>
               <span class="lnk"><span data-i18n="home5.services.ccLink">Ver Context Core</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
 
-            <a class="card5 tile tile--2 rv" href="/servicios/desarrollo-de-software-a-medida/">
+            <a class="card5 tile tile--2 rv tilt" href="/servicios/desarrollo-de-software-a-medida/">
               <div class="tile-viz">
                 <div class="code5" aria-hidden="true"><span class="c">// tu proceso, en código</span>
 <span class="k">const</span> <span class="f">proyecto</span> = {
@@ -147,14 +148,14 @@
               <span class="lnk"><span data-i18n="home5.services.more">Ver más</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
 
-            <a class="card5 tile tile--2 rv" href="/servicios/data-engineering/">
+            <a class="card5 tile tile--2 rv tilt" href="/servicios/data-engineering/">
               <div class="tile-viz"><div class="bars5" aria-hidden="true"><i style="height:46%"></i><i style="height:72%"></i><i style="height:58%"></i><i style="height:88%"></i><i style="height:64%"></i><i style="height:96%"></i><i style="height:78%"></i></div></div>
               <h3 data-i18n="home5.services.deTitle">Ingeniería de datos</h3>
               <p data-i18n="home5.services.deBody">Unificamos fuentes dispersas en una base consultable: pipelines, data warehouse y reportería.</p>
               <span class="lnk"><span data-i18n="home5.services.more">Ver más</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
 
-            <a class="card5 tile tile--2 rv" href="/servicios/automatizacion-rpa/">
+            <a class="card5 tile tile--2 rv tilt" href="/servicios/automatizacion-rpa/">
               <div class="tile-viz">
                 <ul class="steps5" aria-hidden="true">
                   <li class="ok" data-i18n="home5.services.rpa1">Descarga el reporte del portal</li>
@@ -167,7 +168,7 @@
               <span class="lnk"><span data-i18n="home5.services.more">Ver más</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
 
-            <a class="card5 tile tile--2 rv" href="/servicios/agentes-ia/">
+            <a class="card5 tile tile--2 rv tilt" href="/servicios/agentes-ia/">
               <div class="tile-viz">
                 <div class="chat5" aria-hidden="true">
                   <span class="q" data-i18n="home5.services.agQ">¿Cómo cerró el mes la sociedad 2?</span>
@@ -179,7 +180,7 @@
               <span class="lnk"><span data-i18n="home5.services.more">Ver más</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
 
-            <a class="card5 tile tile--2 rv" href="/servicios/inteligencia-artificial/">
+            <a class="card5 tile tile--2 rv tilt" href="/servicios/inteligencia-artificial/">
               <div class="tile-viz">
                 <div class="doc5" aria-hidden="true">
                   <div class="pg"><i></i><i></i><i></i><i></i><i></i></div>
@@ -226,7 +227,7 @@
           </div>
 
           <div class="di5-foot">
-            <a class="btn5 btn5--primary" href="https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=home" target="_blank" rel="noopener"><span data-i18n="home5.di.cta">Visitar Data Inmobiliaria</span><span class="arr" aria-hidden="true">&nearr;</span></a>
+            <a class="btn5 btn5--primary magnetic" href="https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=home" target="_blank" rel="noopener"><span data-i18n="home5.di.cta">Visitar Data Inmobiliaria</span><span class="arr" aria-hidden="true">&nearr;</span></a>
             <a class="lnk" href="/casos/data-inmobiliaria/"><span data-i18n="home5.di.case">Ver el caso técnico</span><span class="arr" aria-hidden="true">&rarr;</span></a>
           </div>
 
@@ -304,28 +305,28 @@
             <p class="sec-sub" data-i18n="home5.work.sub">Trabajamos donde el dato es crítico y el error se paga caro. Cada industria tiene su página con casos y preguntas frecuentes.</p>
           </div>
           <div class="ind5">
-            <a class="slider-card rv" href="/industrias/energia-renovable/">
+            <a class="slider-card rv tilt" href="/industrias/energia-renovable/">
               <img src="assets/images/portfolio/datacenter.webp" alt="" width="800" height="498" loading="lazy" decoding="async" />
               <span class="tag" data-i18n="home5.work.i1tag">Energía</span>
               <h3 class="slider-card-title" data-i18n="home5.work.i1">Energía renovable</h3>
               <p data-i18n="home5.work.i1d">Reportería al Coordinador Eléctrico Nacional, medición y costos marginales para generadoras.</p>
               <span class="lnk"><span data-i18n="home5.work.see">Ver industria</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
-            <a class="slider-card rv" href="/industrias/legaltech/">
+            <a class="slider-card rv tilt" href="/industrias/legaltech/">
               <img src="assets/images/portfolio/abstract-2.webp" alt="" width="800" height="498" loading="lazy" decoding="async" />
               <span class="tag">LegalTech</span>
               <h3 class="slider-card-title" data-i18n="home5.work.i2">Legal y cobranza</h3>
               <p data-i18n="home5.work.i2d">Automatización del Poder Judicial y del back-office legal: carga de causas y validación por RUT.</p>
               <span class="lnk"><span data-i18n="home5.work.see">Ver industria</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
-            <a class="slider-card rv" href="/industrias/mineria/">
+            <a class="slider-card rv tilt" href="/industrias/mineria/">
               <img src="assets/images/portfolio/tech-3.webp" alt="" width="800" height="498" loading="lazy" decoding="async" />
               <span class="tag" data-i18n="home5.work.i3tag">Minería</span>
               <h3 class="slider-card-title" data-i18n="home5.work.i3">Minería</h3>
               <p data-i18n="home5.work.i3d">Datos de faena, automatización de reportes e integración de sistemas operativos.</p>
               <span class="lnk"><span data-i18n="home5.work.see">Ver industria</span><span class="arr" aria-hidden="true">&rarr;</span></span>
             </a>
-            <a class="slider-card rv" href="/industrias/finanzas/">
+            <a class="slider-card rv tilt" href="/industrias/finanzas/">
               <img src="assets/images/portfolio/fintech-chart.webp" alt="" width="800" height="498" loading="lazy" decoding="async" />
               <span class="tag" data-i18n="home5.work.i4tag">Finanzas</span>
               <h3 class="slider-card-title" data-i18n="home5.work.i4">Finanzas y fondos</h3>
@@ -388,7 +389,7 @@
             <p class="sec-sub" data-i18n="blogHome.subtitle">Cómo automatizamos, ordenamos datos y aplicamos IA en empresas chilenas. Casos reales y guías.</p>
           </div>
           <div class="blog5">
-            <a class="card5 blog5-feat rv" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
+            <a class="card5 blog5-feat rv tilt" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
               <div class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></div>
               <div class="body">
                 <span class="bk">Agentes IA · MCP</span>
@@ -432,7 +433,7 @@
                   <div><strong data-i18n="contact.stats.s1Number">30 días</strong><span data-i18n="contact.stats.s1Label">Garantía post-entrega</span></div>
                   <div><strong data-i18n="contact.stats.s2Number">+20</strong><span data-i18n="contact.stats.s2Label">Proyectos ejecutados</span></div>
                 </div>
-                <button class="btn5 btn5--primary" type="button" data-gcal-open><span data-i18n="contact.calendarCard.cta">Agendar reunión</span><span class="arr" aria-hidden="true">&rarr;</span></button>
+                <button class="btn5 btn5--primary magnetic" type="button" data-gcal-open><span data-i18n="contact.calendarCard.cta">Agendar reunión</span><span class="arr" aria-hidden="true">&rarr;</span></button>
                 <p class="note" data-i18n="contact.calendarCard.note">Selecciona el horario que mejor te acomode</p>
                 <div class="ct5-channels">
                   <p data-i18n="contact.channels.label">¿Prefieres hablar directo con nosotros?</p>

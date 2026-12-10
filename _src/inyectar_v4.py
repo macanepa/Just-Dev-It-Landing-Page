@@ -1,7 +1,8 @@
 """Inyecta _src/v4-base.css (minificado) como <style id="v4-base"> en todas las páginas HTML.
 
 Idempotente: si el bloque existe lo reemplaza. Se corre desde la raíz del repo:
-    python _src/inyectar_v4.py
+    python _src/inyectar_v4.py              # todas las páginas
+    python _src/inyectar_v4.py index.html   # solo las rutas indicadas
 """
 import pathlib
 import re
@@ -20,7 +21,9 @@ def minificar(css: str) -> str:
 def main() -> None:
     bloque = f'<style id="v4-base">{minificar((RAIZ / "_src" / "v4-base.css").read_text(encoding="utf-8"))}</style>'
     cambiadas = 0
-    for p in sorted(RAIZ.rglob("*.html")):
+    import sys
+    objetivos = [RAIZ / a for a in sys.argv[1:]] or sorted(RAIZ.rglob("*.html"))
+    for p in objetivos:
         if FUERA & set(p.relative_to(RAIZ).parts):
             continue
         s = p.read_bytes().decode("utf-8")

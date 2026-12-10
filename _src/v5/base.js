@@ -28,4 +28,27 @@
       });
     }, { passive: true });
   }
+  // Inclinación 3D sutil (.tilt) y botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (fino) {
+    document.querySelectorAll(".tilt").forEach(function (el) {
+      var f = 0;
+      el.addEventListener("pointermove", function (e) {
+        if (f) return;
+        f = requestAnimationFrame(function () {
+          var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          el.style.transform = "perspective(1000px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 5).toFixed(2) + "deg)";
+          f = 0;
+        });
+      });
+      el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+    });
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
 })();

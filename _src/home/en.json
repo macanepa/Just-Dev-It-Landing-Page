@@ -104,5 +104,8 @@
   "home5.work.m4": "Zero-knowledge encryption",
   "home5.work.m5": "Financial apps",
   "home5.team.title": "You talk to <span class=\"grad\">the people who build it</span>",
-  "home5.team.sub": "Just Dev It SpA was founded in 2023 in Santiago. No sales layers or middlemen: we run every project ourselves."
+  "home5.team.sub": "Just Dev It SpA was founded in 2023 in Santiago. No sales layers or middlemen: we run every project ourselves.",
+  "home5.services.ccChip1": "Read-only",
+  "home5.services.ccChip2": "Each person's permissions",
+  "home5.services.ccChip3": "Every answer with its source"
 }

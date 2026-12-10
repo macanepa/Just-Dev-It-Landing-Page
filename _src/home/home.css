@@ -301,3 +301,35 @@
   .press5-track a[aria-hidden] { display: none; }
 }
 
+/* ===== Pulido v5.1: experiencia ===== */
+/* luz del hero en movimiento lento */
+.h5-hero-bg::after { will-change: transform; animation: aurora 24s ease-in-out infinite alternate; }
+@keyframes aurora { 0% { transform: translateX(-30%) scale(1); } 50% { transform: translateX(-22%) translateY(40px) scale(1.08); } 100% { transform: translateX(-36%) translateY(-10px) scale(1.02); } }
+/* titular por líneas */
+.h5-copy > .h5-title { animation: none; }
+.h5-title > span { display: inline-block; animation: h5-line .9s var(--ease) both; }
+.h5-title > span + span { animation-delay: .16s; }
+@keyframes h5-line { from { opacity: 0; transform: translateY(.3em); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+/* diagrama de Context Core: cada fuente ilumina su línea */
+.cc5 .nd rect { transition: stroke .25s, fill .25s; }
+.cc5 .nd:hover rect { stroke: #26E0C0; fill: #17263A; }
+.cc5 .ln { transition: stroke-width .25s, filter .25s; }
+.cc5:has(.n-erp:hover) .l-erp, .cc5:has(.n-crm:hover) .l-crm, .cc5:has(.n-drive:hover) .l-drive, .cc5:has(.n-bq:hover) .l-bq { stroke-width: 3.5; filter: drop-shadow(0 0 6px rgba(4, 199, 170, .85)); }
+.tile--hero:hover .cc5 .ln { animation-duration: .8s; }
+.tile--hero:hover .cc5 .ln--out { animation-duration: .6s; }
+/* chips de las reglas de Context Core */
+.tile-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: -.2rem 0 1.3rem; }
+.tile-chips li { font-size: .8rem; font-weight: 500; padding: 6px 12px; border-radius: 999px; color: var(--ink-2); background: rgba(4, 199, 170, .07); border: 1px solid rgba(4, 199, 170, .22); }
+/* línea de avance en "Cómo trabajamos" */
+.how5-steps { position: relative; padding-left: 30px; }
+.how5-steps::before, .how5-steps::after { content: ""; position: absolute; left: 6px; top: 14px; bottom: 14px; width: 2px; border-radius: 2px; }
+.how5-steps::before { background: var(--line-2); }
+.how5-steps::after { background: linear-gradient(180deg, #C48BD0, #04C7AA); transform-origin: top; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .how5-steps::after { animation: paso-fill linear both; animation-timeline: view(); animation-range: entry 35% cover 70%; }
+    @keyframes paso-fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  }
+}
+@media (max-width: 640px) { .how5-steps { padding-left: 22px; } .how5-steps::before, .how5-steps::after { left: 4px; } }
+@media (prefers-reduced-motion: reduce) { .h5-title > span, .h5-hero-bg::after { animation: none !important; } }

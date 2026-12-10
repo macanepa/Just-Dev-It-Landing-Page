@@ -38,6 +38,9 @@ const translations = {
         "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
         "ccTag": "Servicio insignia",
         "ccBody": "La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.",
+        "ccChip1": "Solo lectura",
+        "ccChip2": "Permisos de cada persona",
+        "ccChip3": "Cada respuesta con su fuente",
         "ccLink": "Ver Context Core",
         "swTitle": "Software a medida",
         "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
@@ -698,7 +701,10 @@ const translations = {
         "iaF2": "Expires: March",
         "iaF3": "Risk: low",
         "iaTitle": "Applied AI",
-        "iaBody": "Language models in real processes: classify, extract and summarize documents at scale."
+        "iaBody": "Language models in real processes: classify, extract and summarize documents at scale.",
+        "ccChip1": "Read-only",
+        "ccChip2": "Each person's permissions",
+        "ccChip3": "Every answer with its source"
       },
       "di": {
         "kicker": "Our own product",
