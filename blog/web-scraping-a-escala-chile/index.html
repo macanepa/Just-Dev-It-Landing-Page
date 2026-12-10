@@ -98,9 +98,14 @@
       "headline": "Web scraping a escala en Chile: arquitectura, legalidad y costos",
       "description": "Web scraping a escala en Chile: arquitectura, legalidad y costos reales. Cómo extraer datos públicos de forma resiliente. Cotiza tu proyecto.",
       "datePublished": "2026-06-17",
-      "dateModified": "2026-06-17",
+      "dateModified": "2026-12-10",
       "inLanguage": "es-CL",
-      "image": "https://justdev.it/assets/images/blog/scraping.svg",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/scraping.svg",
+        "width": 1200,
+        "height": 675
+      },
       "url": "https://justdev.it/blog/web-scraping-a-escala-chile/",
       "mainEntityOfPage": "https://justdev.it/blog/web-scraping-a-escala-chile/",
       "author": {
@@ -108,6 +113,12 @@
       },
       "publisher": {
         "@id": "https://justdev.it/#organization"
+      },
+      "articleSection": "Web scraping, Datos",
+      "wordCount": 1092,
+      "timeRequired": "PT5M",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
       }
     },
     {
@@ -405,38 +416,45 @@
     </style>
 
   <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+    <style id="diseno-v4">/* Diseño v4 del blog:eje editorial alineado al texto,índice móvil,resumen arriba,siguientes pasos y autor. Fuente:Just-Dev-It-Landing-tools/blog_v4.py */:root{--measure:43rem}.skip-link{position:absolute;left:1rem;top:-3.5rem;z-index:120;background:#F1F5F9;color:#0A0E1A;padding:.6rem 1.1rem;border-radius:999px;font-weight:600;font-size:.88rem;transition:top .2s}.skip-link:focus{top:.7rem;color:#0A0E1A}.blog-topbar{padding:.85rem clamp(1rem,3vw,2rem)}.blog-topbar nav{gap:1.5rem}.blog-topbar nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-decoration-color:#9B61A4;text-decoration-thickness:2px;text-underline-offset:.5rem}@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.read-progress{width:100%!important;transform-origin:0 50%;transform:scaleX(0);animation:v4-bar linear both;animation-timeline:scroll(root)}.spine .fill{height:100%!important;transform-origin:50% 0;transform:scaleY(0);animation:v4-spine linear both;animation-timeline:scroll(root)}}}@keyframes v4-bar{to{transform:scaleX(1)}}@keyframes v4-spine{to{transform:scaleY(1)}}.article-hero,.cover{display:grid;grid-template-columns:15rem minmax(0,var(--measure)) minmax(0,1fr);column-gap:2.6rem;max-width:var(--blog-max);margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem;text-align:left}.article-hero{padding-top:3.4rem}.article-hero>.ah-inner,.cover>.frame{grid-column:2/4}.article-hero .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 1.5rem;font-size:.8rem;color:var(--blog-faint)}.article-hero .crumbs a{color:var(--blog-dim)}.article-hero .blog-kicker{padding:.4rem .85rem;border:1px solid rgba(179,123,191,.35);border-radius:999px;background:rgba(155,97,164,.1);letter-spacing:.18em;font-size:.68rem}.article-hero h1{margin:1.15rem 0 0;max-width:19ch;font-size:clamp(2.2rem,4.4vw,3.55rem);line-height:1.05;letter-spacing:-.025em}.article-hero .dek{margin:1.3rem 0 0;max-width:40rem;font-size:1.2rem;line-height:1.6;color:#B8C2D6}.article-meta{justify-content:flex-start;margin:1.7rem 0 0;gap:.5rem 1rem;font-size:.84rem}.article-hero>.ah-rail{grid-column:1;grid-row:1;align-self:end;flex-direction:column;align-items:flex-start;gap:.5rem;margin:0 0 .45rem;padding-left:1rem;border-left:2px solid rgba(155,97,164,.4)}.article-hero>.ah-inner{grid-row:1}.ah-rail .dot{display:none}.article-meta .upd time{color:inherit}.article-meta time{color:var(--blog-dim)}.article-meta .upd{color:#26E0C0}.article-meta a{color:var(--blog-dim);text-decoration:none;border-bottom:1px solid rgba(179,123,191,.4)}.article-meta a:hover{color:#fff}.cover{margin-top:2.4rem}.cover .frame{box-shadow:0 40px 100px -48px rgba(155,97,164,.55)}.reading-zone{--blog-max:80rem}.toc-rail{top:96px}.toc-mobile{display:none}.post-body{font-size:1.125rem;line-height:1.8}.post-body section{scroll-margin-top:92px}.post-body h2{font-size:clamp(1.5rem,2.5vw,1.95rem)}.post-body .takeaways{max-width:none;margin:2.2rem 0 2.8rem;padding:0}.post-body .takeaways .box{padding:1.6rem 1.7rem 1.35rem;border-radius:18px;border:1px solid rgba(4,199,170,.3);background:linear-gradient(160deg,rgba(4,199,170,.09),rgba(155,97,164,.07) 60%,rgba(21,38,54,.45))}.post-body .takeaways .blog-kicker{color:#26E0C0;margin-bottom:.55rem}.post-body .takeaways ul{margin:0}.post-body .takeaways li{font-size:1rem;line-height:1.6;margin:.6rem 0;padding-left:1.6rem}.post-body .takeaways li::before{content:"→";width:auto;height:auto;border-radius:0;background:none;top:0;color:#26E0C0;font-weight:700}.post-body .faqs{max-width:none;margin:3.4rem 0 0;padding:0}.post-body .faqs>.blog-kicker{display:none}.post-body .faqs h2{margin-top:.6rem}.post-body details.q summary{font-size:1.04rem;transition:color .2s}.post-body details.q summary:hover{color:#D4A5E0}.post-body details.q p{font-size:1rem}.next-steps{margin:3.2rem 0 0}.next-steps ul{display:grid;gap:.75rem;margin:.9rem 0 0!important;padding:0;list-style:none}.post-body .next-steps li{padding:0;margin:0}.post-body .next-steps li::before{display:none}.post-body .next-steps a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1rem;align-items:center;padding:1rem 1.25rem;border:1px solid rgba(155,97,164,.24);border-radius:14px;background:rgba(21,38,54,.45);text-decoration:none;transition:border-color .25s,background .25s,transform .25s}.post-body .next-steps a:hover{border-color:#9B61A4;background:rgba(155,97,164,.1);transform:translateY(-2px)}.post-body .next-steps strong{grid-column:1;font-size:1rem}.post-body .next-steps span{grid-column:1;color:var(--blog-dim);font-size:.9rem;line-height:1.45}.post-body .next-steps i{grid-column:2;grid-row:1/3;font-style:normal;color:#B37BBF;font-size:1.2rem;transition:transform .25s}.post-body .next-steps a:hover i{transform:translateX(4px)}.author-box{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.1rem;align-items:start;margin:2.8rem 0 0;padding:1.6rem 0;border-top:1px solid rgba(155,97,164,.22);border-bottom:1px solid rgba(155,97,164,.22)}.author-box img{width:46px;height:46px;padding:10px;border-radius:12px;background:rgba(155,97,164,.14);border:1px solid rgba(155,97,164,.3)}.post-body .author-box p{margin:0}.author-box .ab-k{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blog-faint);font-weight:600}.post-body .author-box .ab-n{color:#fff;font-weight:600;font-size:1.05rem;margin:.15rem 0 .45rem}.author-box .ab-d{font-size:.95rem;line-height:1.65;color:var(--blog-dim)}.cc-hint{margin:1.4rem 0 0;font-size:.95rem;color:var(--blog-dim)}.cc-hint a{color:#D4A5E0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(212,165,224,.45)}.related{margin-top:4.5rem}.rcard{background:rgba(21,38,54,.35)}.rcard .rc-body{padding:1.15rem 1.25rem 1.35rem}.final-cta{margin-top:4.5rem}@media (max-width:1080px){.article-hero,.cover{grid-template-columns:minmax(0,46rem);justify-content:center}.article-hero>.ah-inner,.cover>.frame{grid-column:1}.article-hero>.ah-rail{grid-column:1;grid-row:2;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.45rem 1.1rem;margin:1.4rem 0 0;padding-left:0;border-left:0}.reading-zone .post-body{grid-column:1}.toc-mobile{display:block;grid-column:1;margin:0 0 2.2rem;border:1px solid rgba(155,97,164,.26);border-radius:16px;background:rgba(21,38,54,.55)}.toc-mobile summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;font-weight:600;color:#fff;font-size:.95rem}.toc-mobile summary::-webkit-details-marker{display:none}.toc-mobile summary span{font-weight:400;color:var(--blog-faint);font-size:.82rem;margin-left:auto}.toc-mobile summary::after{content:"+";color:#B37BBF;font-size:1.3rem;line-height:1}.toc-mobile[open] summary::after{content:"−"}.toc-mobile ol{margin:0;padding:0 1.2rem 1.1rem 2.5rem;color:var(--blog-faint);font-size:.92rem;line-height:1.45}.toc-mobile li{margin:.55rem 0}.toc-mobile a{color:var(--blog-dim);text-decoration:none}.toc-mobile a:hover{color:#fff}}@media (max-width:600px){.article-hero{padding-top:2.2rem;padding-left:1.25rem;padding-right:1.25rem}.cover{padding-left:1.25rem;padding-right:1.25rem;margin-top:1.6rem}.article-hero .crumbs{margin-bottom:1.1rem}.article-hero h1{font-size:clamp(1.7rem,7.2vw,2.15rem);line-height:1.14;max-width:none}.article-hero .dek{font-size:1.02rem}.reading-zone{padding:0 1.25rem}.post-body{font-size:1.06rem;line-height:1.75}.post-body .takeaways .box{padding:1.3rem 1.2rem 1.1rem}.author-box{grid-template-columns:1fr}}.topics{border:0;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;min-width:0}.topics legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.topics input{position:absolute;opacity:0;width:1px;height:1px;margin:0}.topics label{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border:1px solid rgba(155,97,164,.3);border-radius:999px;color:var(--blog-dim);font-size:.86rem;font-weight:500;cursor:pointer;transition:background .25s,border-color .25s,color .25s}.topics label:hover{border-color:#B37BBF;color:#fff}.topics label span{font-size:.72rem;color:var(--blog-faint);font-variant-numeric:tabular-nums}.topics input:checked+label{background:linear-gradient(135deg,#9B61A4,#B37BBF);border-color:transparent;color:#fff}.topics input:checked+label span{color:rgba(255,255,255,.85)}.topics input:focus-visible+label{outline:2px solid #04C7AA;outline-offset:3px}.feat .meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;font-size:.8rem;color:var(--blog-faint)}.grid-head{max-width:var(--blog-max);margin:3.6rem auto 0;padding:0 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}.grid-head p{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--blog-faint);font-weight:600;margin:0}.post-grid{max-width:var(--blog-max);margin:1.1rem auto 0;padding:0 1.5rem 1rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}.pcard{display:flex;flex-direction:column;border:1px solid rgba(155,97,164,.16);border-radius:18px;overflow:hidden;background:rgba(21,38,54,.38);text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}.pcard:hover{transform:translateY(-4px);border-color:rgba(155,97,164,.55);box-shadow:0 26px 60px -32px rgba(155,97,164,.6);color:inherit}.pcard .pc-art{aspect-ratio:16/9;overflow:hidden;background:#0D0D14;border-bottom:1px solid rgba(155,97,164,.14)}.pcard .pc-art img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}.pcard:hover .pc-art img{transform:scale(1.05)}.pcard .pc-body{display:flex;flex-direction:column;gap:.6rem;padding:1.3rem 1.4rem 1.4rem;flex:1}.pcard .rk{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jdi-purple-light,#B37BBF);font-weight:600}.pcard h2{font-size:1.2rem;line-height:1.25;font-weight:600;color:#fff;letter-spacing:-.01em;margin:0}.pcard:hover h2{color:#F1E4F5}.pcard p{color:var(--blog-dim);font-size:.93rem;line-height:1.55;margin:0}.pcard .pc-meta{margin-top:auto;padding-top:.5rem;display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--blog-faint)}.pcard--wide{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pcard--wide .pc-art{aspect-ratio:auto;height:100%;border-bottom:0;border-right:1px solid rgba(155,97,164,.14)}.pcard--wide .pc-body{padding:1.8rem 1.8rem 1.6rem;justify-content:center}.pcard--wide h2{font-size:1.55rem;line-height:1.18}.pcard--wide p{font-size:1rem}main:has(#t-todos:not(:checked)) .pcard--wide{grid-column:auto;display:flex}main:has(#t-todos:not(:checked)) .pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}main:has(#t-ia:checked) .pcard:not([data-tema="ia"]),main:has(#t-datos:checked) .pcard:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .pcard:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .feat-wrap,main:has(#t-automatizacion:checked) .feat-wrap{display:none}@media (max-width:1000px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.post-grid{grid-template-columns:1fr;padding:0 1.25rem 1rem}.grid-head{padding:0 1.25rem}.topics{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;padding:.2rem .1rem .35rem}.topics::-webkit-scrollbar{display:none}.topics label{flex:none}.pcard--wide{grid-column:auto;display:flex}.pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}.pcard--wide h2{font-size:1.2rem}}</style>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
         <div class="blog-topbar">
-      <a href="/" aria-label="Just Dev It — Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
-      <nav aria-label="Navegación">
+      <a href="/" aria-label="Just Dev It, inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
+      <nav aria-label="Principal">
         <a href="/blog/" class="tb-hide">Blog</a>
+        <a href="/servicios/capa-de-contexto-ia/" class="tb-hide">Context Core</a>
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
-    <main>
     </div>
+    <main id="contenido">
     <div class="read-progress" aria-hidden="true"></div>
 
     <header class="article-hero">
-      <p class="crumbs"><a href="/">Inicio</a> / <a href="/blog/">Blog</a></p>
-      <span class="blog-kicker">Web scraping · Datos</span>
-      <h1>Web scraping a escala en Chile: arquitectura, legalidad y costos</h1>
-      <p class="dek">Web scraping a escala en Chile: arquitectura, legalidad y costos reales. Cómo extraer datos públicos de forma resiliente. Cotiza tu proyecto.</p>
-      <div class="article-meta">
-        <span>2026-06-17</span><span class="dot"></span>
-        <span>7 min de lectura</span><span class="dot"></span>
-        <span>Just Dev It</span>
+      <div class="ah-inner">
+        <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+        <span class="blog-kicker">Web scraping · Datos</span>
+        <h1>Web scraping a escala en Chile: arquitectura, legalidad y costos</h1>
+        <p class="dek">Arquitectura, legalidad y costos reales para extraer datos públicos de forma resiliente.</p>
+      </div>
+      <div class="article-meta ah-rail">
+          <time datetime="2026-06-17">17 jun 2026</time><span class="dot"></span>
+          <span class="upd">Actualizado el <time datetime="2026-12-10">10 dic 2026</time></span><span class="dot"></span>
+          <span>5 min de lectura</span><span class="dot"></span>
+          <a href="#autor">Equipo Just Dev It</a>
       </div>
     </header>
 
-    <div class="cover reveal"><div class="frame"><img src="/assets/images/blog/scraping.svg" alt="Ilustración del artículo: Web scraping · Datos" width="1200" height="675" /></div></div>
+    <div class="cover"><div class="frame"><img src="/assets/images/blog/scraping.svg" alt="Ilustración del artículo: Web scraping · Datos" width="1200" height="675" /></div></div>
 
     <div class="reading-zone">
+      <details class="toc-mobile"><summary>En este artículo<span>7 secciones</span></summary><ol><li><a href="#sec-1">El problema: datos públicos que nadie puede usar</a></li><li><a href="#sec-2">Cómo se resuelve: extracción distribuida y datos limpios</a></li><li><a href="#sec-3">La arquitectura por dentro: cómo funciona</a></li><li><a href="#sec-4">Resultados: de fuentes dispersas a una base consultable</a></li><li><a href="#sec-5">Legalidad en Chile: orientación general</a></li><li><a href="#sec-6">Costos y cómo empezar</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ol></details>
       <aside class="toc-rail" aria-label="Secciones del artículo">
         <span class="toc-label">En este artículo</span>
         <ol>
@@ -446,42 +464,14 @@
           <li><a href="#sec-4"><i></i><span>Resultados: de fuentes dispersas a una base consultable</span></a></li>
           <li><a href="#sec-5"><i></i><span>Legalidad en Chile: orientación general</span></a></li>
           <li><a href="#sec-6"><i></i><span>Costos y cómo empezar</span></a></li>
+          <li><a href="#faq"><i></i><span>Preguntas frecuentes</span></a></li>
         </ol>
       </aside>
       <article class="post-body">
-        <section class="reveal lead-sec">
+        <section class="lead-sec">
           <p>Los datos que tu empresa necesita ya existen, pero están dispersos en decenas de fuentes públicas: catastros, registros, portales y boletines oficiales. Revisarlos a mano es lento, propenso a errores y se vuelve imposible cuando hablamos de millones de registros que cambian todos los días. El <strong>web scraping a escala</strong> resuelve ese problema: convierte fuentes desordenadas en un flujo de datos estructurado, actualizado y consultable.</p><p>En Just Dev It llevamos esta disciplina al extremo con nuestro producto propio, Data Inmobiliaria, que indexa <strong>9,6 millones de roles</strong> de Chile a partir de fuentes públicas. En este artículo explicamos cómo funciona una arquitectura de extracción seria, qué dice la ley chilena y cuánto cuesta un proyecto real.</p>
         </section>
-        <section id="sec-1" class="reveal">
-          <h2>El problema: datos públicos que nadie puede usar</h2>
-          <p>En Chile hay una cantidad enorme de información pública y legítima de consultar: el catastro del Servicio de Impuestos Internos, los Conservadores de Bienes Raíces, el Diario Oficial, las compras públicas y los registros financieros de la Comisión para el Mercado Financiero (CMF), entre muchas otras.</p><p>El problema no es la disponibilidad, sino el formato. Cada fuente tiene su propia estructura, sus propias trabas de navegación y sus propios cambios de maquetación sin aviso. Para un equipo comercial, legal o de inversión, eso significa horas de copiar y pegar, planillas que quedan obsoletas en días y decisiones tomadas con información incompleta.</p><ul><li><strong>Volumen:</strong> revisar manualmente millones de registros es inviable.</li><li><strong>Frecuencia:</strong> los datos cambian a diario y una foto estática pierde valor rápido.</li><li><strong>Heterogeneidad:</strong> cada fuente exige una lógica de extracción distinta.</li></ul><p>El web scraping a escala existe para eliminar ese trabajo repetitivo y dejar la información lista para analizar.</p>
-        </section>
-        <section id="sec-2" class="reveal">
-          <h2>Cómo se resuelve: extracción distribuida y datos limpios</h2>
-          <p>Un proyecto de scraping serio no es un script que corre en un computador. Es una canalización (pipeline) de datos diseñada para operar de forma continua y resistir cambios. En la práctica trabajamos con tres principios.</p><p><strong>Extracción distribuida.</strong> En lugar de un solo proceso, repartimos la carga entre varios trabajadores coordinados por un orquestador de flujos. Así se cubren muchas fuentes en paralelo sin saturar ninguna.</p><p><strong>Control de tasa y buenas prácticas.</strong> Aplicamos límites de frecuencia (rate limiting) para no sobrecargar los sitios de origen, respetamos el archivo robots.txt y los términos de uso, e identificamos nuestro tráfico de forma responsable. Extraer no significa abusar.</p><p><strong>Datos limpios desde el origen.</strong> Antes de guardar nada, deduplicamos los registros mediante un hash del contenido, de modo que el mismo dato visto en dos fuentes no se cuente dos veces. Luego usamos ingesta incremental: en cada corrida solo procesamos lo nuevo o lo que cambió, en vez de volver a bajar todo. Eso reduce costos y mantiene la base al día.</p>
-        </section>
-        <blockquote class="pullquote reveal"><span>El web scraping a escala convierte fuentes públicas dispersas (SII, Conservadores, Diario Oficial, CMF, compras públicas) en una base de datos estructurada, deduplicada y actualizada a diario.</span></blockquote>
-        <section id="sec-3" class="reveal">
-          <h2>La arquitectura por dentro: cómo funciona</h2>
-          <p>El stack que sostiene un proyecto a escala combina componentes probados. Esta es la columna vertebral típica:</p><ul><li><strong>Procesamiento en Python.</strong> Es el lenguaje base para la extracción, la limpieza y la transformación de los datos.</li><li><strong>Dos modos de extracción.</strong> Los sitios estáticos se resuelven con parseo HTTP directo, que es rápido y liviano. Los sitios con JavaScript dinámico (contenido que se arma en el navegador) se resuelven con <strong>automatización de navegador headless</strong>, que simula la navegación real para capturar lo que el usuario vería.</li><li><strong>Almacenamiento en la nube.</strong> Los datos consolidados viven en un <strong>data warehouse</strong> sobre AWS, Azure o Google Cloud, consultable con SQL y preparado para escalar a millones de filas.</li><li><strong>Resiliencia a cambios de maquetación.</strong> Cuando una fuente cambia su HTML, el sistema detecta la anomalía y aísla el componente afectado, de modo que un cambio en un sitio no rompe toda la canalización.</li></ul><p>Sobre esa base de datos limpia se puede construir lo que el negocio necesite: <strong>dashboards de BI</strong>, alertas, integraciones con tu ERP/CRM, o capas de IA. Hoy es común sumar agentes y copilotos basados en LLM (con asistentes como Claude o ChatGPT) que consultan el data warehouse mediante patrones como RAG o el Model Context Protocol (MCP), para que un usuario no técnico pregunte en lenguaje natural sobre los datos extraídos.</p>
-        </section>
-        <section id="sec-4" class="reveal">
-          <h2>Resultados: de fuentes dispersas a una base consultable</h2>
-          <p>El caso más demostrativo es nuestro propio producto. Data Inmobiliaria indexa <strong>9,6 millones de roles</strong> de Chile a partir de fuentes públicas como el catastro del SII, los Conservadores de Bienes Raíces y el Diario Oficial. Eso no se logra a mano: es el resultado de una arquitectura de extracción que corre de forma continua y se mantiene sola la mayor parte del tiempo.</p><p>El patrón se repite en proyectos a medida para distintos sectores. Una administradora de fondos (AGF) puede monitorear registros financieros de la CMF; un grupo empresarial multi-sociedad puede consolidar información de compras públicas; un estudio de cobranza judicial puede seguir publicaciones del Diario Oficial. En todos los casos, el resultado es el mismo: tareas que antes tomaban <strong>horas pasan a minutos</strong>, y la información llega estructurada y al día.</p>
-        </section>
-        <section id="sec-5" class="reveal">
-          <h2>Legalidad en Chile: orientación general</h2>
-          <p>Esta sección es orientación general y no constituye asesoría legal; cada proyecto debe revisarse con sus propios abogados. Dicho eso, hay criterios razonables y ampliamente aceptados.</p><p>Extraer <strong>datos públicos</strong> —los que cualquier persona puede consultar legítimamente en una fuente abierta— suele ser admisible. La práctica responsable implica:</p><ul><li>Respetar los <strong>términos de uso</strong> de cada sitio y el archivo <strong>robots.txt</strong>.</li><li>No sobrecargar los servidores de origen (de ahí el control de tasa).</li><li>Tratar con especial cuidado los <strong>datos personales</strong>: extraerlos sin una base de licitud es riesgoso.</li><li>Considerar la <strong>Ley 21.719</strong> de protección de datos personales y su marco de cumplimiento.</li></ul><p>La regla práctica: datos públicos y agregados, con buenas prácticas técnicas, es terreno sólido; datos personales sin justificación legal, no. Diseñamos cada proyecto para mantenerse del lado correcto de esa línea.</p>
-        </section>
-        <section id="sec-6" class="reveal">
-          <h2>Costos y cómo empezar</h2>
-          <p>No existe un precio único, porque el esfuerzo depende de variables concretas:</p><ul><li><strong>Número de fuentes</strong> a integrar y su diversidad.</li><li><strong>Volumen</strong> de registros y su crecimiento esperado.</li><li><strong>Frecuencia de actualización</strong> requerida (diaria, horaria, en tiempo casi real).</li><li><strong>Complejidad anti-bot</strong> de los sitios de origen y la dificultad de su maquetación.</li></ul><p>Cada proyecto de web scraping se cotiza según su alcance. La mejor forma de tener una cifra realista es conversar tu caso: qué fuentes, qué volumen y para qué se usará la data. Cuéntanos qué necesitas extraer y te preparamos una propuesta con la arquitectura adecuada. Todos nuestros entregables incluyen <strong>30 días de garantía post-entrega</strong>.</p>
-        </section>
-      </article>
-      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
-    </div>
-
-    <div class="takeaways reveal">
+        <aside class="takeaways" aria-label="En resumen">
       <div class="box">
         <span class="blog-kicker">En resumen</span>
         <ul>
@@ -492,9 +482,34 @@
             <li>El producto propio Data Inmobiliaria, con 9,6 millones de roles del SII, demuestra que esta arquitectura opera de forma continua y reduce tareas de horas a minutos.</li>
         </ul>
       </div>
-    </div>
-
-    <div class="faqs reveal">
+    </aside>
+        <section id="sec-1" class="v4-reveal">
+          <h2>El problema: datos públicos que nadie puede usar</h2>
+          <p>En Chile hay una cantidad enorme de información pública y legítima de consultar: el catastro del Servicio de Impuestos Internos, los Conservadores de Bienes Raíces, el Diario Oficial, las compras públicas y los registros financieros de la Comisión para el Mercado Financiero (CMF), entre muchas otras.</p><p>El problema no es la disponibilidad, sino el formato. Cada fuente tiene su propia estructura, sus propias trabas de navegación y sus propios cambios de maquetación sin aviso. Para un equipo comercial, legal o de inversión, eso significa horas de copiar y pegar, planillas que quedan obsoletas en días y decisiones tomadas con información incompleta.</p><ul><li><strong>Volumen:</strong> revisar manualmente millones de registros es inviable.</li><li><strong>Frecuencia:</strong> los datos cambian a diario y una foto estática pierde valor rápido.</li><li><strong>Heterogeneidad:</strong> cada fuente exige una lógica de extracción distinta.</li></ul><p>El web scraping a escala existe para eliminar ese trabajo repetitivo y dejar la información lista para analizar.</p>
+        </section>
+        <section id="sec-2" class="v4-reveal">
+          <h2>Cómo se resuelve: extracción distribuida y datos limpios</h2>
+          <p>Un proyecto de scraping serio no es un script que corre en un computador. Es una canalización (pipeline) de datos diseñada para operar de forma continua y resistir cambios. En la práctica trabajamos con tres principios.</p><p><strong>Extracción distribuida.</strong> En lugar de un solo proceso, repartimos la carga entre varios trabajadores coordinados por un orquestador de flujos. Así se cubren muchas fuentes en paralelo sin saturar ninguna.</p><p><strong>Control de tasa y buenas prácticas.</strong> Aplicamos límites de frecuencia (rate limiting) para no sobrecargar los sitios de origen, respetamos el archivo robots.txt y los términos de uso, e identificamos nuestro tráfico de forma responsable. Extraer no significa abusar.</p><p><strong>Datos limpios desde el origen.</strong> Antes de guardar nada, deduplicamos los registros mediante un hash del contenido, de modo que el mismo dato visto en dos fuentes no se cuente dos veces. Luego usamos ingesta incremental: en cada corrida solo procesamos lo nuevo o lo que cambió, en vez de volver a bajar todo. Eso reduce costos y mantiene la base al día.</p>
+        </section>
+        <blockquote class="pullquote v4-reveal"><span>El web scraping a escala convierte fuentes públicas dispersas (SII, Conservadores, Diario Oficial, CMF, compras públicas) en una base de datos estructurada, deduplicada y actualizada a diario.</span></blockquote>
+        <section id="sec-3" class="v4-reveal">
+          <h2>La arquitectura por dentro: cómo funciona</h2>
+          <p>El stack que sostiene un proyecto a escala combina componentes probados. Esta es la columna vertebral típica:</p><ul><li><strong>Procesamiento en Python.</strong> Es el lenguaje base para la extracción, la limpieza y la transformación de los datos.</li><li><strong>Dos modos de extracción.</strong> Los sitios estáticos se resuelven con parseo HTTP directo, que es rápido y liviano. Los sitios con JavaScript dinámico (contenido que se arma en el navegador) se resuelven con <strong>automatización de navegador headless</strong>, que simula la navegación real para capturar lo que el usuario vería.</li><li><strong>Almacenamiento en la nube.</strong> Los datos consolidados viven en un <strong>data warehouse</strong> sobre AWS, Azure o Google Cloud, consultable con SQL y preparado para escalar a millones de filas.</li><li><strong>Resiliencia a cambios de maquetación.</strong> Cuando una fuente cambia su HTML, el sistema detecta la anomalía y aísla el componente afectado, de modo que un cambio en un sitio no rompe toda la canalización.</li></ul><p>Sobre esa base de datos limpia se puede construir lo que el negocio necesite: <strong>dashboards de BI</strong>, alertas, integraciones con tu ERP/CRM, o capas de IA. Hoy es común sumar agentes y copilotos basados en LLM (con asistentes como Claude o ChatGPT) que consultan el data warehouse mediante patrones como RAG o el Model Context Protocol (MCP), para que un usuario no técnico pregunte en lenguaje natural sobre los datos extraídos.</p>
+        </section>
+        <section id="sec-4" class="v4-reveal">
+          <h2>Resultados: de fuentes dispersas a una base consultable</h2>
+          <p>El caso más demostrativo es nuestro propio producto. Data Inmobiliaria indexa <strong>9,6 millones de roles</strong> de Chile a partir de fuentes públicas como el catastro del SII, los Conservadores de Bienes Raíces y el Diario Oficial. Eso no se logra a mano: es el resultado de una arquitectura de extracción que corre de forma continua y se mantiene sola la mayor parte del tiempo.</p><p>El patrón se repite en proyectos a medida para distintos sectores. Una administradora de fondos (AGF) puede monitorear registros financieros de la CMF; un grupo empresarial multi-sociedad puede consolidar información de compras públicas; un estudio de cobranza judicial puede seguir publicaciones del Diario Oficial. En todos los casos, el resultado es el mismo: tareas que antes tomaban <strong>horas pasan a minutos</strong>, y la información llega estructurada y al día.</p>
+        </section>
+        <section id="sec-5" class="v4-reveal">
+          <h2>Legalidad en Chile: orientación general</h2>
+          <p>Esta sección es orientación general y no constituye asesoría legal; cada proyecto debe revisarse con sus propios abogados. Dicho eso, hay criterios razonables y ampliamente aceptados.</p><p>Extraer <strong>datos públicos</strong>, los que cualquier persona puede consultar legítimamente en una fuente abierta, suele ser admisible. La práctica responsable implica:</p><ul><li>Respetar los <strong>términos de uso</strong> de cada sitio y el archivo <strong>robots.txt</strong>.</li><li>No sobrecargar los servidores de origen (de ahí el control de tasa).</li><li>Tratar con especial cuidado los <strong>datos personales</strong>: extraerlos sin una base de licitud es riesgoso.</li><li>Considerar la <strong>Ley 21.719</strong> de protección de datos personales y su marco de cumplimiento.</li></ul><p>La regla práctica: datos públicos y agregados, con buenas prácticas técnicas, es terreno sólido; datos personales sin justificación legal, no. Diseñamos cada proyecto para mantenerse del lado correcto de esa línea.</p>
+        </section>
+        <section id="sec-6" class="v4-reveal">
+          <h2>Costos y cómo empezar</h2>
+          <p>No existe un precio único, porque el esfuerzo depende de variables concretas:</p><ul><li><strong>Número de fuentes</strong> a integrar y su diversidad.</li><li><strong>Volumen</strong> de registros y su crecimiento esperado.</li><li><strong>Frecuencia de actualización</strong> requerida (diaria, horaria, en tiempo casi real).</li><li><strong>Complejidad anti-bot</strong> de los sitios de origen y la dificultad de su maquetación.</li></ul><p>Cada proyecto de web scraping se cotiza según su alcance. La mejor forma de tener una cifra realista es conversar tu caso: qué fuentes, qué volumen y para qué se usará la data. Cuéntanos qué necesitas extraer y te preparamos una propuesta con la arquitectura adecuada. Todos nuestros entregables incluyen <strong>30 días de garantía post-entrega</strong>.</p>
+        </section>
+      
+        <section id="faq" class="faqs v4-reveal">
       <span class="blog-kicker">FAQ</span>
       <h2>Preguntas frecuentes</h2>
       <details class="q">
@@ -525,9 +540,24 @@
         <summary>¿Para qué sirve tener los datos extraídos en un data warehouse?</summary>
         <p>Una vez que los datos están limpios, deduplicados y centralizados en un data warehouse en la nube (AWS, Azure o Google Cloud), se vuelven consultables con SQL y se pueden conectar a dashboards de BI, alertas, tu ERP/CRM o capas de IA. Incluso es posible sumar copilotos basados en LLM (con asistentes como Claude o ChatGPT) para que un usuario no técnico pregunte sobre los datos en lenguaje natural.</p>
       </details>
+        </section>
+        <nav class="next-steps v4-reveal" aria-label="Servicios relacionados">
+          <p class="blog-kicker">Para llevarlo a tu empresa</p>
+          <ul><li><a href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">→</i></a></li><li><a href="/casos/data-inmobiliaria/"><strong>Caso Data Inmobiliaria</strong><span>Nuestra plataforma de datos inmobiliarios con IA, en producción.</span><i aria-hidden="true">→</i></a></li><li><a href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">→</i></a></li></ul>
+        </nav>
+        <aside class="author-box" id="autor" aria-label="Quién escribe">
+          <img src="/assets/images/Desktop/Isotipo_morado.svg" alt="" width="46" height="46" loading="lazy" />
+          <div>
+            <p class="ab-k">Escrito por</p>
+            <p class="ab-n">Equipo Just Dev It</p>
+            <p class="ab-d">Consultora chilena de software, datos e IA, fundada en 2023 por Joaquín Espíldora (CEO) y Matías Cánepa (CTO). Construimos Data Inmobiliaria, nuestro producto propio, y conectamos la IA con los datos de las empresas mediante <a href="/servicios/capa-de-contexto-ia/">Context Core</a>. <a href="/#nosotros">Conoce al equipo</a>.</p>
+          </div>
+        </aside>
+      </article>
+      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
     </div>
 
-    <section class="related reveal">
+    <section class="related v4-reveal">
       <span class="blog-kicker">Sigue leyendo</span>
       <div class="related-grid">
         <a class="rcard" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">

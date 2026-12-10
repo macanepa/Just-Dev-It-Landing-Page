@@ -98,9 +98,14 @@
       "headline": "Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa",
       "description": "Cómo conectar IA y LLM a los datos de tu empresa cumpliendo la Ley 21.719: solo lectura, datos en tu entorno, trazabilidad y minimización. Cotiza tu proyecto.",
       "datePublished": "2026-06-17",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-10",
       "inLanguage": "es-CL",
-      "image": "https://justdev.it/assets/images/blog/compliance.svg",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/compliance.svg",
+        "width": 1200,
+        "height": 675
+      },
       "url": "https://justdev.it/blog/cumplir-ley-21719-ia-datos-empresa/",
       "mainEntityOfPage": "https://justdev.it/blog/cumplir-ley-21719-ia-datos-empresa/",
       "author": {
@@ -108,6 +113,12 @@
       },
       "publisher": {
         "@id": "https://justdev.it/#organization"
+      },
+      "articleSection": "IA, Cumplimiento",
+      "wordCount": 1075,
+      "timeRequired": "PT5M",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
       }
     },
     {
@@ -158,7 +169,7 @@
           "name": "¿Qué es la trazabilidad o responsabilidad (accountability) en este contexto?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Es la capacidad de demostrar, con evidencia, qué hizo el sistema con los datos. En nuestra arquitectura cada consulta del agente queda registrada —qué se preguntó, qué fuente respondió y para qué usuario—, y cada respuesta es trazable hasta su origen: la consulta SQL o el documento citado. Eso permite reconstruir cualquier acceso y responder ante una auditoría o el ejercicio de derechos de un titular, que es justamente lo que el principio de responsabilidad de la Ley 21.719 espera de las empresas."
+            "text": "Es la capacidad de demostrar, con evidencia, qué hizo el sistema con los datos. En nuestra arquitectura cada consulta del agente queda registrada (qué se preguntó, qué fuente respondió y para qué usuario), y cada respuesta es trazable hasta su origen: la consulta SQL o el documento citado. Eso permite reconstruir cualquier acceso y responder ante una auditoría o el ejercicio de derechos de un titular, que es justamente lo que el principio de responsabilidad de la Ley 21.719 espera de las empresas."
           }
         },
         {
@@ -405,38 +416,45 @@
     </style>
 
   <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+    <style id="diseno-v4">/* Diseño v4 del blog:eje editorial alineado al texto,índice móvil,resumen arriba,siguientes pasos y autor. Fuente:Just-Dev-It-Landing-tools/blog_v4.py */:root{--measure:43rem}.skip-link{position:absolute;left:1rem;top:-3.5rem;z-index:120;background:#F1F5F9;color:#0A0E1A;padding:.6rem 1.1rem;border-radius:999px;font-weight:600;font-size:.88rem;transition:top .2s}.skip-link:focus{top:.7rem;color:#0A0E1A}.blog-topbar{padding:.85rem clamp(1rem,3vw,2rem)}.blog-topbar nav{gap:1.5rem}.blog-topbar nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-decoration-color:#9B61A4;text-decoration-thickness:2px;text-underline-offset:.5rem}@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.read-progress{width:100%!important;transform-origin:0 50%;transform:scaleX(0);animation:v4-bar linear both;animation-timeline:scroll(root)}.spine .fill{height:100%!important;transform-origin:50% 0;transform:scaleY(0);animation:v4-spine linear both;animation-timeline:scroll(root)}}}@keyframes v4-bar{to{transform:scaleX(1)}}@keyframes v4-spine{to{transform:scaleY(1)}}.article-hero,.cover{display:grid;grid-template-columns:15rem minmax(0,var(--measure)) minmax(0,1fr);column-gap:2.6rem;max-width:var(--blog-max);margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem;text-align:left}.article-hero{padding-top:3.4rem}.article-hero>.ah-inner,.cover>.frame{grid-column:2/4}.article-hero .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 1.5rem;font-size:.8rem;color:var(--blog-faint)}.article-hero .crumbs a{color:var(--blog-dim)}.article-hero .blog-kicker{padding:.4rem .85rem;border:1px solid rgba(179,123,191,.35);border-radius:999px;background:rgba(155,97,164,.1);letter-spacing:.18em;font-size:.68rem}.article-hero h1{margin:1.15rem 0 0;max-width:19ch;font-size:clamp(2.2rem,4.4vw,3.55rem);line-height:1.05;letter-spacing:-.025em}.article-hero .dek{margin:1.3rem 0 0;max-width:40rem;font-size:1.2rem;line-height:1.6;color:#B8C2D6}.article-meta{justify-content:flex-start;margin:1.7rem 0 0;gap:.5rem 1rem;font-size:.84rem}.article-hero>.ah-rail{grid-column:1;grid-row:1;align-self:end;flex-direction:column;align-items:flex-start;gap:.5rem;margin:0 0 .45rem;padding-left:1rem;border-left:2px solid rgba(155,97,164,.4)}.article-hero>.ah-inner{grid-row:1}.ah-rail .dot{display:none}.article-meta .upd time{color:inherit}.article-meta time{color:var(--blog-dim)}.article-meta .upd{color:#26E0C0}.article-meta a{color:var(--blog-dim);text-decoration:none;border-bottom:1px solid rgba(179,123,191,.4)}.article-meta a:hover{color:#fff}.cover{margin-top:2.4rem}.cover .frame{box-shadow:0 40px 100px -48px rgba(155,97,164,.55)}.reading-zone{--blog-max:80rem}.toc-rail{top:96px}.toc-mobile{display:none}.post-body{font-size:1.125rem;line-height:1.8}.post-body section{scroll-margin-top:92px}.post-body h2{font-size:clamp(1.5rem,2.5vw,1.95rem)}.post-body .takeaways{max-width:none;margin:2.2rem 0 2.8rem;padding:0}.post-body .takeaways .box{padding:1.6rem 1.7rem 1.35rem;border-radius:18px;border:1px solid rgba(4,199,170,.3);background:linear-gradient(160deg,rgba(4,199,170,.09),rgba(155,97,164,.07) 60%,rgba(21,38,54,.45))}.post-body .takeaways .blog-kicker{color:#26E0C0;margin-bottom:.55rem}.post-body .takeaways ul{margin:0}.post-body .takeaways li{font-size:1rem;line-height:1.6;margin:.6rem 0;padding-left:1.6rem}.post-body .takeaways li::before{content:"→";width:auto;height:auto;border-radius:0;background:none;top:0;color:#26E0C0;font-weight:700}.post-body .faqs{max-width:none;margin:3.4rem 0 0;padding:0}.post-body .faqs>.blog-kicker{display:none}.post-body .faqs h2{margin-top:.6rem}.post-body details.q summary{font-size:1.04rem;transition:color .2s}.post-body details.q summary:hover{color:#D4A5E0}.post-body details.q p{font-size:1rem}.next-steps{margin:3.2rem 0 0}.next-steps ul{display:grid;gap:.75rem;margin:.9rem 0 0!important;padding:0;list-style:none}.post-body .next-steps li{padding:0;margin:0}.post-body .next-steps li::before{display:none}.post-body .next-steps a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1rem;align-items:center;padding:1rem 1.25rem;border:1px solid rgba(155,97,164,.24);border-radius:14px;background:rgba(21,38,54,.45);text-decoration:none;transition:border-color .25s,background .25s,transform .25s}.post-body .next-steps a:hover{border-color:#9B61A4;background:rgba(155,97,164,.1);transform:translateY(-2px)}.post-body .next-steps strong{grid-column:1;font-size:1rem}.post-body .next-steps span{grid-column:1;color:var(--blog-dim);font-size:.9rem;line-height:1.45}.post-body .next-steps i{grid-column:2;grid-row:1/3;font-style:normal;color:#B37BBF;font-size:1.2rem;transition:transform .25s}.post-body .next-steps a:hover i{transform:translateX(4px)}.author-box{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.1rem;align-items:start;margin:2.8rem 0 0;padding:1.6rem 0;border-top:1px solid rgba(155,97,164,.22);border-bottom:1px solid rgba(155,97,164,.22)}.author-box img{width:46px;height:46px;padding:10px;border-radius:12px;background:rgba(155,97,164,.14);border:1px solid rgba(155,97,164,.3)}.post-body .author-box p{margin:0}.author-box .ab-k{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blog-faint);font-weight:600}.post-body .author-box .ab-n{color:#fff;font-weight:600;font-size:1.05rem;margin:.15rem 0 .45rem}.author-box .ab-d{font-size:.95rem;line-height:1.65;color:var(--blog-dim)}.cc-hint{margin:1.4rem 0 0;font-size:.95rem;color:var(--blog-dim)}.cc-hint a{color:#D4A5E0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(212,165,224,.45)}.related{margin-top:4.5rem}.rcard{background:rgba(21,38,54,.35)}.rcard .rc-body{padding:1.15rem 1.25rem 1.35rem}.final-cta{margin-top:4.5rem}@media (max-width:1080px){.article-hero,.cover{grid-template-columns:minmax(0,46rem);justify-content:center}.article-hero>.ah-inner,.cover>.frame{grid-column:1}.article-hero>.ah-rail{grid-column:1;grid-row:2;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.45rem 1.1rem;margin:1.4rem 0 0;padding-left:0;border-left:0}.reading-zone .post-body{grid-column:1}.toc-mobile{display:block;grid-column:1;margin:0 0 2.2rem;border:1px solid rgba(155,97,164,.26);border-radius:16px;background:rgba(21,38,54,.55)}.toc-mobile summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;font-weight:600;color:#fff;font-size:.95rem}.toc-mobile summary::-webkit-details-marker{display:none}.toc-mobile summary span{font-weight:400;color:var(--blog-faint);font-size:.82rem;margin-left:auto}.toc-mobile summary::after{content:"+";color:#B37BBF;font-size:1.3rem;line-height:1}.toc-mobile[open] summary::after{content:"−"}.toc-mobile ol{margin:0;padding:0 1.2rem 1.1rem 2.5rem;color:var(--blog-faint);font-size:.92rem;line-height:1.45}.toc-mobile li{margin:.55rem 0}.toc-mobile a{color:var(--blog-dim);text-decoration:none}.toc-mobile a:hover{color:#fff}}@media (max-width:600px){.article-hero{padding-top:2.2rem;padding-left:1.25rem;padding-right:1.25rem}.cover{padding-left:1.25rem;padding-right:1.25rem;margin-top:1.6rem}.article-hero .crumbs{margin-bottom:1.1rem}.article-hero h1{font-size:clamp(1.7rem,7.2vw,2.15rem);line-height:1.14;max-width:none}.article-hero .dek{font-size:1.02rem}.reading-zone{padding:0 1.25rem}.post-body{font-size:1.06rem;line-height:1.75}.post-body .takeaways .box{padding:1.3rem 1.2rem 1.1rem}.author-box{grid-template-columns:1fr}}.topics{border:0;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;min-width:0}.topics legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.topics input{position:absolute;opacity:0;width:1px;height:1px;margin:0}.topics label{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border:1px solid rgba(155,97,164,.3);border-radius:999px;color:var(--blog-dim);font-size:.86rem;font-weight:500;cursor:pointer;transition:background .25s,border-color .25s,color .25s}.topics label:hover{border-color:#B37BBF;color:#fff}.topics label span{font-size:.72rem;color:var(--blog-faint);font-variant-numeric:tabular-nums}.topics input:checked+label{background:linear-gradient(135deg,#9B61A4,#B37BBF);border-color:transparent;color:#fff}.topics input:checked+label span{color:rgba(255,255,255,.85)}.topics input:focus-visible+label{outline:2px solid #04C7AA;outline-offset:3px}.feat .meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;font-size:.8rem;color:var(--blog-faint)}.grid-head{max-width:var(--blog-max);margin:3.6rem auto 0;padding:0 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}.grid-head p{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--blog-faint);font-weight:600;margin:0}.post-grid{max-width:var(--blog-max);margin:1.1rem auto 0;padding:0 1.5rem 1rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}.pcard{display:flex;flex-direction:column;border:1px solid rgba(155,97,164,.16);border-radius:18px;overflow:hidden;background:rgba(21,38,54,.38);text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}.pcard:hover{transform:translateY(-4px);border-color:rgba(155,97,164,.55);box-shadow:0 26px 60px -32px rgba(155,97,164,.6);color:inherit}.pcard .pc-art{aspect-ratio:16/9;overflow:hidden;background:#0D0D14;border-bottom:1px solid rgba(155,97,164,.14)}.pcard .pc-art img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}.pcard:hover .pc-art img{transform:scale(1.05)}.pcard .pc-body{display:flex;flex-direction:column;gap:.6rem;padding:1.3rem 1.4rem 1.4rem;flex:1}.pcard .rk{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jdi-purple-light,#B37BBF);font-weight:600}.pcard h2{font-size:1.2rem;line-height:1.25;font-weight:600;color:#fff;letter-spacing:-.01em;margin:0}.pcard:hover h2{color:#F1E4F5}.pcard p{color:var(--blog-dim);font-size:.93rem;line-height:1.55;margin:0}.pcard .pc-meta{margin-top:auto;padding-top:.5rem;display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--blog-faint)}.pcard--wide{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pcard--wide .pc-art{aspect-ratio:auto;height:100%;border-bottom:0;border-right:1px solid rgba(155,97,164,.14)}.pcard--wide .pc-body{padding:1.8rem 1.8rem 1.6rem;justify-content:center}.pcard--wide h2{font-size:1.55rem;line-height:1.18}.pcard--wide p{font-size:1rem}main:has(#t-todos:not(:checked)) .pcard--wide{grid-column:auto;display:flex}main:has(#t-todos:not(:checked)) .pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}main:has(#t-ia:checked) .pcard:not([data-tema="ia"]),main:has(#t-datos:checked) .pcard:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .pcard:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .feat-wrap,main:has(#t-automatizacion:checked) .feat-wrap{display:none}@media (max-width:1000px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.post-grid{grid-template-columns:1fr;padding:0 1.25rem 1rem}.grid-head{padding:0 1.25rem}.topics{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;padding:.2rem .1rem .35rem}.topics::-webkit-scrollbar{display:none}.topics label{flex:none}.pcard--wide{grid-column:auto;display:flex}.pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}.pcard--wide h2{font-size:1.2rem}}</style>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
         <div class="blog-topbar">
-      <a href="/" aria-label="Just Dev It — Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
-      <nav aria-label="Navegación">
+      <a href="/" aria-label="Just Dev It, inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
+      <nav aria-label="Principal">
         <a href="/blog/" class="tb-hide">Blog</a>
+        <a href="/servicios/capa-de-contexto-ia/" class="tb-hide">Context Core</a>
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
-    <main>
     </div>
+    <main id="contenido">
     <div class="read-progress" aria-hidden="true"></div>
 
     <header class="article-hero">
-      <p class="crumbs"><a href="/">Inicio</a> / <a href="/blog/">Blog</a></p>
-      <span class="blog-kicker">IA · Cumplimiento</span>
-      <h1>Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa</h1>
-      <p class="dek">Cómo conectar IA y LLM a los datos de tu empresa cumpliendo la Ley 21.719: solo lectura, datos en tu entorno, trazabilidad y minimización. Cotiza tu proyecto.</p>
-      <div class="article-meta">
-        <span>2026-06-17</span><span class="dot"></span>
-        <span>6 min de lectura</span><span class="dot"></span>
-        <span>Just Dev It</span>
+      <div class="ah-inner">
+        <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+        <span class="blog-kicker">IA · Cumplimiento</span>
+        <h1>Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa</h1>
+        <p class="dek">Solo lectura, datos en tu entorno, trazabilidad y minimización: qué pide la ley y cómo se diseña la arquitectura.</p>
+      </div>
+      <div class="article-meta ah-rail">
+          <time datetime="2026-06-17">17 jun 2026</time><span class="dot"></span>
+          <span class="upd">Actualizado el <time datetime="2026-12-10">10 dic 2026</time></span><span class="dot"></span>
+          <span>5 min de lectura</span><span class="dot"></span>
+          <a href="#autor">Equipo Just Dev It</a>
       </div>
     </header>
 
-    <div class="cover reveal"><div class="frame"><img src="/assets/images/blog/compliance.svg" alt="Ilustración del artículo: IA · Cumplimiento" width="1200" height="675" /></div></div>
+    <div class="cover"><div class="frame"><img src="/assets/images/blog/compliance.svg" alt="Ilustración del artículo: IA · Cumplimiento" width="1200" height="675" /></div></div>
 
     <div class="reading-zone">
+      <details class="toc-mobile"><summary>En este artículo<span>6 secciones</span></summary><ol><li><a href="#sec-1">El riesgo real de enchufar un LLM a tus datos</a></li><li><a href="#sec-2">La postura técnica: solo lectura, acotado y dentro de tu entorno</a></li><li><a href="#sec-3">Cómo funciona un servidor MCP gobernado</a></li><li><a href="#sec-4">Casos de uso donde el cumplimiento es innegociable</a></li><li><a href="#sec-5">Legalidad: qué resuelve la tecnología y qué no</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ol></details>
       <aside class="toc-rail" aria-label="Secciones del artículo">
         <span class="toc-label">En este artículo</span>
         <ol>
@@ -445,38 +463,14 @@
           <li><a href="#sec-3"><i></i><span>Cómo funciona un servidor MCP gobernado</span></a></li>
           <li><a href="#sec-4"><i></i><span>Casos de uso donde el cumplimiento es innegociable</span></a></li>
           <li><a href="#sec-5"><i></i><span>Legalidad: qué resuelve la tecnología y qué no</span></a></li>
+          <li><a href="#faq"><i></i><span>Preguntas frecuentes</span></a></li>
         </ol>
       </aside>
       <article class="post-body">
-        <section class="reveal lead-sec">
-          <p>Conectar un modelo de lenguaje a los datos de tu empresa es la forma más rápida de pasar de "tenemos datos" a "le preguntamos al sistema en lenguaje natural y responde". El problema es que esa misma conexión, mal diseñada, puede exponer datos personales sin base de licitud, sacar información del entorno donde debe vivir y dejarte sin rastro de quién consultó qué. Con la <strong>Ley 21.719 de Protección de Datos Personales</strong> exigible desde el 15 de octubre de 2027 y multas que pueden llegar al 2-4% de los ingresos anuales según la infracción, improvisar esta arquitectura dejó de ser una opción.</p><p>La buena noticia: cumplir no significa renunciar a la IA. Significa diseñar la conexión con los controles correctos desde el primer día. En Just Dev It conectamos agentes de IA y servidores MCP a datos empresariales con una postura técnica clara —solo lectura, datos en tu entorno, minimización y trazabilidad— pensada para soportar el escrutinio de un sector regulado. <strong>Esto es orientación técnica general, no asesoría legal:</strong> cada caso debe validarse con tu área legal o tu DPO.</p>
+        <section class="lead-sec">
+          <p>Conectar un modelo de lenguaje a los datos de tu empresa es la forma más rápida de pasar de "tenemos datos" a "le preguntamos al sistema en lenguaje natural y responde". El problema es que esa misma conexión, mal diseñada, puede exponer datos personales sin base de licitud, sacar información del entorno donde debe vivir y dejarte sin rastro de quién consultó qué. Con la <strong>Ley 21.719 de Protección de Datos Personales</strong> exigible desde el 15 de octubre de 2027 y multas que pueden llegar al 2-4% de los ingresos anuales según la infracción, improvisar esta arquitectura dejó de ser una opción.</p><p>La buena noticia: cumplir no significa renunciar a la IA. Significa diseñar la conexión con los controles correctos desde el primer día. En Just Dev It conectamos agentes de IA y servidores MCP a datos empresariales con una postura técnica clara (solo lectura, datos en tu entorno, minimización y trazabilidad), pensada para soportar el escrutinio de un sector regulado. <strong>Esto es orientación técnica general, no asesoría legal:</strong> cada caso debe validarse con tu área legal o tu DPO.</p>
         </section>
-        <section id="sec-1" class="reveal">
-          <h2>El riesgo real de enchufar un LLM a tus datos</h2>
-          <p>El error más común es tratar al modelo de IA como un usuario más con acceso total a la base de datos. Cuando eso ocurre, aparecen tres riesgos concretos que la Ley 21.719 castiga:</p><ul><li><strong>Exposición sin base de licitud:</strong> el modelo accede a datos personales (RUT, remuneraciones, datos de clientes, antecedentes) sin que exista una finalidad lícita y declarada para ese tratamiento.</li><li><strong>Pérdida de trazabilidad:</strong> nadie puede reconstruir qué consultó el sistema, cuándo y para quién. Sin ese rastro es imposible demostrar el principio de responsabilidad que la ley exige.</li><li><strong>Sobre-exposición:</strong> se entrega al modelo mucho más de lo que necesita para responder. Si una consulta solo requiere un total agregado, no hay razón para exponer el detalle persona por persona.</li></ul><p>La Ley 21.719 ordena estos riesgos en principios: <strong>licitud, finalidad, proporcionalidad/minimización y responsabilidad</strong>. Una IA conforme no es la que evita el riesgo apagándose, sino la que está diseñada para respetar esos principios en cada consulta.</p>
-        </section>
-        <section id="sec-2" class="reveal">
-          <h2>La postura técnica: solo lectura, acotado y dentro de tu entorno</h2>
-          <p>Nuestra arquitectura para una IA conforme se apoya en cinco controles que se refuerzan entre sí:</p><ul><li><strong>Acceso de solo lectura y acotado:</strong> un servidor MCP (Model Context Protocol) define exactamente qué puede consultar el modelo y qué no. El modelo nunca escribe, borra ni modifica; solo lee lo que se le habilitó de forma explícita.</li><li><strong>Los datos permanecen en tu entorno:</strong> la capa de IA se monta sobre tu infraestructura existente. Tus datos no se copian a servidores de terceros ni salen del perímetro que tú controlas.</li><li><strong>Minimización:</strong> se expone solo lo necesario para responder. El servidor MCP actúa como filtro entre el modelo y tus fuentes, evitando que el detalle personal salga cuando basta con un agregado.</li><li><strong>Trazabilidad y auditoría:</strong> cada consulta queda registrada —qué se preguntó, qué fuente respondió, para qué usuario— de modo que cualquier acceso es reconstruible.</li><li><strong>Proveedores de LLM empresariales serios:</strong> trabajamos con proveedores que, en sus planes empresariales, no entrenan sus modelos con los datos del cliente.</li></ul><p>Estos controles son la traducción técnica directa de los principios de la ley: el acceso acotado responde a la finalidad, la minimización a la proporcionalidad y la trazabilidad a la responsabilidad.</p>
-        </section>
-        <blockquote class="pullquote reveal"><span>La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 2-4% de los ingresos anuales según la infracción; conectar IA a tus datos sin controles aumenta la exposición.</span></blockquote>
-        <section id="sec-3" class="reveal">
-          <h2>Cómo funciona un servidor MCP gobernado</h2>
-          <p>El servidor MCP es la pieza que convierte "el modelo puede leer la base de datos" en "el modelo puede consultar exactamente estas operaciones, de esta forma". En la práctica:</p><ul><li>Tú defines un catálogo de consultas y fuentes permitidas. Todo lo que no está en ese catálogo, no existe para el modelo.</li><li>El acceso a los sistemas fuente —tu <strong>data warehouse en la nube</strong>, tu ERP/CRM, tus documentos— es siempre de solo lectura, con consultas <strong>SQL</strong> gobernadas por reglas de seguridad.</li><li>Cuando el agente responde sobre documentos, cita el documento de origen; cuando consulta datos estructurados, la respuesta es trazable hasta la consulta que la generó. Nada es una caja negra.</li><li>La capa se construye con <strong>Python</strong> y se despliega sobre tu infraestructura existente (<strong>AWS</strong>, <strong>Azure</strong> o <strong>Google Cloud</strong>), sin reemplazar lo que ya tienes.</li></ul><p>El resultado es que un usuario pregunta en lenguaje natural —"¿cuánto facturamos en la zona sur el trimestre pasado?"— y recibe una respuesta verificable, sin escribir una sola consulta y sin que el modelo haya tenido acceso a nada fuera de su mandato.</p>
-        </section>
-        <section id="sec-4" class="reveal">
-          <h2>Casos de uso donde el cumplimiento es innegociable</h2>
-          <p>La diferencia entre una IA conforme y una improvisada se vuelve crítica en sectores regulados, donde el dato personal y el secreto comercial conviven en las mismas tablas:</p><ul><li>Un <strong>fondo de inversión o AGF</strong> que quiere consultar carteras y reporting en lenguaje natural, manteniendo cada cifra trazable a su fuente y sin que la información salga del entorno.</li><li>Un <strong>estudio de cobranza judicial</strong> que necesita responder sobre miles de causas sin exponer datos personales de deudores más allá de lo estrictamente necesario para cada consulta.</li><li>Una <strong>generadora hidroeléctrica</strong> o un <strong>grupo multi-sociedad</strong> que centraliza datos operacionales y financieros y quiere un copiloto interno gobernado por usuario.</li></ul><p>Nuestro propio producto de datos inmobiliarios demuestra la arquitectura en producción: expone un servidor MCP que permite consultar <strong>9,6 millones de roles</strong> en lenguaje natural, de solo lectura y con cada respuesta trazable. La misma lógica de agente gobernado se aplica a tus datos internos, y consultas que antes tomaban horas pasan a resolverse en cerca de dos minutos.</p>
-        </section>
-        <section id="sec-5" class="reveal">
-          <h2>Legalidad: qué resuelve la tecnología y qué no</h2>
-          <p>Es importante ser claros sobre el límite de lo que la arquitectura aporta. Los controles técnicos —solo lectura, datos en tu entorno, minimización, trazabilidad— construyen las condiciones para tratar datos personales de forma responsable y demostrable. Pero la conformidad con la Ley 21.719 no es solo técnica: incluye bases de licitud, finalidades declaradas, derechos de los titulares y la mirada de tu área legal.</p><p><strong>Por eso insistimos: lo anterior es orientación técnica general y no constituye asesoría legal.</strong> Diseñamos la solución para que sea defendible y la validamos con tu área legal o tu DPO, que es quien determina las bases de tratamiento aplicables a tu caso. La tecnología no reemplaza esa validación; la habilita.</p>
-        </section>
-      </article>
-      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
-    </div>
-
-    <div class="takeaways reveal">
+        <aside class="takeaways" aria-label="En resumen">
       <div class="box">
         <span class="blog-kicker">En resumen</span>
         <ul>
@@ -487,9 +481,30 @@
             <li>Todo lo anterior es orientación técnica general y no asesoría legal: el cumplimiento debe validarse con tu área legal o DPO.</li>
         </ul>
       </div>
-    </div>
-
-    <div class="faqs reveal">
+    </aside>
+        <section id="sec-1" class="v4-reveal">
+          <h2>El riesgo real de enchufar un LLM a tus datos</h2>
+          <p>El error más común es tratar al modelo de IA como un usuario más con acceso total a la base de datos. Cuando eso ocurre, aparecen tres riesgos concretos que la Ley 21.719 castiga:</p><ul><li><strong>Exposición sin base de licitud:</strong> el modelo accede a datos personales (RUT, remuneraciones, datos de clientes, antecedentes) sin que exista una finalidad lícita y declarada para ese tratamiento.</li><li><strong>Pérdida de trazabilidad:</strong> nadie puede reconstruir qué consultó el sistema, cuándo y para quién. Sin ese rastro es imposible demostrar el principio de responsabilidad que la ley exige.</li><li><strong>Sobre-exposición:</strong> se entrega al modelo mucho más de lo que necesita para responder. Si una consulta solo requiere un total agregado, no hay razón para exponer el detalle persona por persona.</li></ul><p>La Ley 21.719 ordena estos riesgos en principios: <strong>licitud, finalidad, proporcionalidad/minimización y responsabilidad</strong>. Una IA conforme no es la que evita el riesgo apagándose, sino la que está diseñada para respetar esos principios en cada consulta.</p>
+        </section>
+        <section id="sec-2" class="v4-reveal">
+          <h2>La postura técnica: solo lectura, acotado y dentro de tu entorno</h2>
+          <p>Nuestra arquitectura para una IA conforme se apoya en cinco controles que se refuerzan entre sí:</p><ul><li><strong>Acceso de solo lectura y acotado:</strong> un servidor MCP (Model Context Protocol) define exactamente qué puede consultar el modelo y qué no. El modelo nunca escribe, borra ni modifica; solo lee lo que se le habilitó de forma explícita.</li><li><strong>Los datos permanecen en tu entorno:</strong> la capa de IA se monta sobre tu infraestructura existente. Tus datos no se copian a servidores de terceros ni salen del perímetro que tú controlas.</li><li><strong>Minimización:</strong> se expone solo lo necesario para responder. El servidor MCP actúa como filtro entre el modelo y tus fuentes, evitando que el detalle personal salga cuando basta con un agregado.</li><li><strong>Trazabilidad y auditoría:</strong> cada consulta queda registrada (qué se preguntó, qué fuente respondió, para qué usuario), de modo que cualquier acceso es reconstruible.</li><li><strong>Proveedores de LLM empresariales serios:</strong> trabajamos con proveedores que, en sus planes empresariales, no entrenan sus modelos con los datos del cliente.</li></ul><p>Estos controles son la traducción técnica directa de los principios de la ley: el acceso acotado responde a la finalidad, la minimización a la proporcionalidad y la trazabilidad a la responsabilidad.</p>
+        </section>
+        <blockquote class="pullquote v4-reveal"><span>La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 2-4% de los ingresos anuales según la infracción; conectar IA a tus datos sin controles aumenta la exposición.</span></blockquote>
+        <section id="sec-3" class="v4-reveal">
+          <h2>Cómo funciona un servidor MCP gobernado</h2>
+          <p>El servidor MCP es la pieza que convierte "el modelo puede leer la base de datos" en "el modelo puede consultar exactamente estas operaciones, de esta forma". En la práctica:</p><ul><li>Tú defines un catálogo de consultas y fuentes permitidas. Todo lo que no está en ese catálogo, no existe para el modelo.</li><li>El acceso a los sistemas fuente (tu <strong>data warehouse en la nube</strong>, tu ERP/CRM, tus documentos) es siempre de solo lectura, con consultas <strong>SQL</strong> gobernadas por reglas de seguridad.</li><li>Cuando el agente responde sobre documentos, cita el documento de origen; cuando consulta datos estructurados, la respuesta es trazable hasta la consulta que la generó. Nada es una caja negra.</li><li>La capa se construye con <strong>Python</strong> y se despliega sobre tu infraestructura existente (<strong>AWS</strong>, <strong>Azure</strong> o <strong>Google Cloud</strong>), sin reemplazar lo que ya tienes.</li></ul><p>El resultado es que un usuario pregunta en lenguaje natural, por ejemplo "¿cuánto facturamos en la zona sur el trimestre pasado?", y recibe una respuesta verificable, sin escribir una sola consulta y sin que el modelo haya tenido acceso a nada fuera de su mandato.</p>
+        </section>
+        <section id="sec-4" class="v4-reveal">
+          <h2>Casos de uso donde el cumplimiento es innegociable</h2>
+          <p>La diferencia entre una IA conforme y una improvisada se vuelve crítica en sectores regulados, donde el dato personal y el secreto comercial conviven en las mismas tablas:</p><ul><li>Un <strong>fondo de inversión o AGF</strong> que quiere consultar carteras y reporting en lenguaje natural, manteniendo cada cifra trazable a su fuente y sin que la información salga del entorno.</li><li>Un <strong>estudio de cobranza judicial</strong> que necesita responder sobre miles de causas sin exponer datos personales de deudores más allá de lo estrictamente necesario para cada consulta.</li><li>Una <strong>generadora hidroeléctrica</strong> o un <strong>grupo multi-sociedad</strong> que centraliza datos operacionales y financieros y quiere un copiloto interno gobernado por usuario.</li></ul><p>Nuestro propio producto de datos inmobiliarios demuestra la arquitectura en producción: expone un servidor MCP que permite consultar <strong>9,6 millones de roles</strong> en lenguaje natural, de solo lectura y con cada respuesta trazable. La misma lógica de agente gobernado se aplica a tus datos internos, y consultas que antes tomaban horas pasan a resolverse en cerca de dos minutos.</p>
+        </section>
+        <section id="sec-5" class="v4-reveal">
+          <h2>Legalidad: qué resuelve la tecnología y qué no</h2>
+          <p>Conviene ser claros sobre el límite de lo que la arquitectura aporta. Los controles técnicos (solo lectura, datos en tu entorno, minimización y trazabilidad) construyen las condiciones para tratar datos personales de forma responsable y demostrable. Pero la conformidad con la Ley 21.719 no es solo técnica: incluye bases de licitud, finalidades declaradas, derechos de los titulares y la mirada de tu área legal.</p><p><strong>Por eso insistimos: lo anterior es orientación técnica general y no constituye asesoría legal.</strong> Diseñamos la solución para que sea defendible y la validamos con tu área legal o tu DPO, que es quien determina las bases de tratamiento aplicables a tu caso. La tecnología no reemplaza esa validación; la habilita.</p>
+        </section>
+      
+        <section id="faq" class="faqs v4-reveal">
       <span class="blog-kicker">FAQ</span>
       <h2>Preguntas frecuentes</h2>
       <details class="q">
@@ -514,15 +529,30 @@
       </details>
       <details class="q">
         <summary>¿Qué es la trazabilidad o responsabilidad (accountability) en este contexto?</summary>
-        <p>Es la capacidad de demostrar, con evidencia, qué hizo el sistema con los datos. En nuestra arquitectura cada consulta del agente queda registrada —qué se preguntó, qué fuente respondió y para qué usuario—, y cada respuesta es trazable hasta su origen: la consulta SQL o el documento citado. Eso permite reconstruir cualquier acceso y responder ante una auditoría o el ejercicio de derechos de un titular, que es justamente lo que el principio de responsabilidad de la Ley 21.719 espera de las empresas.</p>
+        <p>Es la capacidad de demostrar, con evidencia, qué hizo el sistema con los datos. En nuestra arquitectura cada consulta del agente queda registrada (qué se preguntó, qué fuente respondió y para qué usuario), y cada respuesta es trazable hasta su origen: la consulta SQL o el documento citado. Eso permite reconstruir cualquier acceso y responder ante una auditoría o el ejercicio de derechos de un titular, que es justamente lo que el principio de responsabilidad de la Ley 21.719 espera de las empresas.</p>
       </details>
       <details class="q">
         <summary>¿Cuánto cuesta implementar una IA conforme sobre mis datos?</summary>
         <p>Cada proyecto es desarrollo a medida y se cotiza según el alcance, las fuentes a conectar y el nivel de gobierno requerido. Te entregamos una propuesta con alcance y precio definidos, e incluimos 30 días de soporte post-entrega. Escríbenos para evaluar tu caso.</p>
       </details>
+        </section>
+        <nav class="next-steps v4-reveal" aria-label="Servicios relacionados">
+          <p class="blog-kicker">Para llevarlo a tu empresa</p>
+          <ul><li><a href="/servicios/capa-de-contexto-ia/"><strong>Context Core</strong><span>La capa de contexto que conecta la IA con los datos de tu empresa.</span><i aria-hidden="true">→</i></a></li><li><a href="/servicios/agentes-ia/"><strong>Agentes de IA</strong><span>Asistentes que consultan tus sistemas con permisos y cada respuesta trazable.</span><i aria-hidden="true">→</i></a></li><li><a href="/servicios/inteligencia-artificial/"><strong>Inteligencia artificial</strong><span>IA aplicada a procesos concretos, sobre tus propios datos.</span><i aria-hidden="true">→</i></a></li></ul>
+        </nav>
+        <aside class="author-box" id="autor" aria-label="Quién escribe">
+          <img src="/assets/images/Desktop/Isotipo_morado.svg" alt="" width="46" height="46" loading="lazy" />
+          <div>
+            <p class="ab-k">Escrito por</p>
+            <p class="ab-n">Equipo Just Dev It</p>
+            <p class="ab-d">Consultora chilena de software, datos e IA, fundada en 2023 por Joaquín Espíldora (CEO) y Matías Cánepa (CTO). Construimos Data Inmobiliaria, nuestro producto propio, y conectamos la IA con los datos de las empresas mediante <a href="/servicios/capa-de-contexto-ia/">Context Core</a>. <a href="/#nosotros">Conoce al equipo</a>.</p>
+          </div>
+        </aside>
+      </article>
+      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
     </div>
 
-    <section class="related reveal">
+    <section class="related v4-reveal">
       <span class="blog-kicker">Sigue leyendo</span>
       <div class="related-grid">
         <a class="rcard" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
@@ -550,6 +580,7 @@
         <a href="/#contacto" class="btn btn-primary">Cotizar proyecto</a>
         <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn btn-secondary" data-channel="whatsapp">Hablar por WhatsApp</a>
       </div>
+      <p class="cc-hint">¿El alcance es toda la empresa? Conoce <a href="/servicios/capa-de-contexto-ia/">Context Core, nuestra capa de contexto para IA</a>.</p>
     </section>
 
     </main>

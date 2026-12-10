@@ -98,9 +98,14 @@
       "headline": "Automatización del Poder Judicial (PJUD): carga de demandas y exhortos",
       "description": "Automatiza la carga de demandas y exhortos en la Oficina Judicial Virtual (PJUD): validación de duplicados y de RUT, a escala. Cotiza tu proyecto a medida.",
       "datePublished": "2026-06-17",
-      "dateModified": "2026-06-17",
+      "dateModified": "2026-12-10",
       "inLanguage": "es-CL",
-      "image": "https://justdev.it/assets/images/blog/legaltech.svg",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/legaltech.svg",
+        "width": 1200,
+        "height": 675
+      },
       "url": "https://justdev.it/blog/automatizacion-poder-judicial-pjud/",
       "mainEntityOfPage": "https://justdev.it/blog/automatizacion-poder-judicial-pjud/",
       "author": {
@@ -108,6 +113,12 @@
       },
       "publisher": {
         "@id": "https://justdev.it/#organization"
+      },
+      "articleSection": "LegalTech, RPA",
+      "wordCount": 1107,
+      "timeRequired": "PT6M",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
       }
     },
     {
@@ -118,7 +129,7 @@
           "name": "¿Se puede automatizar la subida de demandas en la Oficina Judicial Virtual (PJUD)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. La subida de demandas y escritos en la OJV —el ingreso masivo de causas al Poder Judicial— se puede automatizar a partir de un archivo estructurado: el software lee los datos y replica en el portal la misma secuencia que haría un operador, pero a escala y sin intervención manual. Como la plataforma no expone una API, se hace con automatización de navegador, e incluye validación de duplicados y verificación de que cada presentación quedó efectivamente cargada."
+            "text": "Sí. La subida de demandas y escritos en la OJV (el ingreso masivo de causas al Poder Judicial) se puede automatizar a partir de un archivo estructurado: el software lee los datos y replica en el portal la misma secuencia que haría un operador, pero a escala y sin intervención manual. Como la plataforma no expone una API, se hace con automatización de navegador, e incluye validación de duplicados y verificación de que cada presentación quedó efectivamente cargada."
           }
         },
         {
@@ -134,7 +145,7 @@
           "name": "¿Cuántas demandas se pueden cargar de forma automatizada?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende del proyecto y de la infraestructura, pero un flujo automatizado puede sostener del orden de 2.000 demandas por semana sin sumar personas a la operación. Como el proceso corre en infraestructura cloud, se pueden ejecutar varios procesos en paralelo para escalar el volumen según la cartera de causas."
+            "text": "Depende del proyecto y de la infraestructura, pero un flujo automatizado absorbe volúmenes altos sin sumar personas a la operación. Como el proceso corre en infraestructura cloud, se pueden ejecutar varios procesos en paralelo para escalar el volumen según la cartera de causas."
           }
         },
         {
@@ -142,7 +153,7 @@
           "name": "¿Cómo opera la automatización frente al acceso del portal del PJUD?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La automatización opera dentro de la sesión autenticada del usuario habilitado del estudio y bajo su responsabilidad, lo que permite procesar el lote de forma desatendida sin que una persona intervenga en cada caso. En el procesamiento de datos judiciales asociado alcanzamos una efectividad cercana al 98% sobre los escenarios que se definen en cada proyecto."
+            "text": "La automatización opera dentro de la sesión autenticada del usuario habilitado del estudio y bajo su responsabilidad, lo que permite procesar el lote de forma desatendida sin que una persona intervenga en cada caso."
           }
         },
         {
@@ -405,38 +416,45 @@
     </style>
 
   <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+    <style id="diseno-v4">/* Diseño v4 del blog:eje editorial alineado al texto,índice móvil,resumen arriba,siguientes pasos y autor. Fuente:Just-Dev-It-Landing-tools/blog_v4.py */:root{--measure:43rem}.skip-link{position:absolute;left:1rem;top:-3.5rem;z-index:120;background:#F1F5F9;color:#0A0E1A;padding:.6rem 1.1rem;border-radius:999px;font-weight:600;font-size:.88rem;transition:top .2s}.skip-link:focus{top:.7rem;color:#0A0E1A}.blog-topbar{padding:.85rem clamp(1rem,3vw,2rem)}.blog-topbar nav{gap:1.5rem}.blog-topbar nav a[aria-current="page"]{color:#fff;text-decoration:underline;text-decoration-color:#9B61A4;text-decoration-thickness:2px;text-underline-offset:.5rem}@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.read-progress{width:100%!important;transform-origin:0 50%;transform:scaleX(0);animation:v4-bar linear both;animation-timeline:scroll(root)}.spine .fill{height:100%!important;transform-origin:50% 0;transform:scaleY(0);animation:v4-spine linear both;animation-timeline:scroll(root)}}}@keyframes v4-bar{to{transform:scaleX(1)}}@keyframes v4-spine{to{transform:scaleY(1)}}.article-hero,.cover{display:grid;grid-template-columns:15rem minmax(0,var(--measure)) minmax(0,1fr);column-gap:2.6rem;max-width:var(--blog-max);margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem;text-align:left}.article-hero{padding-top:3.4rem}.article-hero>.ah-inner,.cover>.frame{grid-column:2/4}.article-hero .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:0 0 1.5rem;font-size:.8rem;color:var(--blog-faint)}.article-hero .crumbs a{color:var(--blog-dim)}.article-hero .blog-kicker{padding:.4rem .85rem;border:1px solid rgba(179,123,191,.35);border-radius:999px;background:rgba(155,97,164,.1);letter-spacing:.18em;font-size:.68rem}.article-hero h1{margin:1.15rem 0 0;max-width:19ch;font-size:clamp(2.2rem,4.4vw,3.55rem);line-height:1.05;letter-spacing:-.025em}.article-hero .dek{margin:1.3rem 0 0;max-width:40rem;font-size:1.2rem;line-height:1.6;color:#B8C2D6}.article-meta{justify-content:flex-start;margin:1.7rem 0 0;gap:.5rem 1rem;font-size:.84rem}.article-hero>.ah-rail{grid-column:1;grid-row:1;align-self:end;flex-direction:column;align-items:flex-start;gap:.5rem;margin:0 0 .45rem;padding-left:1rem;border-left:2px solid rgba(155,97,164,.4)}.article-hero>.ah-inner{grid-row:1}.ah-rail .dot{display:none}.article-meta .upd time{color:inherit}.article-meta time{color:var(--blog-dim)}.article-meta .upd{color:#26E0C0}.article-meta a{color:var(--blog-dim);text-decoration:none;border-bottom:1px solid rgba(179,123,191,.4)}.article-meta a:hover{color:#fff}.cover{margin-top:2.4rem}.cover .frame{box-shadow:0 40px 100px -48px rgba(155,97,164,.55)}.reading-zone{--blog-max:80rem}.toc-rail{top:96px}.toc-mobile{display:none}.post-body{font-size:1.125rem;line-height:1.8}.post-body section{scroll-margin-top:92px}.post-body h2{font-size:clamp(1.5rem,2.5vw,1.95rem)}.post-body .takeaways{max-width:none;margin:2.2rem 0 2.8rem;padding:0}.post-body .takeaways .box{padding:1.6rem 1.7rem 1.35rem;border-radius:18px;border:1px solid rgba(4,199,170,.3);background:linear-gradient(160deg,rgba(4,199,170,.09),rgba(155,97,164,.07) 60%,rgba(21,38,54,.45))}.post-body .takeaways .blog-kicker{color:#26E0C0;margin-bottom:.55rem}.post-body .takeaways ul{margin:0}.post-body .takeaways li{font-size:1rem;line-height:1.6;margin:.6rem 0;padding-left:1.6rem}.post-body .takeaways li::before{content:"→";width:auto;height:auto;border-radius:0;background:none;top:0;color:#26E0C0;font-weight:700}.post-body .faqs{max-width:none;margin:3.4rem 0 0;padding:0}.post-body .faqs>.blog-kicker{display:none}.post-body .faqs h2{margin-top:.6rem}.post-body details.q summary{font-size:1.04rem;transition:color .2s}.post-body details.q summary:hover{color:#D4A5E0}.post-body details.q p{font-size:1rem}.next-steps{margin:3.2rem 0 0}.next-steps ul{display:grid;gap:.75rem;margin:.9rem 0 0!important;padding:0;list-style:none}.post-body .next-steps li{padding:0;margin:0}.post-body .next-steps li::before{display:none}.post-body .next-steps a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1rem;align-items:center;padding:1rem 1.25rem;border:1px solid rgba(155,97,164,.24);border-radius:14px;background:rgba(21,38,54,.45);text-decoration:none;transition:border-color .25s,background .25s,transform .25s}.post-body .next-steps a:hover{border-color:#9B61A4;background:rgba(155,97,164,.1);transform:translateY(-2px)}.post-body .next-steps strong{grid-column:1;font-size:1rem}.post-body .next-steps span{grid-column:1;color:var(--blog-dim);font-size:.9rem;line-height:1.45}.post-body .next-steps i{grid-column:2;grid-row:1/3;font-style:normal;color:#B37BBF;font-size:1.2rem;transition:transform .25s}.post-body .next-steps a:hover i{transform:translateX(4px)}.author-box{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.1rem;align-items:start;margin:2.8rem 0 0;padding:1.6rem 0;border-top:1px solid rgba(155,97,164,.22);border-bottom:1px solid rgba(155,97,164,.22)}.author-box img{width:46px;height:46px;padding:10px;border-radius:12px;background:rgba(155,97,164,.14);border:1px solid rgba(155,97,164,.3)}.post-body .author-box p{margin:0}.author-box .ab-k{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blog-faint);font-weight:600}.post-body .author-box .ab-n{color:#fff;font-weight:600;font-size:1.05rem;margin:.15rem 0 .45rem}.author-box .ab-d{font-size:.95rem;line-height:1.65;color:var(--blog-dim)}.cc-hint{margin:1.4rem 0 0;font-size:.95rem;color:var(--blog-dim)}.cc-hint a{color:#D4A5E0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(212,165,224,.45)}.related{margin-top:4.5rem}.rcard{background:rgba(21,38,54,.35)}.rcard .rc-body{padding:1.15rem 1.25rem 1.35rem}.final-cta{margin-top:4.5rem}@media (max-width:1080px){.article-hero,.cover{grid-template-columns:minmax(0,46rem);justify-content:center}.article-hero>.ah-inner,.cover>.frame{grid-column:1}.article-hero>.ah-rail{grid-column:1;grid-row:2;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.45rem 1.1rem;margin:1.4rem 0 0;padding-left:0;border-left:0}.reading-zone .post-body{grid-column:1}.toc-mobile{display:block;grid-column:1;margin:0 0 2.2rem;border:1px solid rgba(155,97,164,.26);border-radius:16px;background:rgba(21,38,54,.55)}.toc-mobile summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;font-weight:600;color:#fff;font-size:.95rem}.toc-mobile summary::-webkit-details-marker{display:none}.toc-mobile summary span{font-weight:400;color:var(--blog-faint);font-size:.82rem;margin-left:auto}.toc-mobile summary::after{content:"+";color:#B37BBF;font-size:1.3rem;line-height:1}.toc-mobile[open] summary::after{content:"−"}.toc-mobile ol{margin:0;padding:0 1.2rem 1.1rem 2.5rem;color:var(--blog-faint);font-size:.92rem;line-height:1.45}.toc-mobile li{margin:.55rem 0}.toc-mobile a{color:var(--blog-dim);text-decoration:none}.toc-mobile a:hover{color:#fff}}@media (max-width:600px){.article-hero{padding-top:2.2rem;padding-left:1.25rem;padding-right:1.25rem}.cover{padding-left:1.25rem;padding-right:1.25rem;margin-top:1.6rem}.article-hero .crumbs{margin-bottom:1.1rem}.article-hero h1{font-size:clamp(1.7rem,7.2vw,2.15rem);line-height:1.14;max-width:none}.article-hero .dek{font-size:1.02rem}.reading-zone{padding:0 1.25rem}.post-body{font-size:1.06rem;line-height:1.75}.post-body .takeaways .box{padding:1.3rem 1.2rem 1.1rem}.author-box{grid-template-columns:1fr}}.topics{border:0;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;min-width:0}.topics legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.topics input{position:absolute;opacity:0;width:1px;height:1px;margin:0}.topics label{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border:1px solid rgba(155,97,164,.3);border-radius:999px;color:var(--blog-dim);font-size:.86rem;font-weight:500;cursor:pointer;transition:background .25s,border-color .25s,color .25s}.topics label:hover{border-color:#B37BBF;color:#fff}.topics label span{font-size:.72rem;color:var(--blog-faint);font-variant-numeric:tabular-nums}.topics input:checked+label{background:linear-gradient(135deg,#9B61A4,#B37BBF);border-color:transparent;color:#fff}.topics input:checked+label span{color:rgba(255,255,255,.85)}.topics input:focus-visible+label{outline:2px solid #04C7AA;outline-offset:3px}.feat .meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;font-size:.8rem;color:var(--blog-faint)}.grid-head{max-width:var(--blog-max);margin:3.6rem auto 0;padding:0 1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}.grid-head p{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--blog-faint);font-weight:600;margin:0}.post-grid{max-width:var(--blog-max);margin:1.1rem auto 0;padding:0 1.5rem 1rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}.pcard{display:flex;flex-direction:column;border:1px solid rgba(155,97,164,.16);border-radius:18px;overflow:hidden;background:rgba(21,38,54,.38);text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s}.pcard:hover{transform:translateY(-4px);border-color:rgba(155,97,164,.55);box-shadow:0 26px 60px -32px rgba(155,97,164,.6);color:inherit}.pcard .pc-art{aspect-ratio:16/9;overflow:hidden;background:#0D0D14;border-bottom:1px solid rgba(155,97,164,.14)}.pcard .pc-art img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}.pcard:hover .pc-art img{transform:scale(1.05)}.pcard .pc-body{display:flex;flex-direction:column;gap:.6rem;padding:1.3rem 1.4rem 1.4rem;flex:1}.pcard .rk{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jdi-purple-light,#B37BBF);font-weight:600}.pcard h2{font-size:1.2rem;line-height:1.25;font-weight:600;color:#fff;letter-spacing:-.01em;margin:0}.pcard:hover h2{color:#F1E4F5}.pcard p{color:var(--blog-dim);font-size:.93rem;line-height:1.55;margin:0}.pcard .pc-meta{margin-top:auto;padding-top:.5rem;display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--blog-faint)}.pcard--wide{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.pcard--wide .pc-art{aspect-ratio:auto;height:100%;border-bottom:0;border-right:1px solid rgba(155,97,164,.14)}.pcard--wide .pc-body{padding:1.8rem 1.8rem 1.6rem;justify-content:center}.pcard--wide h2{font-size:1.55rem;line-height:1.18}.pcard--wide p{font-size:1rem}main:has(#t-todos:not(:checked)) .pcard--wide{grid-column:auto;display:flex}main:has(#t-todos:not(:checked)) .pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}main:has(#t-ia:checked) .pcard:not([data-tema="ia"]),main:has(#t-datos:checked) .pcard:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .pcard:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .feat-wrap,main:has(#t-automatizacion:checked) .feat-wrap{display:none}@media (max-width:1000px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.post-grid{grid-template-columns:1fr;padding:0 1.25rem 1rem}.grid-head{padding:0 1.25rem}.topics{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;padding:.2rem .1rem .35rem}.topics::-webkit-scrollbar{display:none}.topics label{flex:none}.pcard--wide{grid-column:auto;display:flex}.pcard--wide .pc-art{aspect-ratio:16/9;height:auto;border-right:0;border-bottom:1px solid rgba(155,97,164,.14)}.pcard--wide h2{font-size:1.2rem}}</style>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
         <div class="blog-topbar">
-      <a href="/" aria-label="Just Dev It — Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
-      <nav aria-label="Navegación">
+      <a href="/" aria-label="Just Dev It, inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="120" height="26" /></a>
+      <nav aria-label="Principal">
         <a href="/blog/" class="tb-hide">Blog</a>
+        <a href="/servicios/capa-de-contexto-ia/" class="tb-hide">Context Core</a>
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
-    <main>
     </div>
+    <main id="contenido">
     <div class="read-progress" aria-hidden="true"></div>
 
     <header class="article-hero">
-      <p class="crumbs"><a href="/">Inicio</a> / <a href="/blog/">Blog</a></p>
-      <span class="blog-kicker">LegalTech · RPA</span>
-      <h1>Automatización del Poder Judicial (PJUD): carga de demandas y exhortos</h1>
-      <p class="dek">Automatiza la carga de demandas y exhortos en la Oficina Judicial Virtual (PJUD): validación de duplicados y de RUT, a escala. Cotiza tu proyecto a medida.</p>
-      <div class="article-meta">
-        <span>2026-06-17</span><span class="dot"></span>
-        <span>7 min de lectura</span><span class="dot"></span>
-        <span>Just Dev It</span>
+      <div class="ah-inner">
+        <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+        <span class="blog-kicker">LegalTech · RPA</span>
+        <h1>Automatización del Poder Judicial (PJUD): carga de demandas y exhortos</h1>
+        <p class="dek">Carga de demandas y exhortos en la Oficina Judicial Virtual, con validación de duplicados y de RUT.</p>
+      </div>
+      <div class="article-meta ah-rail">
+          <time datetime="2026-06-17">17 jun 2026</time><span class="dot"></span>
+          <span class="upd">Actualizado el <time datetime="2026-12-10">10 dic 2026</time></span><span class="dot"></span>
+          <span>6 min de lectura</span><span class="dot"></span>
+          <a href="#autor">Equipo Just Dev It</a>
       </div>
     </header>
 
-    <div class="cover reveal"><div class="frame"><img src="/assets/images/blog/legaltech.svg" alt="Ilustración del artículo: LegalTech · RPA" width="1200" height="675" /></div></div>
+    <div class="cover"><div class="frame"><img src="/assets/images/blog/legaltech.svg" alt="Ilustración del artículo: LegalTech · RPA" width="1200" height="675" /></div></div>
 
     <div class="reading-zone">
+      <details class="toc-mobile"><summary>En este artículo<span>6 secciones</span></summary><ol><li><a href="#sec-1">El problema: carga manual a escala en la OJV</a></li><li><a href="#sec-2">Cómo se resuelve: automatización de la operación judicial</a></li><li><a href="#sec-3">Cómo funciona técnicamente: el portal no tiene API</a></li><li><a href="#sec-4">Resultados: de horas a minutos, con menos errores</a></li><li><a href="#sec-5">Consideraciones: legalidad, mantención y límites honestos</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ol></details>
       <aside class="toc-rail" aria-label="Secciones del artículo">
         <span class="toc-label">En este artículo</span>
         <ol>
@@ -445,56 +463,53 @@
           <li><a href="#sec-3"><i></i><span>Cómo funciona técnicamente: el portal no tiene API</span></a></li>
           <li><a href="#sec-4"><i></i><span>Resultados: de horas a minutos, con menos errores</span></a></li>
           <li><a href="#sec-5"><i></i><span>Consideraciones: legalidad, mantención y límites honestos</span></a></li>
+          <li><a href="#faq"><i></i><span>Preguntas frecuentes</span></a></li>
         </ol>
       </aside>
       <article class="post-body">
-        <section class="reveal lead-sec">
+        <section class="lead-sec">
           <p>Si trabajas en un estudio de cobranza judicial o en el área legal de una empresa, conoces el cuello de botella: subir demandas, escritos y exhortos a la <strong>Oficina Judicial Virtual (OJV) del Poder Judicial</strong>, uno por uno, a mano. Es un proceso repetitivo, lento y propenso al error humano, justo donde un dato mal copiado puede costar caro. Cuando el volumen llega a miles de causas por semana, el equipo deja de hacer trabajo jurídico para convertirse en operadores de un portal.</p><p>La buena noticia: gran parte de esa operación se puede automatizar. En este artículo explicamos qué procesos del PJUD se pueden delegar a un software a medida, cómo funciona técnicamente cuando el portal no expone una API, y dónde están los límites honestos de lo que se puede prometer.</p>
         </section>
-        <section id="sec-1" class="reveal">
-          <h2>El problema: carga manual a escala en la OJV</h2>
-          <p>La Oficina Judicial Virtual fue pensada para presentaciones individuales, no para operaciones masivas. Un estudio que ingresa <strong>del orden de 2.000 demandas por semana</strong> enfrenta varios problemas a la vez:</p><ul><li><strong>Volumen vs. tiempo:</strong> cada presentación exige abrir el portal, identificar el tribunal y la materia, completar formularios, adjuntar documentos y enviar. Multiplícalo por miles y el costo en horas-persona es enorme.</li><li><strong>Error humano:</strong> copiar RUT, montos, nombres de partes y datos de la causa a mano genera inconsistencias que después cuestan retrocesos procesales.</li><li><strong>Duplicados:</strong> con tanto volumen es fácil cargar dos veces la misma causa o un escrito repetido.</li><li><strong>Seguimiento post-envío:</strong> no basta con enviar; hay que confirmar que el documento quedó efectivamente cargado y asociado a la causa correcta.</li></ul><p>El resultado es un equipo caro dedicado a tareas mecánicas, con riesgo operativo creciente a medida que sube la cartera de juicios.</p>
-        </section>
-        <section id="sec-2" class="reveal">
-          <h2>Cómo se resuelve: automatización de la operación judicial</h2>
-          <p>El enfoque es sacar al humano del trabajo repetitivo y dejarlo solo donde aporta criterio. Para un estudio de cobranza judicial implementamos un conjunto de automatizaciones que cubren el ciclo completo de carga en el PJUD:</p><ul><li><strong>Carga automatizada de demandas</strong> a partir de un archivo estructurado (por ejemplo, una planilla con todos los datos de las causas). El software lee el archivo y replica en la OJV la secuencia que haría un operador, pero a escala y sin descansos.</li><li><strong>Validación de duplicados</strong> antes de ingresar, para no presentar dos veces la misma causa ni el mismo escrito.</li><li><strong>Control de carga de documentos y escritos post-envío:</strong> verificación de que cada presentación quedó efectivamente registrada, con trazabilidad de lo que se cargó y lo que falta.</li><li><strong>Automatización de exhortos:</strong> generación y tramitación de los exhortos que derivan diligencias a otros tribunales, evitando la transcripción manual entre causas.</li><li><strong>Validación de cambios de nombre por RUT:</strong> una herramienta que toma un Excel, consulta por cada RUT si la persona registra un cambio de nombre en el sistema del PJUD y escribe el nombre actualizado en el mismo archivo.</li></ul><p>Todo queda con registro de cada operación, de modo que el estudio puede auditar qué hizo el software, cuándo y con qué resultado.</p>
-        </section>
-        <blockquote class="pullquote reveal"><span>La carga de demandas, escritos y exhortos en la Oficina Judicial Virtual (PJUD) se puede automatizar a partir de un archivo estructurado, con validación de duplicados y verificación post-envío.</span></blockquote>
-        <section id="sec-3" class="reveal">
-          <h2>Cómo funciona técnicamente: el portal no tiene API</h2>
-          <p>El desafío central es que la plataforma del Poder Judicial <strong>no expone una API pública</strong> para integrarse de forma directa. No hay un endpoint al que enviarle las demandas. Por eso la solución se construye con <strong>automatización de navegador headless</strong>: un proceso que controla un navegador sin interfaz y ejecuta exactamente los pasos que haría una persona —navegar, completar campos, adjuntar archivos y enviar— pero de forma programática y desatendida.</p><p>Sobre esa base, la arquitectura típica usa:</p><ul><li><strong>Lectura de datos estructurados:</strong> el archivo de entrada (Excel u otro formato) se valida y normaliza con <strong>Python</strong> antes de empezar, para detectar errores de origen.</li><li><strong>Orquestador de flujos:</strong> coordina el lote completo, controla reintentos cuando una presentación falla y deja registro de cada caso.</li><li><strong>Acceso autenticado:</strong> la automatización opera dentro de la sesión autenticada del usuario habilitado del estudio, de modo que el lote completo se procesa de forma desatendida bajo la responsabilidad de quien presenta.</li><li><strong>Validación y reconciliación:</strong> cruce de duplicados y verificación post-envío para confirmar el estado real de cada causa. En el procesamiento de datos judiciales alcanzamos una efectividad cercana al <strong>98% sobre los escenarios definidos</strong> en cada proyecto.</li></ul><p>La automatización de navegador se ejecuta en infraestructura cloud (por ejemplo <strong>AWS</strong>, <strong>Azure</strong> o <strong>Google Cloud</strong>) según lo que defina cada proyecto, lo que permite escalar la cantidad de procesos en paralelo.</p>
-        </section>
-        <section id="sec-4" class="reveal">
-          <h2>Resultados: de horas a minutos, con menos errores</h2>
-          <p>El impacto principal es que el equipo deja de cargar causas a mano. Lo que antes ocupaba horas de trabajo manual pasa a ejecutarse de forma desatendida, liberando a los abogados y paralegales para tareas que sí requieren criterio jurídico.</p><ul><li><strong>Escala real:</strong> el mismo flujo sostiene del orden de <strong>2.000 demandas por semana</strong> sin sumar personas a la operación.</li><li><strong>Menos errores:</strong> al leer los datos desde un archivo estructurado y validarlos antes de enviar, se reducen las inconsistencias que provoca la transcripción manual.</li><li><strong>Trazabilidad:</strong> cada carga, cada duplicado evitado y cada verificación post-envío queda registrada y es auditable.</li><li><strong>Continuidad:</strong> el flujo opera de forma desatendida dentro de la sesión autenticada del estudio, con una efectividad cercana al 98% sobre los escenarios definidos en el procesamiento de datos judiciales, de modo que no se detiene a cada paso.</li></ul><p>Si tu estudio o área legal carga causas en la OJV a mano y el volumen ya es un problema, conviene evaluar qué parte de ese flujo se puede automatizar. Los proyectos son desarrollo a medida y se cotizan según el alcance; lo razonable es empezar por un diagnóstico del proceso actual para definir qué se automatiza primero.</p>
-        </section>
-        <section id="sec-5" class="reveal">
-          <h2>Consideraciones: legalidad, mantención y límites honestos</h2>
-          <p>Automatizar trámites en el Poder Judicial plantea preguntas legítimas. Esto es orientación general, no asesoría legal; cada estudio debe validar su caso con su propio criterio jurídico:</p><ul><li><strong>Quién es responsable:</strong> la automatización ejecuta presentaciones en nombre del estudio y bajo sus credenciales y supervisión. No reemplaza la responsabilidad profesional ni la decisión jurídica; replica una operación que de todos modos haría una persona autorizada.</li><li><strong>Confidencialidad:</strong> los datos y documentos se manejan dentro del entorno que defina el cliente, con la trazabilidad necesaria para auditar cada operación.</li><li><strong>Dependencia del portal:</strong> el funcionamiento depende de la disponibilidad y estabilidad de la plataforma del PJUD. Si el portal cambia su estructura o sus validaciones, la automatización <strong>requiere ajuste (mantención)</strong>. Es la naturaleza de operar sobre un sistema externo sin API.</li><li><strong>Garantía:</strong> entregamos <strong>30 días de garantía post-entrega</strong> para corregir lo que no funcione según lo acordado.</li></ul><p>Preferimos ser claros con estos límites desde el principio: una automatización sobre un portal de terceros no es un sistema cerrado para siempre, sino una herramienta viva que se mantiene cuando el entorno cambia.</p>
-        </section>
-      </article>
-      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
-    </div>
-
-    <div class="takeaways reveal">
+        <aside class="takeaways" aria-label="En resumen">
       <div class="box">
         <span class="blog-kicker">En resumen</span>
         <ul>
             <li>La carga de demandas, escritos y exhortos en la Oficina Judicial Virtual (PJUD) se puede automatizar a partir de un archivo estructurado, con validación de duplicados y verificación post-envío.</li>
-            <li>Como el portal del Poder Judicial no expone API, la solución se construye con automatización de navegador headless que opera dentro de la sesión autenticada del estudio; en el procesamiento de datos judiciales la efectividad es cercana al 98% sobre los escenarios definidos.</li>
-            <li>Un mismo flujo puede sostener del orden de 2.000 demandas por semana, llevando la operación de horas de trabajo manual a minutos y reduciendo el error humano.</li>
+            <li>Como el portal del Poder Judicial no expone API, la solución se construye con automatización de navegador headless que opera dentro de la sesión autenticada del estudio.</li>
+            <li>Un mismo flujo absorbe volúmenes altos y lleva la operación de horas de trabajo manual a minutos, con menos error humano.</li>
             <li>También se automatizan los exhortos y la validación por RUT de cambios de nombre en el sistema del PJUD, escribiendo el dato actualizado en el mismo Excel.</li>
             <li>La automatización opera sobre un portal de terceros: si el PJUD cambia, requiere mantención. Los proyectos son a medida, con 30 días de garantía post-entrega.</li>
         </ul>
       </div>
-    </div>
-
-    <div class="faqs reveal">
+    </aside>
+        <section id="sec-1" class="v4-reveal">
+          <h2>El problema: carga manual a escala en la OJV</h2>
+          <p>La Oficina Judicial Virtual fue pensada para presentaciones individuales, no para operaciones masivas. Un estudio que ingresa <strong>demandas en volumen todas las semanas</strong> enfrenta varios problemas a la vez:</p><ul><li><strong>Volumen vs. tiempo:</strong> cada presentación exige abrir el portal, identificar el tribunal y la materia, completar formularios, adjuntar documentos y enviar. Multiplícalo por miles y el costo en horas-persona es enorme.</li><li><strong>Error humano:</strong> copiar RUT, montos, nombres de partes y datos de la causa a mano genera inconsistencias que después cuestan retrocesos procesales.</li><li><strong>Duplicados:</strong> con tanto volumen es fácil cargar dos veces la misma causa o un escrito repetido.</li><li><strong>Seguimiento post-envío:</strong> no basta con enviar; hay que confirmar que el documento quedó efectivamente cargado y asociado a la causa correcta.</li></ul><p>El resultado es un equipo caro dedicado a tareas mecánicas, con riesgo operativo creciente a medida que sube la cartera de juicios.</p>
+        </section>
+        <section id="sec-2" class="v4-reveal">
+          <h2>Cómo se resuelve: automatización de la operación judicial</h2>
+          <p>El enfoque es sacar al humano del trabajo repetitivo y dejarlo solo donde aporta criterio. Para un estudio de cobranza judicial implementamos un conjunto de automatizaciones que cubren el ciclo completo de carga en el PJUD:</p><ul><li><strong>Carga automatizada de demandas</strong> a partir de un archivo estructurado (por ejemplo, una planilla con todos los datos de las causas). El software lee el archivo y replica en la OJV la secuencia que haría un operador, pero a escala y sin descansos.</li><li><strong>Validación de duplicados</strong> antes de ingresar, para no presentar dos veces la misma causa ni el mismo escrito.</li><li><strong>Control de carga de documentos y escritos post-envío:</strong> verificación de que cada presentación quedó efectivamente registrada, con trazabilidad de lo que se cargó y lo que falta.</li><li><strong>Automatización de exhortos:</strong> generación y tramitación de los exhortos que derivan diligencias a otros tribunales, evitando la transcripción manual entre causas.</li><li><strong>Validación de cambios de nombre por RUT:</strong> una herramienta que toma un Excel, consulta por cada RUT si la persona registra un cambio de nombre en el sistema del PJUD y escribe el nombre actualizado en el mismo archivo.</li></ul><p>Todo queda con registro de cada operación, de modo que el estudio puede auditar qué hizo el software, cuándo y con qué resultado.</p>
+        </section>
+        <blockquote class="pullquote v4-reveal"><span>La carga de demandas, escritos y exhortos en la Oficina Judicial Virtual (PJUD) se puede automatizar a partir de un archivo estructurado, con validación de duplicados y verificación post-envío.</span></blockquote>
+        <section id="sec-3" class="v4-reveal">
+          <h2>Cómo funciona técnicamente: el portal no tiene API</h2>
+          <p>El desafío central es que la plataforma del Poder Judicial <strong>no expone una API pública</strong> para integrarse de forma directa. No hay un endpoint al que enviarle las demandas. Por eso la solución se construye con <strong>automatización de navegador headless</strong>: un proceso que controla un navegador sin interfaz y ejecuta exactamente los pasos que haría una persona (navegar, completar campos, adjuntar archivos y enviar), pero de forma programática y desatendida.</p><p>Sobre esa base, la arquitectura típica usa:</p><ul><li><strong>Lectura de datos estructurados:</strong> el archivo de entrada (Excel u otro formato) se valida y normaliza con <strong>Python</strong> antes de empezar, para detectar errores de origen.</li><li><strong>Orquestador de flujos:</strong> coordina el lote completo, controla reintentos cuando una presentación falla y deja registro de cada caso.</li><li><strong>Acceso autenticado:</strong> la automatización opera dentro de la sesión autenticada del usuario habilitado del estudio, de modo que el lote completo se procesa de forma desatendida bajo la responsabilidad de quien presenta.</li><li><strong>Validación y reconciliación:</strong> cruce de duplicados y verificación post-envío para confirmar el estado real de cada causa.</li></ul><p>La automatización de navegador se ejecuta en infraestructura cloud (por ejemplo <strong>AWS</strong>, <strong>Azure</strong> o <strong>Google Cloud</strong>) según lo que defina cada proyecto, lo que permite escalar la cantidad de procesos en paralelo.</p>
+        </section>
+        <section id="sec-4" class="v4-reveal">
+          <h2>Resultados: de horas a minutos, con menos errores</h2>
+          <p>El impacto principal es que el equipo deja de cargar causas a mano. Lo que antes ocupaba horas de trabajo manual pasa a ejecutarse de forma desatendida, liberando a los abogados y paralegales para tareas que sí requieren criterio jurídico.</p><ul><li><strong>Escala real:</strong> el mismo flujo absorbe más volumen sin sumar personas a la operación.</li><li><strong>Menos errores:</strong> al leer los datos desde un archivo estructurado y validarlos antes de enviar, se reducen las inconsistencias que provoca la transcripción manual.</li><li><strong>Trazabilidad:</strong> cada carga, cada duplicado evitado y cada verificación post-envío queda registrada y es auditable.</li><li><strong>Continuidad:</strong> el flujo opera de forma desatendida dentro de la sesión autenticada del estudio, de modo que no se detiene a cada paso.</li></ul><p>Si tu estudio o área legal carga causas en la OJV a mano y el volumen ya es un problema, conviene evaluar qué parte de ese flujo se puede automatizar. Los proyectos son desarrollo a medida y se cotizan según el alcance; lo razonable es empezar por un diagnóstico del proceso actual para definir qué se automatiza primero.</p>
+        </section>
+        <section id="sec-5" class="v4-reveal">
+          <h2>Consideraciones: legalidad, mantención y límites honestos</h2>
+          <p>Automatizar trámites en el Poder Judicial plantea preguntas legítimas. Esto es orientación general, no asesoría legal; cada estudio debe validar su caso con su propio criterio jurídico:</p><ul><li><strong>Quién es responsable:</strong> la automatización ejecuta presentaciones en nombre del estudio y bajo sus credenciales y supervisión. No reemplaza la responsabilidad profesional ni la decisión jurídica; replica una operación que de todos modos haría una persona autorizada.</li><li><strong>Confidencialidad:</strong> los datos y documentos se manejan dentro del entorno que defina el cliente, con la trazabilidad necesaria para auditar cada operación.</li><li><strong>Dependencia del portal:</strong> el funcionamiento depende de la disponibilidad y estabilidad de la plataforma del PJUD. Si el portal cambia su estructura o sus validaciones, la automatización <strong>requiere ajuste (mantención)</strong>. Es la naturaleza de operar sobre un sistema externo sin API.</li><li><strong>Garantía:</strong> entregamos <strong>30 días de garantía post-entrega</strong> para corregir lo que no funcione según lo acordado.</li></ul><p>Preferimos ser claros con estos límites desde el principio: una automatización sobre un portal de terceros no es un sistema cerrado para siempre, sino una herramienta viva que se mantiene cuando el entorno cambia.</p>
+        </section>
+      
+        <section id="faq" class="faqs v4-reveal">
       <span class="blog-kicker">FAQ</span>
       <h2>Preguntas frecuentes</h2>
       <details class="q">
         <summary>¿Se puede automatizar la subida de demandas en la Oficina Judicial Virtual (PJUD)?</summary>
-        <p>Sí. La subida de demandas y escritos en la OJV —el ingreso masivo de causas al Poder Judicial— se puede automatizar a partir de un archivo estructurado: el software lee los datos y replica en el portal la misma secuencia que haría un operador, pero a escala y sin intervención manual. Como la plataforma no expone una API, se hace con automatización de navegador, e incluye validación de duplicados y verificación de que cada presentación quedó efectivamente cargada.</p>
+        <p>Sí. La subida de demandas y escritos en la OJV (el ingreso masivo de causas al Poder Judicial) se puede automatizar a partir de un archivo estructurado: el software lee los datos y replica en el portal la misma secuencia que haría un operador, pero a escala y sin intervención manual. Como la plataforma no expone una API, se hace con automatización de navegador, e incluye validación de duplicados y verificación de que cada presentación quedó efectivamente cargada.</p>
       </details>
       <details class="q">
         <summary>¿Es seguro y permitido automatizar trámites en el Poder Judicial?</summary>
@@ -502,11 +517,11 @@
       </details>
       <details class="q">
         <summary>¿Cuántas demandas se pueden cargar de forma automatizada?</summary>
-        <p>Depende del proyecto y de la infraestructura, pero un flujo automatizado puede sostener del orden de 2.000 demandas por semana sin sumar personas a la operación. Como el proceso corre en infraestructura cloud, se pueden ejecutar varios procesos en paralelo para escalar el volumen según la cartera de causas.</p>
+        <p>Depende del proyecto y de la infraestructura, pero un flujo automatizado absorbe volúmenes altos sin sumar personas a la operación. Como el proceso corre en infraestructura cloud, se pueden ejecutar varios procesos en paralelo para escalar el volumen según la cartera de causas.</p>
       </details>
       <details class="q">
         <summary>¿Cómo opera la automatización frente al acceso del portal del PJUD?</summary>
-        <p>La automatización opera dentro de la sesión autenticada del usuario habilitado del estudio y bajo su responsabilidad, lo que permite procesar el lote de forma desatendida sin que una persona intervenga en cada caso. En el procesamiento de datos judiciales asociado alcanzamos una efectividad cercana al 98% sobre los escenarios que se definen en cada proyecto.</p>
+        <p>La automatización opera dentro de la sesión autenticada del usuario habilitado del estudio y bajo su responsabilidad, lo que permite procesar el lote de forma desatendida sin que una persona intervenga en cada caso.</p>
       </details>
       <details class="q">
         <summary>¿Qué es un exhorto y se puede automatizar?</summary>
@@ -520,9 +535,24 @@
         <summary>¿Qué pasa si el portal del Poder Judicial cambia?</summary>
         <p>Como la automatización opera sobre un portal externo sin API, su funcionamiento depende de la disponibilidad y estabilidad de la plataforma del PJUD. Si el portal cambia su estructura o sus validaciones, la automatización requiere ajuste (mantención). Por eso entregamos 30 días de garantía post-entrega y planteamos la solución como una herramienta que se mantiene en el tiempo, no como un sistema cerrado para siempre.</p>
       </details>
+        </section>
+        <nav class="next-steps v4-reveal" aria-label="Servicios relacionados">
+          <p class="blog-kicker">Para llevarlo a tu empresa</p>
+          <ul><li><a href="/industrias/legaltech/"><strong>LegalTech</strong><span>Automatización del Poder Judicial y del back-office legal.</span><i aria-hidden="true">→</i></a></li><li><a href="/servicios/automatizacion-rpa/"><strong>Automatización RPA</strong><span>Robots de software para reportería, portales y procesos documentales.</span><i aria-hidden="true">→</i></a></li><li><a href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">→</i></a></li></ul>
+        </nav>
+        <aside class="author-box" id="autor" aria-label="Quién escribe">
+          <img src="/assets/images/Desktop/Isotipo_morado.svg" alt="" width="46" height="46" loading="lazy" />
+          <div>
+            <p class="ab-k">Escrito por</p>
+            <p class="ab-n">Equipo Just Dev It</p>
+            <p class="ab-d">Consultora chilena de software, datos e IA, fundada en 2023 por Joaquín Espíldora (CEO) y Matías Cánepa (CTO). Construimos Data Inmobiliaria, nuestro producto propio, y conectamos la IA con los datos de las empresas mediante <a href="/servicios/capa-de-contexto-ia/">Context Core</a>. <a href="/#nosotros">Conoce al equipo</a>.</p>
+          </div>
+        </aside>
+      </article>
+      <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
     </div>
 
-    <section class="related reveal">
+    <section class="related v4-reveal">
       <span class="blog-kicker">Sigue leyendo</span>
       <div class="related-grid">
         <a class="rcard" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
