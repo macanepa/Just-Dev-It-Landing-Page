@@ -98,6 +98,18 @@
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "headline": "Cómo construimos el conector de IA de Data Inmobiliaria",
+          "url": "https://justdev.it/blog/como-construimos-conector-ia-data-inmobiliaria/",
+          "datePublished": "2026-12-10"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control",
+          "url": "https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/",
+          "datePublished": "2026-12-10"
+        },
+        {
+          "@type": "BlogPosting",
           "headline": "Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura",
           "url": "https://justdev.it/blog/que-es-mcp-conectar-datos-llm-seguro/",
           "datePublished": "2026-06-17"
@@ -305,7 +317,7 @@
       .spine{position:sticky;top:140px;width:4px;height:46vh;border-radius:4px;background:var(--border-default,rgba(155,97,164,.16));overflow:hidden}
       .spine .fill{position:absolute;top:0;left:0;width:100%;height:0;background:var(--gradient-cta,linear-gradient(135deg,#9B61A4,#B37BBF));box-shadow:0 0 12px rgba(179,123,191,.55)}
       @media (max-width:1080px){
-        .reading-zone{grid-template-columns:minmax(0,46rem);justify-content:center}
+        .reading-zone{grid-template-columns:minmax(0,46rem);justify-content:center}.reading-zone article.post-body{grid-column:1}
         .toc-rail,.rail-right{display:none}
       }
 
@@ -398,8 +410,8 @@
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
-    <main>
     </div>
+    <main>
     <header class="blog-masthead reveal">
       <span class="blog-kicker">Just Dev It · Notas</span>
       <h1>El <span class="grad">blog</span></h1>
@@ -408,21 +420,41 @@
     <div class="blog-rule"></div>
 
     <div class="feat-wrap reveal">
-      <a class="feat" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
+      <a class="feat" href="/blog/como-construimos-conector-ia-data-inmobiliaria/">
         <div class="feat-text">
-          <span class="tag">Destacado · IA · MCP</span>
-          <h2>Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura</h2>
-          <p>Qué es un servidor MCP (Model Context Protocol) y cómo conectar tus datos a un LLM de forma segura y trazable, según la Ley 21.719. Cotiza tu proyecto.</p>
+          <span class="tag">Destacado · Caso técnico · MCP</span>
+          <h2>Cómo construimos el conector de IA de Data Inmobiliaria</h2>
+          <p>El caso técnico del servidor MCP que conecta Claude y ChatGPT con los datos del mercado inmobiliario chileno: arquitectura, herramientas, costos y aprendizajes.</p>
           <span class="go">Leer el artículo <span>→</span></span>
         </div>
-        <div class="feat-art"><img src="/assets/images/blog/mcp.svg" alt="Ilustración: IA · MCP" width="1200" height="675" /></div>
+        <div class="feat-art"><img src="/assets/images/blog/mcp.svg" alt="Ilustración: Caso técnico · MCP" width="1200" height="675" /></div>
       </a>
     </div>
 
     <div class="post-list">
       <p class="lh">Todas las notas</p>
-        <a class="post-row reveal" href="/blog/web-scraping-a-escala-chile/">
+        <a class="post-row reveal" href="/blog/conectar-chatgpt-claude-datos-empresa/">
           <span class="idx">01</span>
+          <div class="rtext">
+            <span class="rk">IA · Context Core</span>
+            <h2>Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control</h2>
+            <p>Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno.</p>
+            <div class="rmeta">4 min de lectura</div>
+          </div>
+          <span class="thumb"><img src="/assets/images/blog/rag.svg" alt="" loading="lazy" width="1200" height="675" /></span>
+        </a>
+        <a class="post-row reveal" href="/blog/que-es-mcp-conectar-datos-llm-seguro/">
+          <span class="idx">02</span>
+          <div class="rtext">
+            <span class="rk">IA · MCP</span>
+            <h2>Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura</h2>
+            <p>Qué es un servidor MCP (Model Context Protocol) y cómo conectar tus datos a un LLM de forma segura y trazable, según la Ley 21.719. Cotiza tu proyecto.</p>
+            <div class="rmeta">7 min de lectura</div>
+          </div>
+          <span class="thumb"><img src="/assets/images/blog/mcp.svg" alt="" loading="lazy" width="1200" height="675" /></span>
+        </a>
+        <a class="post-row reveal" href="/blog/web-scraping-a-escala-chile/">
+          <span class="idx">03</span>
           <div class="rtext">
             <span class="rk">Web scraping · Datos</span>
             <h2>Web scraping a escala en Chile: arquitectura, legalidad y costos</h2>
@@ -432,7 +464,7 @@
           <span class="thumb"><img src="/assets/images/blog/scraping.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/automatizacion-poder-judicial-pjud/">
-          <span class="idx">02</span>
+          <span class="idx">04</span>
           <div class="rtext">
             <span class="rk">LegalTech · RPA</span>
             <h2>Automatización del Poder Judicial (PJUD): carga de demandas y exhortos</h2>
@@ -442,7 +474,7 @@
           <span class="thumb"><img src="/assets/images/blog/legaltech.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/cumplir-ley-21719-ia-datos-empresa/">
-          <span class="idx">03</span>
+          <span class="idx">05</span>
           <div class="rtext">
             <span class="rk">IA · Cumplimiento</span>
             <h2>Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa</h2>
@@ -452,7 +484,7 @@
           <span class="thumb"><img src="/assets/images/blog/compliance.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/consolidacion-financiera-multisociedad/">
-          <span class="idx">04</span>
+          <span class="idx">06</span>
           <div class="rtext">
             <span class="rk">Finanzas · Datos</span>
             <h2>Consolidación financiera multi-sociedad: del Excel al dashboard</h2>
@@ -462,7 +494,7 @@
           <span class="thumb"><img src="/assets/images/blog/finanzas.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/automatizacion-generadoras-coordinador-electrico-dga/">
-          <span class="idx">05</span>
+          <span class="idx">07</span>
           <div class="rtext">
             <span class="rk">Energía · RPA</span>
             <h2>Automatización para generadoras: reportería al Coordinador Eléctrico Nacional</h2>
@@ -472,7 +504,7 @@
           <span class="thumb"><img src="/assets/images/blog/energia.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/extraer-datos-dga-derechos-aprovechamiento-aguas/">
-          <span class="idx">06</span>
+          <span class="idx">08</span>
           <div class="rtext">
             <span class="rk">Datos · Minería y energía</span>
             <h2>Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial</h2>
@@ -482,7 +514,7 @@
           <span class="thumb"><img src="/assets/images/blog/energia.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/pipeline-datos-sii-conservador-bienes-raices/">
-          <span class="idx">07</span>
+          <span class="idx">09</span>
           <div class="rtext">
             <span class="rk">Datos · Ingeniería</span>
             <h2>Pipeline de datos a medida: integrar SII, Conservador de Bienes Raíces y oferta de mercado</h2>
@@ -492,7 +524,7 @@
           <span class="thumb"><img src="/assets/images/blog/scraping.svg" alt="" loading="lazy" width="1200" height="675" /></span>
         </a>
         <a class="post-row reveal" href="/blog/rag-documentos-internos-empresa/">
-          <span class="idx">08</span>
+          <span class="idx">10</span>
           <div class="rtext">
             <span class="rk">IA · RAG</span>
             <h2>RAG sobre tus documentos internos: respuestas de IA con cita a la fuente</h2>
