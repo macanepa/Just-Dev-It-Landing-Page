@@ -249,10 +249,13 @@ def construir_404() -> None:
     botones_html = "".join(f'<a class="btn5 {"btn5--primary" if p else "btn5--ghost"}" href="{h}">{t}</a>' for h, t, p in enlaces)
     pagina = ("    " + noscript(fuente) + "\n" + comun.encabezado("")
               + '    <main id="main-content">\n      <section class="e404" aria-labelledby="e404-titulo">\n        <div class="ih5-bg" aria-hidden="true"></div>\n'
-              '        <div>\n          <p class="e404-n" aria-hidden="true">404</p>\n          <h1 id="e404-titulo">Esta página no existe</h1>\n'
+              '        <div>\n          <svg class="e404-n" viewBox="0 0 400 160" width="400" height="160" aria-hidden="true" focusable="false"><defs><linearGradient id="e404g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C48BD0"/><stop offset=".45" stop-color="#9B61A4"/><stop offset="1" stop-color="#04C7AA"/></linearGradient></defs><text x="200" y="138" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="800" font-size="176" letter-spacing="-10" fill="url(#e404g)">404</text></svg>\n          <h1 id="e404-titulo">Esta página no existe</h1>\n'
               '          <p>Puede que el enlace haya cambiado. Esto es lo que probablemente buscabas:</p>\n'
-              f'          <nav class="e404-links" aria-label="Enlaces principales">{botones_html}</nav>\n        </div>\n      </section>\n    </main>\n')
-    salida = armar(cabeza(fuente), "int5 int5--404", pagina, plano(pagina) + "404")
+              f'          <h2 class="sr-only">Páginas principales</h2>\n          <nav class="e404-links" aria-label="Enlaces principales">{botones_html}</nav>\n        </div>\n      </section>\n    </main>\n')
+    cab = cabeza(fuente)
+    if 'name="description"' not in cab:
+        cab = cab.replace("<title>", '<meta name="description" content="La página que buscas no existe. Vuelve al inicio de Just Dev It o revisa nuestros servicios de software, datos e IA." />\n    <title>', 1)
+    salida = armar(cab, "int5 int5--404", pagina, plano(pagina) + "404")
     (RAIZ / "404.html").write_bytes(salida.encode("utf-8"))
     print(f"404.html  {len(salida.encode()) // 1024} KB")
 

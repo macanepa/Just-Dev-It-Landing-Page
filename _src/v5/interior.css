@@ -204,12 +204,16 @@ details.faq[open] summary::after { transform: rotate(45deg); background-color: r
 .cta5-ctas .btn5 { width: 100%; }
 
 /* ===== 404 ===== */
-.e404 { min-height: 78vh; display: grid; place-items: center; text-align: center; padding: 140px var(--pad) 40px; position: relative; isolation: isolate; overflow: hidden; }
+.e404 { min-height: 78vh; display: grid; place-items: start center; text-align: center; padding: clamp(140px, 20vh, 210px) var(--pad) 40px; position: relative; isolation: isolate; overflow: hidden; }
+.e404 > div:last-child { width: 100%; max-width: 46rem; }
 .e404 .ih5-bg::after { right: auto; left: 50%; transform: translateX(-50%); }
-.e404 .e404-n { font-size: clamp(6rem, 22vw, 15rem); font-weight: 800; letter-spacing: -.06em; line-height: .9; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* el 404 va en SVG: el cambio de fuente de respaldo a Poppins no genera salto de diseño */
+.e404 .e404-n { display: block; width: clamp(16rem, 50vw, 30rem); height: auto; margin: 0 auto; overflow: visible; }
 .e404 h1 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); margin: 1rem 0 .8rem; }
 .e404 p { color: var(--ink-2); font-size: 1.08rem; margin-bottom: 2rem; }
-.e404-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+/* grilla de celdas fijas: el cambio de fuente no reacomoda los botones */
+.e404-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 40rem; margin: 0 auto; }
+.e404-links .btn5 { width: 100%; padding: 0 1rem; }
 
 /* ===== Responsivo ===== */
 @media (max-width: 1100px) {
@@ -241,6 +245,7 @@ details.faq[open] summary::after { transform: rotate(45deg); background-color: r
   .rel5-grid { grid-template-columns: 1fr; }
   .rel5-grid a { min-height: 0; }
   details.faq summary { font-size: 1rem; }
+  .e404-links { grid-template-columns: 1fr 1fr; }
   .btn5 { white-space: normal; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
