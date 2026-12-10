@@ -1,20 +1,25 @@
 # Just Dev It
 
-> Consultora chilena de desarrollo de software a medida, fundada en 2023 en Santiago de Chile
-> por Joaquín Espíldora (CEO) y Matías Cánepa (CTO). Especializada en automatización RPA,
-> data engineering, inteligencia artificial aplicada (agentes y copilotos), web scraping a
-> escala e integración de sistemas ERP/CRM, para empresas de energía renovable, LegalTech,
-> minería, finanzas (AGFs y fondos) y PropTech.
+> Just Dev It SpA (RUT 77.868.183-8) es una consultora chilena de software, datos e inteligencia
+> artificial, fundada en 2023 en Santiago de Chile por Joaquín Espíldora (CEO) y Matías Cánepa
+> (CTO), con domicilio en Las Condes. Conecta la IA con los datos de las empresas mediante una
+> capa de contexto (Context Core) consultable por servidores MCP, y desarrolla software a medida
+> para automatización, ingeniería de datos e integración de sistemas ERP/CRM. Trabaja con
+> empresas de energía renovable, LegalTech, minería, finanzas (AGFs y fondos) y PropTech.
 
 Datos verificables:
-- +20 proyectos de desarrollo a medida ejecutados. Proyectos desde UF 75 según alcance;
-  propuesta con alcance, precio y plazo cerrados; garantía de 30 días post-entrega; la
-  propiedad intelectual del código queda con el cliente.
-- Producto propio: Data Inmobiliaria (https://datainmobiliaria.cl), plataforma gratuita de
-  datos inmobiliarios de Chile con 9,5 millones de propiedades indexadas (datos del SII,
-  Conservadores de Bienes Raíces y avisos de oferta publicados). Se consulta en lenguaje natural
-  con Claude o ChatGPT a través de su Conector de IA (servidor MCP). Citada por prensa
-  nacional: CNN Chile, La Tercera y T13 (abril 2026).
+- +20 proyectos de desarrollo a medida ejecutados. Propuesta con alcance, precio y plazo
+  cerrados; garantía de 30 días post-entrega; en el desarrollo a medida, la propiedad
+  intelectual del código queda con el cliente.
+- Context Core: capa de contexto de la empresa (documentos, datos del negocio y procesos),
+  consultable por IA mediante un servidor MCP de solo lectura, con permisos por persona según
+  la identidad corporativa, montada en la infraestructura del cliente y con acompañamiento
+  mensual después del pase a producción.
+- Producto propio: Data Inmobiliaria (https://datainmobiliaria.cl), plataforma de datos
+  inmobiliarios con IA: 9,6 millones de roles del SII, compraventas desde 1998 y normativa
+  urbana a nivel nacional. Se usa gratis con registro; los planes pagados suman escala y el uso
+  de la IA (chat, conector MCP para Claude o ChatGPT y API). Citada por prensa nacional: CNN
+  Chile, La Tercera y T13 (abril 2026).
 - Experiencia por sector (sin nombrar clientes): multinacional de energía renovable
   (reportería operativa y consolidación de datos de planta), grupo empresarial multi-sociedad
   (integración ERP-CRM y consolidación financiera), empresa de validación documental y
@@ -33,6 +38,8 @@ Datos verificables:
 ## Páginas principales
 
 - [Inicio](https://justdev.it/): servicios, industrias, producto propio Data Inmobiliaria, prensa y cotización.
+- [Context Core: capa de contexto para IA](https://justdev.it/servicios/capa-de-contexto-ia/): conectar Claude, ChatGPT u otra IA con los documentos, datos y procesos de la empresa mediante un servidor MCP, con permisos por persona y solo lectura.
+- [Desarrollo de software a medida en Chile](https://justdev.it/servicios/desarrollo-de-software-a-medida/): automatización, datos, IA e integración de sistemas a medida.
 - [Automatización RPA en Chile](https://justdev.it/servicios/automatizacion-rpa/): automatización de procesos, reportería e integración de sistemas.
 - [Ingeniería de datos en Chile](https://justdev.it/servicios/data-engineering/): pipelines, consolidación de fuentes dispersas y consulta de datos con IA.
 - [Inteligencia artificial aplicada](https://justdev.it/servicios/inteligencia-artificial/): IA aplicada a procesos, extracción y clasificación de documentos, detección de anomalías y ML.
@@ -41,7 +48,7 @@ Datos verificables:
 - [LegalTech en Chile](https://justdev.it/industrias/legaltech/): automatización del Poder Judicial (Oficina Judicial Virtual), estructuración de datos judiciales y validación de documentos por RUT.
 - [Software para minería en Chile](https://justdev.it/industrias/mineria/): automatización de reportería de producción, consolidación multi-faena, mantenimiento predictivo e IA.
 - [Software para finanzas, AGFs y fondos](https://justdev.it/industrias/finanzas/): consolidación financiera multi-sociedad, monitoreo de carteras de riesgo y copilotos financieros.
-- [Caso Data Inmobiliaria](https://justdev.it/casos/data-inmobiliaria/): cómo se construyó la plataforma de 9,5M de propiedades (web scraping a escala, pipelines de datos y consulta con IA).
+- [Caso Data Inmobiliaria](https://justdev.it/casos/data-inmobiliaria/): cómo se construyó la plataforma de datos inmobiliarios con IA (web scraping a escala, pipelines de datos, chat con IA y servidor MCP).
 
 ## Blog (guías y casos)
 

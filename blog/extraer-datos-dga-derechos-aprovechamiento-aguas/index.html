@@ -31,7 +31,7 @@
     <!-- End Google Tag Manager -->
 
     <title>Derechos de aprovechamiento de aguas | Just Dev It</title>
-    <meta name="description" content="Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza desde UF 75." />
+    <meta name="description" content="Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza tu proyecto." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://justdev.it/blog/extraer-datos-dga-derechos-aprovechamiento-aguas/" />
     <meta name="geo.region" content="CL-RM" />
@@ -42,7 +42,7 @@
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://justdev.it/blog/extraer-datos-dga-derechos-aprovechamiento-aguas/" />
     <meta property="og:title" content="Derechos de aprovechamiento de aguas | Just Dev It" />
-    <meta property="og:description" content="Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza desde UF 75." />
+    <meta property="og:description" content="Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza tu proyecto." />
     <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
     <meta property="og:site_name" content="Just Dev It" />
     <meta property="og:locale" content="es_CL" />
@@ -58,6 +58,9 @@
       "@type": "Organization",
       "@id": "https://justdev.it/#organization",
       "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
       "url": "https://justdev.it/",
       "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
       "address": {
@@ -93,7 +96,7 @@
     {
       "@type": "BlogPosting",
       "headline": "Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial",
-      "description": "Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza desde UF 75.",
+      "description": "Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza tu proyecto.",
       "datePublished": "2026-06-17",
       "dateModified": "2026-06-17",
       "inLanguage": "es-CL",
@@ -163,7 +166,7 @@
           "name": "¿Cuánto cuesta un proyecto de datos de aguas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Los proyectos parten desde UF 75 y se cotizan a medida según las fuentes, la frecuencia de monitoreo y las automatizaciones requeridas. Cada desarrollo incluye garantía de 30 días post-entrega. Lo definimos según el alcance que necesites."
+            "text": "Los proyectos se cotizan a medida según las fuentes, la frecuencia de monitoreo y las automatizaciones requeridas. Cada desarrollo incluye garantía de 30 días post-entrega. Lo definimos según el alcance que necesites."
           }
         }
       ]
@@ -213,7 +216,7 @@
   
     <!-- ===== Blog — editorial inmersivo JDI v2 (laterales + progreso por secciones) ===== -->
     <style>
-      :root{ --blog-ink:#E8EaF4; --blog-dim:#9aa6bc; --blog-faint:#6c768c; --measure:44rem; --blog-max:80rem; }
+      :root{ --blog-ink:#E8EaF4; --blog-dim:#9aa6bc; --blog-faint:#78839a; --measure:44rem; --blog-max:80rem; }
       body{ background:var(--surface-page,#0A0E1A); }
       .blog-topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;
         gap:1rem;padding:0.9rem 1.5rem;background:rgba(10,14,26,.72);backdrop-filter:blur(14px);
@@ -414,6 +417,7 @@
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
+    <main>
     </div>
     <div class="read-progress" aria-hidden="true"></div>
 
@@ -421,7 +425,7 @@
       <p class="crumbs"><a href="/">Inicio</a> / <a href="/blog/">Blog</a></p>
       <span class="blog-kicker">Datos · Minería y energía</span>
       <h1>Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial</h1>
-      <p class="dek">Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza desde UF 75.</p>
+      <p class="dek">Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza tu proyecto.</p>
       <div class="article-meta">
         <span>2026-06-17</span><span class="dot"></span>
         <span>6 min de lectura</span><span class="dot"></span>
@@ -459,7 +463,7 @@
         <blockquote class="pullquote reveal"><span>Buena parte de la información de derechos de aprovechamiento de aguas se publica en el Diario Oficial (solicitudes, regularizaciones, áreas de restricción, patentes), una fuente oficial y pública.</span></blockquote>
         <section id="sec-3" class="reveal">
           <h2>La solución: del Diario Oficial a una base consultable</h2>
-          <p>En Just Dev It convertimos los avisos de aguas del Diario Oficial en una <strong>base estructurada y consultable</strong>. Procesamos las publicaciones oficiales, identificamos los actos sobre aguas y normalizamos los campos que importan —caudal en l/s, volumen anual, coordenadas UTM, naturaleza y carácter del derecho, titular, comuna y región— para dejarlos en un <strong>data warehouse en la nube</strong> (AWS, Azure o Google Cloud, con Python y SQL). El pipeline trabaja con:</p><ul><li><strong>Ingesta incremental:</strong> en cada corrida se capturan solo las publicaciones nuevas, no toda la historia.</li><li><strong>Deduplicación:</strong> el mismo aviso o derecho no se duplica entre ejecuciones.</li><li><strong>Datos consultables:</strong> el resultado se cruza con tus sistemas (ERP/CRM, planillas, dashboards de BI) para que el dato sea accionable.</li></ul><p>Es el mismo músculo de convertir <strong>fuentes públicas dispersas en una base única</strong> que sostiene nuestro producto propio Data Inmobiliaria, con 9,5 millones de propiedades indexadas.</p>
+          <p>En Just Dev It convertimos los avisos de aguas del Diario Oficial en una <strong>base estructurada y consultable</strong>. Procesamos las publicaciones oficiales, identificamos los actos sobre aguas y normalizamos los campos que importan —caudal en l/s, volumen anual, coordenadas UTM, naturaleza y carácter del derecho, titular, comuna y región— para dejarlos en un <strong>data warehouse en la nube</strong> (AWS, Azure o Google Cloud, con Python y SQL). El pipeline trabaja con:</p><ul><li><strong>Ingesta incremental:</strong> en cada corrida se capturan solo las publicaciones nuevas, no toda la historia.</li><li><strong>Deduplicación:</strong> el mismo aviso o derecho no se duplica entre ejecuciones.</li><li><strong>Datos consultables:</strong> el resultado se cruza con tus sistemas (ERP/CRM, planillas, dashboards de BI) para que el dato sea accionable.</li></ul><p>Es el mismo músculo de convertir <strong>fuentes públicas dispersas en una base única</strong> que sostiene nuestro producto propio Data Inmobiliaria, con 9,6 millones de roles del SII.</p>
         </section>
         <section id="sec-4" class="reveal">
           <h2>Monitoreo, alertas y automatización de reportes</h2>
@@ -475,7 +479,7 @@
         </section>
         <section id="sec-7" class="reveal">
           <h2>Conversemos tu proyecto de datos de aguas</h2>
-          <p>Si tu equipo de minería, energía, agro, finanzas o legal necesita seguir los <strong>derechos de aprovechamiento de aguas</strong> sin depender de revisión manual del Diario Oficial, lo construimos a medida: extracción a escala, base consultable, alertas y, cuando aplica, automatización de reportes regulatorios. Los proyectos parten <strong>desde UF 75</strong> y cada desarrollo incluye <strong>garantía de 30 días post-entrega</strong>.</p><p>Cuéntanos qué cuencas, regiones o titulares necesitas vigilar y con qué frecuencia, y te proponemos el alcance. Conversemos tu proyecto.</p>
+          <p>Si tu equipo de minería, energía, agro, finanzas o legal necesita seguir los <strong>derechos de aprovechamiento de aguas</strong> sin depender de revisión manual del Diario Oficial, lo construimos a medida: extracción a escala, base consultable, alertas y, cuando aplica, automatización de reportes regulatorios. Cada desarrollo se cotiza según su alcance e incluye <strong>garantía de 30 días post-entrega</strong>.</p><p>Cuéntanos qué cuencas, regiones o titulares necesitas vigilar y con qué frecuencia, y te proponemos el alcance. Conversemos tu proyecto.</p>
         </section>
       </article>
       <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
@@ -489,7 +493,7 @@
             <li>Esos avisos vienen como texto disperso: se extraen y se normalizan (caudal, volumen, coordenadas, titular, comuna) en un data warehouse consultable, con ingesta incremental y deduplicación.</li>
             <li>El monitoreo programado dispara alertas ante cambios relevantes (nuevas solicitudes, restricciones) sobre las cuencas o titulares de interés.</li>
             <li>Sirve a minería, energía, agro, fondos/AGF y estudios legales para due diligence, valorización, monitoreo regulatorio y cumplimiento.</li>
-            <li>El Diario Oficial es público, pero los avisos incluyen datos personales (titulares, RUT): hay que cuidar la Ley 21.719. Orientación general, no asesoría legal. Proyectos desde UF 75 con 30 días de garantía.</li>
+            <li>El Diario Oficial es público, pero los avisos incluyen datos personales (titulares, RUT): hay que cuidar la Ley 21.719. Orientación general, no asesoría legal. Proyectos a medida con 30 días de garantía.</li>
         </ul>
       </div>
     </div>
@@ -523,7 +527,7 @@
       </details>
       <details class="q">
         <summary>¿Cuánto cuesta un proyecto de datos de aguas?</summary>
-        <p>Los proyectos parten desde UF 75 y se cotizan a medida según las fuentes, la frecuencia de monitoreo y las automatizaciones requeridas. Cada desarrollo incluye garantía de 30 días post-entrega. Lo definimos según el alcance que necesites.</p>
+        <p>Los proyectos se cotizan a medida según las fuentes, la frecuencia de monitoreo y las automatizaciones requeridas. Cada desarrollo incluye garantía de 30 días post-entrega. Lo definimos según el alcance que necesites.</p>
       </details>
     </div>
 
@@ -550,22 +554,26 @@
 
     <section class="final-cta">
       <h2>¿Tienes un caso parecido en tu empresa?</h2>
-      <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados, desde UF 75 según alcance.</p>
+      <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
       <div class="hero-ctas">
         <a href="/#contacto" class="btn btn-primary">Cotizar proyecto</a>
         <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn btn-secondary" data-channel="whatsapp">Hablar por WhatsApp</a>
       </div>
     </section>
 
+    </main>
+
     <footer class="page-footer">
       <nav aria-label="Enlaces">
         <a href="/">Inicio</a>
+        <a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a>
+        <a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo a medida</a>
         <a href="/blog/">Blog</a>
         <a href="/servicios/agentes-ia/">Agentes de IA</a>
         <a href="/servicios/data-engineering/">Ingeniería de Datos</a>
         <a href="/#contacto">Contacto</a>
       </nav>
-      <p style="margin-top: 1rem;">&copy; 2026 Just Dev It · Santiago, Chile · <span style="white-space: nowrap;">Hecho con 💜 en Chile</span></p>
+      <p style="margin-top: 1rem;">&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile · <span style="white-space: nowrap;">Hecho con 💜 en Chile</span></p>
     </footer>
 
 

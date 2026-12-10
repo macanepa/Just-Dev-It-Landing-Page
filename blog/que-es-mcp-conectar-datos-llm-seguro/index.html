@@ -58,6 +58,9 @@
       "@type": "Organization",
       "@id": "https://justdev.it/#organization",
       "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
       "url": "https://justdev.it/",
       "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
       "address": {
@@ -155,7 +158,7 @@
           "name": "¿Funciona con Claude y ChatGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT, sin escribir SQL."
+            "text": "Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT, sin escribir SQL."
           }
         },
         {
@@ -213,7 +216,7 @@
   
     <!-- ===== Blog — editorial inmersivo JDI v2 (laterales + progreso por secciones) ===== -->
     <style>
-      :root{ --blog-ink:#E8EaF4; --blog-dim:#9aa6bc; --blog-faint:#6c768c; --measure:44rem; --blog-max:80rem; }
+      :root{ --blog-ink:#E8EaF4; --blog-dim:#9aa6bc; --blog-faint:#78839a; --measure:44rem; --blog-max:80rem; }
       body{ background:var(--surface-page,#0A0E1A); }
       .blog-topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;
         gap:1rem;padding:0.9rem 1.5rem;background:rgba(10,14,26,.72);backdrop-filter:blur(14px);
@@ -414,6 +417,7 @@
         <a href="/#servicios" class="tb-hide">Servicios</a>
         <a href="/#contacto" class="tb-cta">Cotizar</a>
       </nav>
+    <main>
     </div>
     <div class="read-progress" aria-hidden="true"></div>
 
@@ -453,7 +457,7 @@
         </section>
         <section id="sec-2" class="reveal">
           <h2>Qué es un servidor MCP (Model Context Protocol)</h2>
-          <p><strong>MCP (Model Context Protocol)</strong> es un estándar abierto que conecta modelos de lenguaje con los datos y sistemas de una organización a través de un componente llamado <strong>servidor MCP</strong>. Ese servidor no entrega la base completa al modelo: <strong>expone un conjunto acotado de herramientas y recursos</strong> que el modelo puede usar, y nada más.</p><p>En la práctica funciona así: el usuario pregunta en lenguaje natural, el modelo decide qué herramienta del servidor invocar (por ejemplo, "consultar transacciones de un período"), el servidor ejecuta esa consulta contra la fuente real y devuelve el resultado. El modelo redacta la respuesta sobre datos verdaderos, no sobre suposiciones. Los datos <strong>nunca se copian a otro lugar</strong>: viven donde siempre estuvieron y el servidor actúa como intermediario gobernado.</p><p>La ventaja frente a una integración hecha a la medida para cada modelo es que MCP es un <strong>estándar</strong>: el mismo servidor sirve para distintos asistentes. Hoy en Data Inmobiliaria, nuestro producto propio de datos del mercado inmobiliario chileno, operamos un servidor MCP que permite consultar <strong>9,5 millones de propiedades de Chile en lenguaje natural</strong> desde Claude o ChatGPT, sin que el usuario escriba una sola línea de SQL.</p>
+          <p><strong>MCP (Model Context Protocol)</strong> es un estándar abierto que conecta modelos de lenguaje con los datos y sistemas de una organización a través de un componente llamado <strong>servidor MCP</strong>. Ese servidor no entrega la base completa al modelo: <strong>expone un conjunto acotado de herramientas y recursos</strong> que el modelo puede usar, y nada más.</p><p>En la práctica funciona así: el usuario pregunta en lenguaje natural, el modelo decide qué herramienta del servidor invocar (por ejemplo, "consultar transacciones de un período"), el servidor ejecuta esa consulta contra la fuente real y devuelve el resultado. El modelo redacta la respuesta sobre datos verdaderos, no sobre suposiciones. Los datos <strong>nunca se copian a otro lugar</strong>: viven donde siempre estuvieron y el servidor actúa como intermediario gobernado.</p><p>La ventaja frente a una integración hecha a la medida para cada modelo es que MCP es un <strong>estándar</strong>: el mismo servidor sirve para distintos asistentes. Hoy en Data Inmobiliaria, nuestro producto propio de datos del mercado inmobiliario chileno, operamos un servidor MCP que permite consultar <strong>9,6 millones de roles del SII en lenguaje natural</strong> desde Claude o ChatGPT, sin que el usuario escriba una sola línea de SQL.</p>
         </section>
         <blockquote class="pullquote reveal"><span>Un servidor MCP (Model Context Protocol) conecta un LLM como Claude o ChatGPT con tus datos exponiendo herramientas acotadas, sin copiar la información a otro lugar.</span></blockquote>
         <section id="sec-3" class="reveal">
@@ -470,7 +474,7 @@
         </section>
         <section id="sec-6" class="reveal">
           <h2>Consideraciones legales: la Ley 21.719 al conectar IA a datos</h2>
-          <p>Lo siguiente es <strong>orientación general, no asesoría legal</strong>: ante datos personales, valida tu caso con tu equipo jurídico. Dicho eso, la Ley 21.719 de Protección de Datos Personales de Chile fija principios que conviene incorporar al diseño desde el inicio:</p><ul><li><strong>Finalidad:</strong> los datos se usan para el propósito declarado. Define para qué se conecta la IA y no excedas ese fin.</li><li><strong>Proporcionalidad y minimización:</strong> expón al modelo solo los datos necesarios. Un servidor MCP ayuda aquí, porque limita por diseño qué campos quedan visibles.</li><li><strong>Licitud:</strong> ten clara la base legal que habilita el tratamiento de esos datos.</li><li><strong>Responsabilidad:</strong> registra los accesos y mantén trazabilidad de las consultas, justo lo que entrega la auditoría del servidor.</li></ul><p>Lo bueno es que un MCP bien diseñado y los principios de la ley apuntan en la misma dirección: minimizar lo expuesto, controlar accesos y dejar registro. La arquitectura de solo lectura con datos en tu propio entorno es, además, un punto de partida favorable.</p><p>Si quieres conectar tus datos a un LLM con este enfoque, lo construimos a medida sobre tu infraestructura actual. <strong>Cotiza tu proyecto desde UF 75</strong> y conversemos qué fuentes tiene sentido exponer primero. Cada desarrollo incluye 30 días de garantía post-entrega.</p>
+          <p>Lo siguiente es <strong>orientación general, no asesoría legal</strong>: ante datos personales, valida tu caso con tu equipo jurídico. Dicho eso, la Ley 21.719 de Protección de Datos Personales de Chile fija principios que conviene incorporar al diseño desde el inicio:</p><ul><li><strong>Finalidad:</strong> los datos se usan para el propósito declarado. Define para qué se conecta la IA y no excedas ese fin.</li><li><strong>Proporcionalidad y minimización:</strong> expón al modelo solo los datos necesarios. Un servidor MCP ayuda aquí, porque limita por diseño qué campos quedan visibles.</li><li><strong>Licitud:</strong> ten clara la base legal que habilita el tratamiento de esos datos.</li><li><strong>Responsabilidad:</strong> registra los accesos y mantén trazabilidad de las consultas, justo lo que entrega la auditoría del servidor.</li></ul><p>Lo bueno es que un MCP bien diseñado y los principios de la ley apuntan en la misma dirección: minimizar lo expuesto, controlar accesos y dejar registro. La arquitectura de solo lectura con datos en tu propio entorno es, además, un punto de partida favorable.</p><p>Si quieres conectar tus datos a un LLM con este enfoque, lo construimos a medida sobre tu infraestructura actual; cuando el alcance es toda la empresa, lo armamos como un <a href="/servicios/capa-de-contexto-ia/">Context Core, nuestra capa de contexto para IA</a>. <strong>Cotiza tu proyecto</strong> y conversemos qué fuentes tiene sentido exponer primero. Cada desarrollo incluye 30 días de garantía post-entrega.</p>
         </section>
       </article>
       <div class="rail-right"><div class="spine" aria-hidden="true"><div class="fill"></div></div></div>
@@ -484,7 +488,7 @@
             <li>La seguridad se basa en cuatro pilares: acceso de solo lectura y acotado, datos que permanecen en tu entorno, trazabilidad de cada consulta y proveedores que no entrenan con tus datos.</li>
             <li>Para datos que cambian y donde importa saber de dónde sale cada respuesta, MCP y RAG suelen superar al fine-tuning, que es caro y deja los datos estáticos.</li>
             <li>La Ley 21.719 (orientación general, no asesoría legal) pide finalidad, minimización, licitud y responsabilidad: exponer solo lo necesario y registrar accesos, algo que un MCP facilita por diseño.</li>
-            <li>Caso real: el conector de Data Inmobiliaria es un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT.</li>
+            <li>Caso real: el conector de Data Inmobiliaria es un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT.</li>
         </ul>
       </div>
     </div>
@@ -514,7 +518,7 @@
       </details>
       <details class="q">
         <summary>¿Funciona con Claude y ChatGPT?</summary>
-        <p>Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT, sin escribir SQL.</p>
+        <p>Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT, sin escribir SQL.</p>
       </details>
       <details class="q">
         <summary>¿Cómo se controla qué datos puede ver el modelo?</summary>
@@ -545,22 +549,26 @@
 
     <section class="final-cta">
       <h2>¿Tienes un caso parecido en tu empresa?</h2>
-      <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados, desde UF 75 según alcance.</p>
+      <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
       <div class="hero-ctas">
         <a href="/#contacto" class="btn btn-primary">Cotizar proyecto</a>
         <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn btn-secondary" data-channel="whatsapp">Hablar por WhatsApp</a>
       </div>
     </section>
 
+    </main>
+
     <footer class="page-footer">
       <nav aria-label="Enlaces">
         <a href="/">Inicio</a>
+        <a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a>
+        <a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo a medida</a>
         <a href="/blog/">Blog</a>
         <a href="/servicios/agentes-ia/">Agentes de IA</a>
         <a href="/servicios/data-engineering/">Ingeniería de Datos</a>
         <a href="/#contacto">Contacto</a>
       </nav>
-      <p style="margin-top: 1rem;">&copy; 2026 Just Dev It · Santiago, Chile · <span style="white-space: nowrap;">Hecho con 💜 en Chile</span></p>
+      <p style="margin-top: 1rem;">&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile · <span style="white-space: nowrap;">Hecho con 💜 en Chile</span></p>
     </footer>
 
 

@@ -3,11 +3,13 @@
 ## Qué es esta empresa
 - Consultora chilena de desarrollo de software a medida, fundada en 2023 por
   Joaquín Espíldora (CEO) y Matías Cánepa (CTO), basada en Santiago.
-- Servicios: automatización RPA, data engineering, IA aplicada, web scraping a escala,
-  desarrollo web e integración de sistemas (ERP/CRM).
+- Servicios: Context Core (capa de contexto para IA con servidores MCP), automatización RPA,
+  data engineering, IA aplicada, web scraping a escala e integración de sistemas (ERP/CRM).
+  No se ofrece desarrollo web ni e-commerce.
 - Verticales objetivo: energías renovables, legal (LegalTech), minería, financiero
   (fondos, AGFs, fintech) y PropTech.
-- Producto propio: Data Inmobiliaria (datainmobiliaria.cl), 9,5M de propiedades indexadas.
+- Producto propio: Data Inmobiliaria (datainmobiliaria.cl). Su cifra pública es la del mensaje de
+  marca vigente de DI (al 07-12-2026: 9,6 millones de roles del SII, compraventas desde 1998).
 - Clientes que SÍ se pueden mencionar públicamente (ya figuran en el JSON-LD del sitio):
   Pacific Hydro Chile, Macal, Contego, ESE Business School (UANDES) y un grupo
   empresarial multi-sociedad (sin nombre). Ningún otro cliente se nombra sin
@@ -21,6 +23,10 @@ Data Inmobiliaria se movieron a carpetas hermanas (fuera de este repo):
 - `../datainmobiliaria.analytics/` — todo Data Inmobiliaria (monetización, monitoreo, análisis).
 
 ## Objetivo actual del repositorio
+Estado vigente y pendientes: `../Just-Dev-It-Landing-docs/estado_seo.md` y el último
+`analisis_gsc_*.md` (carpeta hermana, fuera del repo). Lo de abajo es el diagnóstico de junio,
+como antecedente.
+
 Actualización integral de marketing digital / SEO. La especificación completa con la
 auditoría y los entregables está en `../Just-Dev-It-Landing-docs/seo_spec_di_jdi.md` (Parte 2 = este
 sitio). Si ese archivo falta, pedirlo. Auditoría base: `../Just-Dev-It-Landing-docs/auditoria_marketing_20260610.md`.
@@ -102,3 +108,14 @@ repo público — no committear datos sensibles).
   problema → solución → caso → FAQ → CTA de cotización.
 - Nunca: keyword stuffing, contenido duplicado entre páginas, schema con datos
   falsos (reseñas, ratings), texto generado de relleno.
+- Sin precios publicados (decidido el 10-12-2026): el llamado es cotizar según alcance,
+  con propuesta de alcance, precio y plazo cerrados. Nada de "desde UF X".
+- Datos de la empresa publicados (decidido el 10-12-2026): Just Dev It SpA, RUT
+  77.868.183-8, fundada en 2023, Las Condes. Van en los pies y en el nodo Organization.
+- Commits y PR de este repo son públicos: nada de cifras internas (mínimos, márgenes,
+  tráfico), nombres de clientes no mencionables ni referencias a documentos internos.
+
+## Medición
+- Search Console, Bing y Lighthouse: scripts en `../Just-Dev-It-Landing-tools/`
+  (`gsc_semanal.py`, `lighthouse_wsl.sh`); cómo se corren y con qué credencial, en
+  `../Just-Dev-It-Landing-docs/estado_seo.md`.

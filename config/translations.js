@@ -7,9 +7,9 @@ const translations = {
   es: {
     // Meta tags y SEO - ESPAÑOL (Chile/LATAM)
     meta: {
-      title: "Desarrollo de Software a Medida en Chile | Just Dev It",
-      description: "Desarrollo de software a medida en Chile: automatización RPA, data engineering e IA aplicada. Cotiza tu proyecto a medida con alcance, precio y plazo cerrados.",
-      keywords: "desarrollo software chile, desarrolladora web santiago chile, programación empresarial chile, software a medida chile, automatización empresas chile, rpa chile, data engineering chile, inteligencia artificial chile, proptech chile, fintech chile, legaltech chile, desarrollo web profesional, agencia software santiago, nearshore development chile, empresas tecnología chile, soluciones digitales chile, etl y datos chile, integraciones erp crm chile, pipelines datos chile, procesamiento de datos a escala chile, software financiero chile, desarrollo cloud chile, aws azure gcp chile, web scraping chile, agentes ia chile, dashboards bi chile, medios de pago chile, ecommerce chile, transformación digital chile, consultora tecnológica chile, software empresarial chile, desarrolladores python santiago, desarrolladores javascript chile, business intelligence chile, machine learning chile",
+      title: "Consultora de software, datos e IA en Chile | Just Dev It",
+      description: "Consultora chilena de software a medida, datos e IA. Conectamos la IA a los datos de tu empresa con una capa de contexto. Cotiza con alcance y plazo cerrados.",
+      keywords: "desarrollo software chile, programación empresarial chile, software a medida chile, automatización empresas chile, rpa chile, data engineering chile, inteligencia artificial chile, proptech chile, fintech chile, legaltech chile, agencia software santiago, nearshore development chile, empresas tecnología chile, soluciones digitales chile, etl y datos chile, integraciones erp crm chile, pipelines datos chile, procesamiento de datos a escala chile, software financiero chile, desarrollo cloud chile, aws azure gcp chile, web scraping chile, agentes ia chile, dashboards bi chile, medios de pago chile, ecommerce chile, transformación digital chile, consultora tecnológica chile, software empresarial chile, desarrolladores python santiago, desarrolladores javascript chile, business intelligence chile, machine learning chile",
       lang: "es-CL",
       language: "Spanish"
     },
@@ -119,7 +119,7 @@ const translations = {
       title: "PropTech, LegalTech & Fintech",
       titleSuffix: "Soluciones",
       titleAccent: "Empresariales",
-      subtitle: "Web Scraping a escala, ETL y procesamiento de datos a escala, APIs escalables y desarrollo web a medida. Cloud en AWS y Azure para empresas en Santiago, Chile.",
+      subtitle: "Web Scraping a escala, ETL y procesamiento de datos a escala, APIs escalables e integración de sistemas. Cloud en AWS y Azure para empresas en Santiago, Chile.",
       stats: {
         stat1Number: "Fintech",
         stat1Label: "Portafolios<br />Automatizados",
@@ -210,7 +210,7 @@ const translations = {
       title: "Tu Partner Tecnológico",
       titleSuffix: "en",
       titleAccent: "Chile",
-      subtitle: "Propuesta a medida con alcance, precio y plazo cerrados. Entregas incrementales por etapas. Garantía de 30 días post-entrega. Python, desarrollo web a medida y dashboards de BI.",
+      subtitle: "Propuesta a medida con alcance, precio y plazo cerrados. Entregas incrementales por etapas. Garantía de 30 días post-entrega. Python, datos e IA aplicada.",
       stats: {
         stat1Number: "Cerrado",
         stat1Label: "Alcance, Precio<br />y Plazo",
@@ -308,7 +308,7 @@ const translations = {
       tagline: "El software que tu negocio necesita, justo a tiempo. Desarrollo a medida desde Santiago de Chile.",
       services: {
         title: "Servicios",
-        item1: "Desarrollo Web a Medida",
+        item1: "Desarrollo de Software a Medida",
         item2: "Web Scraping a Escala",
         item3: "Data Engineering",
         item4: "Dashboards de BI",
@@ -343,11 +343,12 @@ const translations = {
         casoDI: "Caso: Data Inmobiliaria",
         ia: "Inteligencia Artificial",
         agentesIa: "Agentes de IA",
+        contextCore: "Capa de contexto para IA",
         mineria: "Minería"
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It. Todos los derechos reservados.",
+        copyright: "&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.",
         credits: "Hecho con 💜 en Chile"
       }
     },
@@ -370,8 +371,8 @@ const translations = {
       titleAccent: "eficiencia",
       stat1Number: "20+",
       stat1Label: "Proyectos exitosos",
-      stat2Number: "9,5M",
-      stat2Label: "Propiedades indexadas",
+      stat2Number: "9,6M",
+      stat2Label: "Roles del SII",
       stat3Number: "30 días",
       stat3Label: "Garantía post-entrega"
     },
@@ -395,9 +396,10 @@ const translations = {
       eyebrow: "Producto propio · PropTech",
       title: '<span class="gradient-text">Data Inmobiliaria</span>',
       sub: "Nuestra plataforma propia de datos del mercado inmobiliario chileno: validada, en producción y citada por la prensa. La prueba viva de lo que construimos a medida para tu empresa.",
-      statProps: "Propiedades indexadas",
+      statProps: "Roles del SII",
       statComunas: "Comunas",
-      statYears: "de datos",
+      statYearsN: "Desde 1998",
+      statYears: "Compraventas",
       statSources: "Datos oficiales",
       aiTitle: "Pregúntale a tus datos con IA, en lenguaje natural",
       aiBody: 'Data Inmobiliaria se conecta a <strong>Claude</strong> o <strong>ChatGPT</strong> y responde sobre cualquier propiedad —tasaciones, precios y comparables— sin planillas ni descargas. Es la misma tecnología de <a href="/servicios/agentes-ia/">agentes de IA a medida</a> que construimos para que tu empresa converse con sus propios datos.',
@@ -415,7 +417,7 @@ const translations = {
       card1Title: "Mercado financiero (CMF)",
       card1Body: "Carteras de inversión de compañías de seguros y fondos: renta fija, acciones, fondos mutuos, derivados y bienes raíces. Valores cuota, patrimonio y activos, con historia diaria.",
       card2Title: "Propiedades e inmobiliario",
-      card2Body: "Avalúos y contribuciones, inscripciones y ventas de Conservadores de Bienes Raíces y publicaciones de portales, geolocalizados por comuna y predio. Es la base de Data Inmobiliaria: 9,5M de propiedades.",
+      card2Body: "Avalúos y contribuciones, inscripciones y ventas de Conservadores de Bienes Raíces y publicaciones de portales, geolocalizados por comuna y predio. Es la base de Data Inmobiliaria: 9,6 millones de roles.",
       card3Title: "Diario Oficial",
       card3Body: "Sociedades y eventos societarios, leyes y actos normativos, concesiones (eléctricas, mineras, marítimas, telecom), información judicial, expropiaciones y derechos de agua, estructurados y consultables.",
       card4Title: "Compras públicas",
@@ -445,6 +447,16 @@ const translations = {
       cta: "Ver página",
       colServicios: "Servicios",
       colIndustrias: "Industrias",
+      contextcore: {
+        kicker: "Servicio",
+        title: "Capa de contexto para IA",
+        desc: "La IA de tu empresa conectada a tus sistemas y documentos con servidores MCP, en tu infraestructura."
+      },
+      pilar: {
+        kicker: "Servicio",
+        title: "Desarrollo de software a medida",
+        desc: "Automatización, datos e integración de sistemas. El código y la documentación quedan en tu empresa."
+      },
       rpa: {
         kicker: "Servicio",
         title: "Automatización RPA",
@@ -482,7 +494,7 @@ const translations = {
       casoDI: {
         kicker: "Caso de éxito",
         title: "Data Inmobiliaria",
-        desc: "9,5 millones de propiedades indexadas. Nuestro producto propio, citado por la prensa."
+        desc: "9,6 millones de roles del SII. Nuestro producto propio, citado por la prensa."
       }
     },
 
@@ -503,9 +515,9 @@ const translations = {
   en: {
     // Meta tags y SEO - ENGLISH (USA/International)
     meta: {
-      title: "Custom Software Development in Chile | Just Dev It",
-      description: "Custom software development in Chile: RPA automation, data engineering and applied AI. Get a tailored project quote with fixed scope, price and timeline.",
-      keywords: "software development chile, web development santiago chile, enterprise programming chile, custom software chile, business automation chile, rpa chile, data engineering chile, artificial intelligence chile, proptech chile, fintech chile, legaltech chile, professional web development, software agency santiago, nearshore development chile, technology companies chile, digital solutions chile, etl and data chile, erp crm integrations chile, data pipelines chile, large-scale data processing chile, financial software chile, cloud development chile, aws azure gcp chile, web scraping chile, ai agents chile, bi dashboards chile, payment gateways chile, ecommerce chile, digital transformation chile, technology consulting chile, enterprise software chile, python developers santiago, javascript developers chile, business intelligence chile, machine learning chile",
+      title: "Software, Data and AI Consultancy in Chile | Just Dev It",
+      description: "Chilean consultancy for custom software, data and AI. We connect AI to your company data with a context layer. Get a quote with fixed scope and timeline.",
+      keywords: "software development chile, enterprise programming chile, custom software chile, business automation chile, rpa chile, data engineering chile, artificial intelligence chile, proptech chile, fintech chile, legaltech chile, software agency santiago, nearshore development chile, technology companies chile, digital solutions chile, etl and data chile, erp crm integrations chile, data pipelines chile, large-scale data processing chile, financial software chile, cloud development chile, aws azure gcp chile, web scraping chile, ai agents chile, bi dashboards chile, payment gateways chile, ecommerce chile, digital transformation chile, technology consulting chile, enterprise software chile, python developers santiago, javascript developers chile, business intelligence chile, machine learning chile",
       lang: "en-US",
       language: "English"
     },
@@ -615,7 +627,7 @@ const translations = {
       title: "PropTech, LegalTech & Fintech",
       titleSuffix: "Enterprise",
       titleAccent: "Solutions",
-      subtitle: "Web scraping at scale, ETL and large-scale data processing, scalable APIs and custom web development. Cloud on AWS and Azure for companies in Santiago, Chile.",
+      subtitle: "Web scraping at scale, ETL and large-scale data processing, scalable APIs and system integration. Cloud on AWS and Azure for companies in Santiago, Chile.",
       stats: {
         stat1Number: "Fintech",
         stat1Label: "Automated<br />Portfolios",
@@ -706,7 +718,7 @@ const translations = {
       title: "Your Technology Partner",
       titleSuffix: "in",
       titleAccent: "Chile",
-      subtitle: "Tailored proposal with fixed scope, price and timeline. Incremental deliveries by stages. 30-day post-delivery warranty. Python, custom web development and BI dashboards.",
+      subtitle: "Tailored proposal with fixed scope, price and timeline. Incremental deliveries by stages. 30-day post-delivery warranty. Python, data and applied AI.",
       stats: {
         stat1Number: "Fixed",
         stat1Label: "Scope, Price<br />and Timeline",
@@ -804,7 +816,7 @@ const translations = {
       tagline: "The software your business needs, just in time. Custom software development from Santiago, Chile.",
       services: {
         title: "Services",
-        item1: "Custom Web Development",
+        item1: "Custom Software Development",
         item2: "Web Scraping at Scale",
         item3: "Data Engineering",
         item4: "BI Dashboards",
@@ -839,11 +851,12 @@ const translations = {
         casoDI: "Case Study: Data Inmobiliaria",
         ia: "Artificial Intelligence",
         agentesIa: "AI Agents",
+        contextCore: "AI Context Layer",
         mineria: "Mining"
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It. All rights reserved.",
+        copyright: "&copy; 2026 Just Dev It SpA · Chilean tax ID (RUT) 77.868.183-8 · Las Condes, Santiago, Chile. All rights reserved.",
         credits: "Made with 💜 in Chile"
       }
     },
@@ -866,8 +879,8 @@ const translations = {
       titleAccent: "efficiency",
       stat1Number: "20+",
       stat1Label: "Successful projects",
-      stat2Number: "9.5M",
-      stat2Label: "Indexed properties",
+      stat2Number: "9.6M",
+      stat2Label: "SII property records",
       stat3Number: "30 days",
       stat3Label: "Post-delivery warranty"
     },
@@ -891,9 +904,10 @@ const translations = {
       eyebrow: "Our own product · PropTech",
       title: '<span class="gradient-text">Data Inmobiliaria</span>',
       sub: "Our own real-estate data platform for Chile: validated, in production and cited by the press. Living proof of what we build, tailor-made, for your company.",
-      statProps: "Indexed properties",
+      statProps: "SII property records",
       statComunas: "Districts",
-      statYears: "of data",
+      statYearsN: "Since 1998",
+      statYears: "Property sales",
       statSources: "Official data",
       aiTitle: "Ask your data with AI, in natural language",
       aiBody: 'Data Inmobiliaria connects to <strong>Claude</strong> or <strong>ChatGPT</strong> and answers about any property —valuations, prices and comparables— with no spreadsheets or downloads. It is the same custom <a href="/servicios/agentes-ia/">AI agents</a> technology we build so your company can talk to its own data.',
@@ -911,7 +925,7 @@ const translations = {
       card1Title: "Financial market (CMF)",
       card1Body: "Investment portfolios of insurers and funds: fixed income, equities, mutual funds, derivatives and real estate. Unit values, net assets and holdings, with daily history.",
       card2Title: "Property & real estate",
-      card2Body: "Tax appraisals and property taxes, Real Estate Registry deeds and sales, and portal listings, geolocated by district and parcel. It's the foundation of Data Inmobiliaria: 9.5M properties.",
+      card2Body: "Tax appraisals and property taxes, Real Estate Registry deeds and sales, and portal listings, geolocated by district and parcel. It's the foundation of Data Inmobiliaria: 9.6 million property records.",
       card3Title: "Official Gazette",
       card3Body: "Companies and corporate events, laws and regulations, concessions (power, mining, maritime, telecom), judicial records, expropriations and water rights — structured and queryable.",
       card4Title: "Public procurement",
@@ -941,6 +955,16 @@ const translations = {
       cta: "View page",
       colServicios: "Services",
       colIndustrias: "Industries",
+      contextcore: {
+        kicker: "Service",
+        title: "AI context layer",
+        desc: "Your company's AI connected to your systems and documents through MCP servers, on your infrastructure."
+      },
+      pilar: {
+        kicker: "Service",
+        title: "Custom software development",
+        desc: "Automation, data and system integration. Code and documentation stay with your company."
+      },
       rpa: {
         kicker: "Service",
         title: "RPA Automation",
@@ -978,7 +1002,7 @@ const translations = {
       casoDI: {
         kicker: "Case study",
         title: "Data Inmobiliaria",
-        desc: "9.5 million properties indexed. Our own product, cited by the press."
+        desc: "9.6 million SII property records. Our own product, cited by the press."
       }
     },
 
