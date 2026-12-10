@@ -350,6 +350,7 @@ def main() -> None:
         articulo(sp, todos)
     indice(todos)
     subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "inyectar_v4.py")], check=True, cwd=RAIZ)
+    subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "og_meta.py")], check=True, cwd=RAIZ)
 
 
 if __name__ == "__main__":

@@ -176,7 +176,7 @@ textarea.form-input { min-height: 132px; resize: vertical; }
   .nav-menu.active { opacity: 1; visibility: visible; transform: none; }
   .nav-list { flex-direction: column; }
   .nav-link { padding: .85rem 1rem; font-size: 1rem; }
-  .nav-cta-mobile { display: inline-flex; margin-left: auto; min-height: 42px; padding: 0 1rem; font-size: .85rem; }
+  .nav-cta-mobile { display: inline-flex; margin-left: auto; min-height: 42px; min-width: 5.8rem; padding: 0 1rem; font-size: .85rem; }
   .nav-toggle { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; padding: 0 12px; }
   .hamburger-line { display: block; height: 2px; border-radius: 2px; background: var(--ink); transition: transform .25s, opacity .25s; }
   .nav-toggle.active .hamburger-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }

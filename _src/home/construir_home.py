@@ -152,6 +152,7 @@ def main() -> None:
     (RAIZ / "index.html").write_bytes(html.encode("utf-8"))
     print(f"index.html: {len(html.encode('utf-8')) // 1024} KB, {len(es)} claves home5, {len(texto)} glifos")
     subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "inyectar_v4.py"), "index.html"], check=True, cwd=RAIZ)
+    subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "og_meta.py")], check=True, cwd=RAIZ)
 
 
 if __name__ == "__main__":

@@ -253,6 +253,9 @@ def construir_404() -> None:
               '          <p>Puede que el enlace haya cambiado. Esto es lo que probablemente buscabas:</p>\n'
               f'          <h2 class="sr-only">Páginas principales</h2>\n          <nav class="e404-links" aria-label="Enlaces principales">{botones_html}</nav>\n        </div>\n      </section>\n    </main>\n')
     cab = cabeza(fuente)
+    # GTM diferido, como en las demás páginas (la fuente del 404 lo cargaba de inmediato)
+    diferido = re.search(r"    <script>\n      window\.dataLayer = window\.dataLayer \|\| \[\];.*?</script>", (RAIZ / "servicios" / "agentes-ia" / "index.html").read_bytes().decode("utf-8-sig").replace("\r\n", "\n"), re.S).group(0)
+    cab = re.sub(r"    <script>\s*\(function \(w, d, s, l, i\).*?</script>", lambda m: diferido, cab, count=1, flags=re.S)
     if 'name="description"' not in cab:
         cab = cab.replace("<title>", '<meta name="description" content="La página que buscas no existe. Vuelve al inicio de Just Dev It o revisa nuestros servicios de software, datos e IA." />\n    <title>', 1)
     salida = armar(cab, "int5 int5--404", pagina, plano(pagina) + "404")
@@ -264,6 +267,7 @@ def main() -> None:
     for slug in PAGINAS:
         construir(slug)
     construir_404()
+    subprocess.run([sys.executable, "-I", str(RAIZ / "_src" / "og_meta.py")], check=True, cwd=RAIZ)
 
 
 if __name__ == "__main__":
