@@ -427,9 +427,9 @@
   }
 }
 /* aurora */
-.h6-aurora { position: absolute; inset: -10%; z-index: 0; pointer-events: none; filter: blur(70px) saturate(150%);
+.h6-aurora { position: absolute; inset: -10%; z-index: 0; pointer-events: none; filter: blur(90px) saturate(130%);
   transform: translate3d(calc(var(--px, 0) * 40px), calc(var(--py, 0) * 30px), 0); transition: transform 1.2s var(--ease); }
-.h6-aurora i { position: absolute; border-radius: 50%; mix-blend-mode: multiply; opacity: .78; will-change: transform; }
+.h6-aurora i { position: absolute; border-radius: 50%; mix-blend-mode: multiply; opacity: .42; will-change: transform; }
 .h6-aurora i:nth-child(1) { width: 44vw; height: 44vw; right: 2vw; top: -4vw; background: #B794F6; animation: au1 17s ease-in-out infinite alternate; }
 .h6-aurora i:nth-child(2) { width: 36vw; height: 36vw; right: 22vw; top: 16vw; background: #5EEAD4; animation: au2 21s ease-in-out infinite alternate; }
 .h6-aurora i:nth-child(3) { width: 28vw; height: 28vw; right: -2vw; top: 22vw; background: #F9A8D4; animation: au3 15s ease-in-out infinite alternate; }
@@ -520,3 +520,34 @@
   .h6-aurora i, .h6-in, .h6-pill, .h6-lead, .h6-ctas, .h6-trust, .h5-console--claro, .h6-cue i::after { animation: none !important; }
   .h6-par, .h6-aurora { transform: none !important; }
 }
+
+/* ===== v6.1: asterisco de datos, demo y tipografía cinética ===== */
+.h6-marca { position: relative; width: 100%; max-width: 560px; aspect-ratio: 1 / 1; justify-self: end; animation: h6-sube 1.2s var(--ease) .2s both; }
+.h6-iso { position: absolute; inset: 0; width: 100%; height: 100%; }
+.h6-marca-svg { position: absolute; inset: 7%; width: 86%; height: 86%; transition: opacity 1s ease; }
+.h6-marca.on .h6-marca-svg { opacity: 0; }
+/* demo de la consola */
+.dem5-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(36px, 5vw, 80px); align-items: center; }
+.dem5-txt .sec-sub { margin: 1.1rem 0 1.6rem; }
+.dem5-con { perspective: 1400px; }
+.dem5 .h5-console { max-width: 620px; margin-left: auto; transform: rotateY(-6deg) rotateX(3deg); transition: transform .9s var(--ease); }
+.dem5 .h5-console:hover { transform: none; }
+.dem5 .h5-console:not(.ver), .dem5 .h5-console:not(.ver) *, .dem5 .h5-console:not(.ver) *::before, .dem5 .h5-console:not(.ver) *::after { animation-play-state: paused !important; }
+/* tipografía cinética: los títulos llegan de difuso a nítido; las cifras de DI desde el desenfoque */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sec-title { animation: kin linear both; animation-timeline: view(); animation-range: entry 5% entry 65%; }
+    @keyframes kin { from { opacity: .12; filter: blur(12px); translate: 0 .3em; } to { opacity: 1; filter: none; translate: none; } }
+    .di5-stats div { animation: num linear both; animation-timeline: view(); animation-range: entry 5% cover 30%; }
+    .di5-stats div:nth-child(2) { animation-range: entry 12% cover 36%; }
+    .di5-stats div:nth-child(3) { animation-range: entry 19% cover 42%; }
+    .di5-stats div:nth-child(4) { animation-range: entry 26% cover 48%; }
+    @keyframes num { from { opacity: 0; filter: blur(14px); translate: 0 24px; } to { opacity: 1; filter: none; translate: none; } }
+  }
+}
+@media (max-width: 960px) {
+  .h6-marca { justify-self: center; max-width: 360px; }
+  .dem5-grid { grid-template-columns: 1fr; }
+  .dem5 .h5-console { margin: 0 auto; transform: none; }
+}
+@media (max-width: 640px) { .h6-marca { max-width: 300px; margin: -8px auto 0; } }

@@ -116,5 +116,8 @@
   "home5.mq.ag": "AI agents",
   "home5.mq.rpa": "RPA automation",
   "home5.ct.who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>.",
-  "home5.hero.cue": "Scroll to dive in"
+  "home5.hero.cue": "Scroll to dive in",
+  "home5.demo.kicker": "What it looks like",
+  "home5.demo.title": "Ask your company, <span class=\"grad\">like you would ask a colleague</span>",
+  "home5.demo.sub": "Your team asks in plain words from Claude or ChatGPT. The AI queries your systems with each person's permissions and answers citing the source."
 }

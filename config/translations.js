@@ -18,26 +18,18 @@ const translations = {
         "ctaSecondary": "Conoce Context Core",
         "cue": "Baja para sumergirte"
       },
-      "console": {
-        "bar": "Claude · conectado a tu Context Core",
-        "q": "¿Qué contratos con proveedores vencen este trimestre y quién es el responsable de cada uno?",
-        "t1": "Consultando el ERP",
-        "t1s": "proveedores",
-        "t2": "Leyendo contratos en Drive",
-        "t2s": "cláusulas",
-        "t3": "Cruzando con el CRM",
-        "t3s": "responsables",
-        "a": "Encontré los contratos que vencen este trimestre. Te los dejo con su responsable y la cláusula de renovación de cada uno.",
-        "c1": "[1] Contrato marco de proveedores",
-        "c2": "[2] ERP · maestro de proveedores",
-        "foot": "Solo lectura, con los permisos que cada persona ya tiene"
-      },
       "trust": "Han confiado en nosotros",
       "man": {
         "kicker": "Por qué Context Core",
         "text": "<span class=\"w\">Hoy</span> <span class=\"w\">la</span> <span class=\"w\">IA</span> <span class=\"w\">es</span> <span class=\"w\">un</span> <span class=\"w\">experto</span> <span class=\"w\">que</span> <span class=\"w\">no</span> <span class=\"w\">sabe</span> <span class=\"w\">nada</span> <span class=\"w\">de</span> <span class=\"w\">tu</span> <span class=\"w\">empresa.</span> <span class=\"w\">Nosotros</span> <span class=\"w\">le</span> <span class=\"g\"><span class=\"w\">damos</span> <span class=\"w\">el</span> <span class=\"w\">contexto:</span></span> <span class=\"w\">tus</span> <span class=\"w\">datos,</span> <span class=\"w\">tus</span> <span class=\"w\">documentos</span> <span class=\"w\">y</span> <span class=\"w\">tus</span> <span class=\"w\">procesos,</span> <span class=\"w\">con</span> <span class=\"w\">los</span> <span class=\"w\">permisos</span> <span class=\"w\">que</span> <span class=\"w\">cada</span> <span class=\"w\">persona</span> <span class=\"w\">ya</span> <span class=\"w\">tiene.</span>"
       },
+      "demo": {
+        "kicker": "Así se ve",
+        "title": "Pregúntale a tu empresa, <span class=\"grad\">como a un colega</span>",
+        "sub": "Tu equipo pregunta en palabras simples desde Claude o ChatGPT. La IA consulta tus sistemas con los permisos de cada persona y responde citando la fuente."
+      },
       "services": {
+        "ccLink": "Ver Context Core",
         "kicker": "Qué hacemos",
         "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
         "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
@@ -46,7 +38,6 @@ const translations = {
         "ccChip1": "Solo lectura",
         "ccChip2": "Permisos de cada persona",
         "ccChip3": "Cada respuesta con su fuente",
-        "ccLink": "Ver Context Core",
         "swTitle": "Software a medida",
         "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
         "more": "Ver más",
@@ -66,6 +57,20 @@ const translations = {
         "iaF3": "Riesgo: bajo",
         "iaTitle": "IA aplicada",
         "iaBody": "Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos a escala."
+      },
+      "console": {
+        "bar": "Claude · conectado a tu Context Core",
+        "q": "¿Qué contratos con proveedores vencen este trimestre y quién es el responsable de cada uno?",
+        "t1": "Consultando el ERP",
+        "t1s": "proveedores",
+        "t2": "Leyendo contratos en Drive",
+        "t2s": "cláusulas",
+        "t3": "Cruzando con el CRM",
+        "t3s": "responsables",
+        "a": "Encontré los contratos que vencen este trimestre. Te los dejo con su responsable y la cláusula de renovación de cada uno.",
+        "c1": "[1] Contrato marco de proveedores",
+        "c2": "[2] ERP · maestro de proveedores",
+        "foot": "Solo lectura, con los permisos que cada persona ya tiene"
       },
       "mq": {
         "cc": "Context Core",
@@ -807,6 +812,11 @@ const translations = {
       },
       "ct": {
         "who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
+      },
+      "demo": {
+        "kicker": "What it looks like",
+        "title": "Ask your company, <span class=\"grad\">like you would ask a colleague</span>",
+        "sub": "Your team asks in plain words from Claude or ChatGPT. The AI queries your systems with each person's permissions and answers citing the source."
       }
     },
     // home5:fin
