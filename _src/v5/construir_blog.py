@@ -146,9 +146,8 @@ def cabeza(*, title, desc, url, og_type, jsonld, extra=""):
 
 def pagina(head: str, cuerpo: str, scripts: str = "") -> str:
     texto = plano(cuerpo) + head
-    # optional y no swap: la fuente va incrustada y está lista al primer pintado; con swap el
-    # navegador alcanza a pintar con la de sistema y el reacomodo del título mueve la portada (CLS)
-    estilos = comun.caras_poppins(texto).replace("font-display:swap", "font-display:optional") + comun.css("v5/base.css", "v5/blog.css")
+    # swap con respaldo de medidas iguales a Poppins (comun.FALLBACK): siempre Poppins y sin salto de diseño
+    estilos = comun.caras_poppins(texto) + comun.css("v5/base.css", "v5/blog.css")
     base_js = comun.SCRIPT_BASE.read_text(encoding="utf-8").strip()
     return (head + f'    <style id="blog-v5">{estilos}</style>\n  </head>\n  <body>\n{NOSCRIPT}\n'
             + comun.encabezado("blog") + cuerpo + comun.PIE

@@ -136,8 +136,9 @@ def main() -> None:
     caras = []
     for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf"), (800, "Poppins-ExtraBold.ttf")]:
         b64 = subset_base64(FUENTES / archivo, texto)
-        caras.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:optional;src:url(data:font/woff2;base64,{b64}) format('woff2')}}")
+        caras.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{b64}) format('woff2')}}")
     # 500 se pide en el menú: lo resuelve la de 400 con síntesis desactivada
+    caras.append("@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}")
     css = "".join(caras) + minificar_css((RAIZ / "_src" / "v5" / "base.css").read_text(encoding="utf-8")) + minificar_css((SRC / "home.css").read_text(encoding="utf-8"))
 
     script = (RAIZ / "_src" / "v5" / "base.js").read_text(encoding="utf-8") + "\n" + (SRC / "script.js").read_text(encoding="utf-8")

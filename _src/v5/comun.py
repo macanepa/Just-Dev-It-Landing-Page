@@ -6,6 +6,7 @@ import pathlib
 import re
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
+FALLBACK = "@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}"
 V5 = RAIZ / "_src" / "v5"
 FUENTES = pathlib.Path.home() / ".claude/plugins/cache/justdevit/jdi/1.12.2/skills/just-dev-it-design/assets/fonts"
 
@@ -41,7 +42,9 @@ def caras_poppins(texto_pagina: str) -> str:
     texto = "".join(sorted(c for c in glifos if ord(c) >= 32))
     salida = []
     for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf"), (800, "Poppins-ExtraBold.ttf")]:
-        salida.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:optional;src:url(data:font/woff2;base64,{_subset(FUENTES / archivo, texto)}) format('woff2')}}")
+        salida.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{_subset(FUENTES / archivo, texto)}) format('woff2')}}")
+    # Respaldo con las medidas de Poppins: el cambio de fuente (swap) no mueve el diseño
+    salida.append(FALLBACK)
     return "".join(salida)
 
 
