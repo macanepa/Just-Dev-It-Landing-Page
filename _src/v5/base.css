@@ -190,6 +190,7 @@ textarea.form-input { min-height: 132px; resize: vertical; }
   .site-header { inset: 10px 0 auto; }
   .nav-brand img { height: 28px; }
   .form-row { grid-template-columns: 1fr; gap: 0; }
+  .footer-brand img { height: 26px; }
   .footer-cols { grid-template-columns: 1fr 1fr; }
 }
 

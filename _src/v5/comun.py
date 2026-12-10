@@ -41,7 +41,7 @@ def caras_poppins(texto_pagina: str) -> str:
     texto = "".join(sorted(c for c in glifos if ord(c) >= 32))
     salida = []
     for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf"), (800, "Poppins-ExtraBold.ttf")]:
-        salida.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{_subset(FUENTES / archivo, texto)}) format('woff2')}}")
+        salida.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:optional;src:url(data:font/woff2;base64,{_subset(FUENTES / archivo, texto)}) format('woff2')}}")
     return "".join(salida)
 
 
