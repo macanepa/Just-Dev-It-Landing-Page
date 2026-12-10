@@ -53,6 +53,8 @@ Datos verificables:
 ## Blog (guías y casos)
 
 - [Blog](https://justdev.it/blog/): artículos técnicos sobre automatización, datos e IA aplicada en Chile.
+- [Cómo construimos el conector de IA de Data Inmobiliaria](https://justdev.it/blog/como-construimos-conector-ia-data-inmobiliaria/): el servidor MCP que conecta Claude y ChatGPT con los datos del mercado inmobiliario chileno; arquitectura en cuatro capas (datos de solo lectura, catálogo, herramientas, control por cuenta) y lo aprendido en producción.
+- [Cómo conectar ChatGPT o Claude a los datos de tu empresa](https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/): subir archivos, RAG o un conector MCP; riesgos de cada camino, el contexto de la empresa como pieza que falta (Context Core) y cómo se implementa.
 - [Web scraping a escala en Chile: arquitectura, legalidad y costos](https://justdev.it/blog/web-scraping-a-escala-chile/): cómo extraer datos públicos de forma resiliente y conforme a la Ley 21.719.
 - [Consolidación financiera multi-sociedad: del Excel al dashboard](https://justdev.it/blog/consolidacion-financiera-multisociedad/): consolidar datos de varias sociedades y ERPs en un data warehouse, con copilotos de IA de solo lectura.
 - [Automatización para generadoras eléctricas](https://justdev.it/blog/automatizacion-generadoras-coordinador-electrico-dga/): reportería diaria al Coordinador Eléctrico Nacional (costos marginales, operación programada, RIO) vía su API oficial; el reporte al MEE de la DGA como proceso aparte.
