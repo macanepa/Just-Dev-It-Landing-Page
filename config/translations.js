@@ -30,9 +30,9 @@ const translations = {
 
     // Hero Section
     hero: {
-      subtitle: "Desarrollo de Software",
-      title: "Desarrollo de Software a Medida para",
-      titleAccent: "Fintech, Energía y PropTech",
+      subtitle: "IA conectada a tus datos",
+      title: "Consultora de software,",
+      titleAccent: "datos e IA en Chile",
       description: "Data Engineering, Web Scraping, Agentes IA y Automatización RPA. <strong>Python, SQL, JavaScript</strong> para empresas en Santiago, Chile.",
       subtext: "• <strong>Energía, LegalTech, PropTech y Fintech</strong><br />• <strong>Garantía de 30 días</strong> post-entrega<br />• <strong>+20 proyectos</strong> ejecutados<br />",
       tagline: "El software que tu negocio necesita, <strong>justo a tiempo.</strong>",
@@ -68,7 +68,7 @@ const translations = {
     // Services Section (Slider de 6 servicios)
     // Los tags de las cards están hardcodeados en el HTML (texto neutro entre idiomas)
     services: {
-      title: "<span class=\"gradient-text\">Soluciones</span> que Impulsan tu Negocio",
+      title: "<span class=\"gradient-text\">Soluciones</span> que impulsan tu negocio",
       subtitle: "Automatización de procesos, ingeniería de datos e integraciones con tu ERP y CRM. Resolvemos problemas operativos concretos, con alcance y plazo cerrados.",
       cta: "Cotizar Proyecto",
       controls: {
@@ -79,7 +79,7 @@ const translations = {
       service1: {
         category: "Desarrollo",
         title: "Software a Medida",
-        description: "Apps web, APIs y RPA que reducen tiempos operativos y toma de decisiones para tu empresa. Cloud-native con monitoreo 24/7."
+        description: "Apps web, APIs y RPA que reducen tiempos operativos y toma de decisiones para tu empresa."
       },
 
       service2: {
@@ -381,7 +381,7 @@ const translations = {
     aiSection: {
       eyebrow: "Inteligencia Artificial",
       title: 'Conversa con tu empresa y tus <span class="gradient-text">datos</span>',
-      subtitle: "Agentes y asistentes de IA a medida para preguntarle a tu información en lenguaje natural, de forma trazable y segura — sin que tus datos salgan de tu entorno.",
+      subtitle: "Agentes y asistentes de IA a medida para preguntarle a tu información en lenguaje natural, de forma trazable y segura, sin que tus datos salgan de tu entorno.",
       card1Title: "Pregúntale a tus datos",
       card1Body: "Tu equipo consulta en lenguaje natural y obtiene respuestas, tablas y gráficos. La IA conversa; los números salen de datos validados, no inventados.",
       card2Title: "Trazable y de solo lectura",
@@ -538,9 +538,9 @@ const translations = {
 
     // Hero Section
     hero: {
-      subtitle: "Software Development",
-      title: "Custom Software Development for",
-      titleAccent: "Fintech, Energy and PropTech",
+      subtitle: "AI connected to your data",
+      title: "Software,",
+      titleAccent: "data & AI consultancy in Chile",
       description: "Data Engineering, Web Scraping, AI Agents and RPA Automation. <strong>Python, SQL, JavaScript</strong> for companies in Santiago, Chile.",
       subtext: "• <strong>Energy, LegalTech, PropTech and Fintech</strong><br />• <strong>30-day warranty</strong> post-delivery<br />• <strong>+20 projects</strong> delivered<br />",
       tagline: "The software your business needs, <strong>just in time.</strong>",
@@ -576,7 +576,7 @@ const translations = {
     // Services Section
     // Los tags de las cards están hardcodeados en el HTML (texto neutro entre idiomas)
     services: {
-      title: "<span class=\"gradient-text\">Solutions</span> that Drive Your Business",
+      title: "<span class=\"gradient-text\">Solutions</span> that drive your business",
       subtitle: "Process automation, data engineering and integrations with your ERP and CRM. We solve concrete operational problems, with fixed scope and timeline.",
       cta: "Get a Quote",
       controls: {
@@ -587,7 +587,7 @@ const translations = {
       service1: {
         category: "Development",
         title: "Custom Software",
-        description: "Web apps, APIs and RPA that cut operating times and speed up decision-making for your company. Cloud-native with 24/7 monitoring."
+        description: "Web apps, APIs and RPA that cut operating times and speed up decision-making for your company."
       },
 
       service2: {
@@ -889,7 +889,7 @@ const translations = {
     aiSection: {
       eyebrow: "Artificial Intelligence",
       title: 'Talk to your company and your <span class="gradient-text">data</span>',
-      subtitle: "Custom AI agents and assistants to ask your information in natural language, traceably and securely — without your data ever leaving your environment.",
+      subtitle: "Custom AI agents and assistants to ask your information in natural language, traceably and securely, without your data ever leaving your environment.",
       card1Title: "Ask your data",
       card1Body: "Your team asks in natural language and gets answers, tables and charts. The AI converses; the numbers come from validated data, not made up.",
       card2Title: "Traceable and read-only",
@@ -927,7 +927,7 @@ const translations = {
       card2Title: "Property & real estate",
       card2Body: "Tax appraisals and property taxes, Real Estate Registry deeds and sales, and portal listings, geolocated by district and parcel. It's the foundation of Data Inmobiliaria: 9.6 million property records.",
       card3Title: "Official Gazette",
-      card3Body: "Companies and corporate events, laws and regulations, concessions (power, mining, maritime, telecom), judicial records, expropriations and water rights — structured and queryable.",
+      card3Body: "Companies and corporate events, laws and regulations, concessions (power, mining, maritime, telecom), judicial records, expropriations and water rights, structured and queryable.",
       card4Title: "Public procurement",
       card4Body: "State tenders and purchases: agencies, amounts, statuses and awards, ready for market analysis, lead generation and due diligence.",
       card5Title: "Energy & operations",
