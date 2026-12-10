@@ -39,11 +39,38 @@
     "La misma arquitectura es la base de un Context Core sobre los datos de tu empresa."
   ],
   "faqs": [
-    ["¿Qué es el conector de IA de Data Inmobiliaria?", "Es un servidor MCP que permite consultar los datos de Data Inmobiliaria desde Claude o ChatGPT en palabras simples: transacciones, precios, normativa y valor estimado de propiedades en Chile."],
-    ["¿Necesito saber SQL para usarlo?", "No. Preguntas en lenguaje cotidiano y el modelo decide qué herramienta usar. Las consultas y las tablas quedan fuera de la conversación."],
-    ["¿Funciona con ChatGPT?", "Sí. MCP es un estándar abierto y el conector funciona con Claude y con ChatGPT. Cada asistente tiene su forma de agregar un conector y Data Inmobiliaria tiene una guía para cada uno."],
-    ["¿El conector es gratis?", "Para usarlo necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo; con un plan de pago se usa todos los días."],
-    ["¿Pueden construir algo así con los datos de mi empresa?", "Sí. Es lo que hacemos con un Context Core: la misma arquitectura sobre tu ERP, tu CRM y tus documentos, montada en tu infraestructura y con los permisos de cada persona."]
+    [
+      "¿Qué es el conector de IA de Data Inmobiliaria?",
+      "Es un servidor MCP que permite consultar los datos de Data Inmobiliaria desde Claude o ChatGPT en palabras simples: transacciones, precios, normativa y valor estimado de propiedades en Chile."
+    ],
+    [
+      "¿Necesito saber SQL para usarlo?",
+      "No. Preguntas en lenguaje cotidiano y el modelo decide qué herramienta usar. Las consultas y las tablas quedan fuera de la conversación."
+    ],
+    [
+      "¿Funciona con ChatGPT?",
+      "Sí. MCP es un estándar abierto y el conector funciona con Claude y con ChatGPT. Cada asistente tiene su forma de agregar un conector y Data Inmobiliaria tiene una guía para cada uno."
+    ],
+    [
+      "¿El conector es gratis?",
+      "Para usarlo necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo; con un plan de pago se usa todos los días."
+    ],
+    [
+      "¿Pueden construir algo así con los datos de mi empresa?",
+      "Sí. Es lo que hacemos con un Context Core: la misma arquitectura sobre tu ERP, tu CRM y tus documentos, montada en tu infraestructura y con los permisos de cada persona."
+    ]
   ],
-  "related": ["que-es-mcp-conectar-datos-llm-seguro", "rag-documentos-internos-empresa", "pipeline-datos-sii-conservador-bienes-raices"]
+  "related": [
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "rag-documentos-internos-empresa",
+    "pipeline-datos-sii-conservador-bienes-raices"
+  ],
+  "dek": "El servidor MCP que conecta Claude y ChatGPT con los datos del mercado inmobiliario chileno: cómo está armado y qué aprendimos en producción.",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "caso",
+    "agentes"
+  ],
+  "modified": "2026-12-10"
 }

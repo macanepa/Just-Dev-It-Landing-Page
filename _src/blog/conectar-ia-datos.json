@@ -47,11 +47,38 @@
     "Un Context Core reúne catálogo, herramientas, permisos y registro, montado en tu infraestructura."
   ],
   "faqs": [
-    ["¿Puedo conectar ChatGPT o Claude al ERP de mi empresa?", "Sí, con un servidor MCP que exponga consultas de solo lectura sobre el ERP. El modelo pregunta a través de esas herramientas y el servidor controla qué se puede ver y con qué permisos."],
-    ["¿Mis datos se usan para entrenar el modelo?", "En sus planes empresariales, los principales proveedores declaran que no entrenan sus modelos con los datos de sus clientes. Conviene confirmarlo en el contrato del plan que uses. Con un conector, además, el modelo solo recibe lo que pidió en esa consulta."],
-    ["¿Qué diferencia hay entre RAG y MCP?", "RAG busca fragmentos de documentos y se los entrega al modelo. MCP le da al modelo herramientas para consultar sistemas en vivo. En una empresa suelen convivir: RAG para documentos y MCP para datos de sistemas."],
-    ["¿Sirve el mismo conector para Claude y para ChatGPT?", "Sí. MCP es un estándar abierto y un mismo servidor puede usarse desde ambos asistentes."],
-    ["¿Qué es un Context Core?", "Es la capa que conecta la IA con los datos de tu empresa: catálogo de fuentes y conceptos, herramientas de solo lectura, los permisos que tu empresa ya administra y un registro de cada consulta. Lo implementamos sobre tu infraestructura."]
+    [
+      "¿Puedo conectar ChatGPT o Claude al ERP de mi empresa?",
+      "Sí, con un servidor MCP que exponga consultas de solo lectura sobre el ERP. El modelo pregunta a través de esas herramientas y el servidor controla qué se puede ver y con qué permisos."
+    ],
+    [
+      "¿Mis datos se usan para entrenar el modelo?",
+      "En sus planes empresariales, los principales proveedores declaran que no entrenan sus modelos con los datos de sus clientes. Conviene confirmarlo en el contrato del plan que uses. Con un conector, además, el modelo solo recibe lo que pidió en esa consulta."
+    ],
+    [
+      "¿Qué diferencia hay entre RAG y MCP?",
+      "RAG busca fragmentos de documentos y se los entrega al modelo. MCP le da al modelo herramientas para consultar sistemas en vivo. En una empresa suelen convivir: RAG para documentos y MCP para datos de sistemas."
+    ],
+    [
+      "¿Sirve el mismo conector para Claude y para ChatGPT?",
+      "Sí. MCP es un estándar abierto y un mismo servidor puede usarse desde ambos asistentes."
+    ],
+    [
+      "¿Qué es un Context Core?",
+      "Es la capa que conecta la IA con los datos de tu empresa: catálogo de fuentes y conceptos, herramientas de solo lectura, los permisos que tu empresa ya administra y un registro de cada consulta. Lo implementamos sobre tu infraestructura."
+    ]
   ],
-  "related": ["como-construimos-conector-ia-data-inmobiliaria", "que-es-mcp-conectar-datos-llm-seguro", "cumplir-ley-21719-ia-datos-empresa"]
+  "related": [
+    "como-construimos-conector-ia-data-inmobiliaria",
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "cumplir-ley-21719-ia-datos-empresa"
+  ],
+  "dek": "Subir archivos, RAG o un conector MCP: qué riesgo tiene cada camino y cómo se hace con permisos, trazabilidad y los datos en tu entorno.",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "agentes",
+    "ia"
+  ],
+  "modified": "2026-12-10"
 }
