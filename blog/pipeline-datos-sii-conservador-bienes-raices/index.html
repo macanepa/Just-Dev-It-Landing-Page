@@ -123,7 +123,7 @@
           "name": "¿Se pueden cruzar el SII, el CBR y la oferta de mercado en una sola base?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Es justamente lo que hace un pipeline de datos a medida: extrae cada fuente, deduplica los registros repetidos y los unifica en un modelo común usando el rol del SII, la comuna y la geolocalización como llaves. El resultado es una base donde cada propiedad queda enlazada a su avalúo fiscal, su historia en el CBR y la oferta publicada del mercado. Es la misma arquitectura que sostiene Data Inmobiliaria, con 9,5 millones de propiedades indexadas en Chile."
+            "text": "Sí. Es justamente lo que hace un pipeline de datos a medida: extrae cada fuente, deduplica los registros repetidos y los unifica en un modelo común usando el rol del SII, la comuna y la geolocalización como llaves. El resultado es una base donde cada propiedad queda enlazada a su avalúo fiscal, su historia en el CBR y la oferta publicada del mercado. Es la misma arquitectura que sostiene Data Inmobiliaria, con 9,6 millones de roles del SII en Chile."
           }
         },
         {
@@ -445,7 +445,7 @@
       </aside>
       <article class="post-body">
         <section class="reveal lead-sec">
-          <p>La información que necesitas para tasar, hacer <em>due diligence</em> o analizar un mercado inmobiliario en Chile existe, pero está dispersa y en formatos que no conversan entre sí: el avalúo fiscal vive en el catastro del Servicio de Impuestos Internos (SII), la historia de dominio y las ventas están en los Conservadores de Bienes Raíces (CBR), y el precio de oferta aparece en los avisos publicados del mercado. Cruzar las tres a mano, propiedad por propiedad, es inviable a escala.</p><p>Un pipeline de datos a medida resuelve exactamente ese problema: extrae, deduplica y unifica esas fuentes en una sola base consultable por rol, comuna y predio. Es la misma arquitectura detrás de Data Inmobiliaria, nuestro producto propio que indexa <strong>9,5 millones de propiedades de Chile</strong>. Acá explicamos cómo funciona, para qué sirve y qué hay que considerar antes de construirlo.</p>
+          <p>La información que necesitas para tasar, hacer <em>due diligence</em> o analizar un mercado inmobiliario en Chile existe, pero está dispersa y en formatos que no conversan entre sí: el avalúo fiscal vive en el catastro del Servicio de Impuestos Internos (SII), la historia de dominio y las ventas están en los Conservadores de Bienes Raíces (CBR), y el precio de oferta aparece en los avisos publicados del mercado. Cruzar las tres a mano, propiedad por propiedad, es inviable a escala.</p><p>Un pipeline de datos a medida resuelve exactamente ese problema: extrae, deduplica y unifica esas fuentes en una sola base consultable por rol, comuna y predio. Es la misma arquitectura detrás de Data Inmobiliaria, nuestro producto propio que indexa <strong>9,6 millones de roles del SII</strong>. Acá explicamos cómo funciona, para qué sirve y qué hay que considerar antes de construirlo.</p>
         </section>
         <section id="sec-1" class="reveal">
           <h2>El problema: tres fuentes que no conversan</h2>
@@ -462,7 +462,7 @@
         </section>
         <section id="sec-4" class="reveal">
           <h2>Para qué sirve: tasación, due diligence, fondos y PropTech</h2>
-          <p>El mismo pipeline habilita usos distintos según el negocio:</p><ul><li><strong>Tasación masiva:</strong> contrastar avalúo fiscal, transacciones del CBR y la oferta publicada del mercado para estimar valores comparables a escala de comuna o cartera, en lugar de propiedad por propiedad.</li><li><strong>Due diligence:</strong> verificar historia de dominio, gravámenes y consistencia entre lo declarado y lo inscrito antes de cerrar una operación. Un estudio jurídico o un equipo de cobranza puede revisar fundamentos sobre datos consolidados.</li><li><strong>Fondos de inversión y AGF:</strong> dimensionar mercados, monitorear stock y precios por zona, y alimentar modelos de inversión inmobiliaria con datos actualizados.</li><li><strong>PropTech:</strong> alimentar productos y plataformas con una capa de datos confiable de propiedades chilenas, sin tener que construir la infraestructura de extracción desde cero.</li></ul><p>Data Inmobiliaria, con 9,5 millones de propiedades indexadas, es la prueba pública de que esta arquitectura escala a nivel país. El mismo enfoque se adapta al alcance que cada cliente necesite: una comuna, una vertical o el universo completo.</p>
+          <p>El mismo pipeline habilita usos distintos según el negocio:</p><ul><li><strong>Tasación masiva:</strong> contrastar avalúo fiscal, transacciones del CBR y la oferta publicada del mercado para estimar valores comparables a escala de comuna o cartera, en lugar de propiedad por propiedad.</li><li><strong>Due diligence:</strong> verificar historia de dominio, gravámenes y consistencia entre lo declarado y lo inscrito antes de cerrar una operación. Un estudio jurídico o un equipo de cobranza puede revisar fundamentos sobre datos consolidados.</li><li><strong>Fondos de inversión y AGF:</strong> dimensionar mercados, monitorear stock y precios por zona, y alimentar modelos de inversión inmobiliaria con datos actualizados.</li><li><strong>PropTech:</strong> alimentar productos y plataformas con una capa de datos confiable de propiedades chilenas, sin tener que construir la infraestructura de extracción desde cero.</li></ul><p>Data Inmobiliaria, con 9,6 millones de roles del SII, es la prueba pública de que esta arquitectura escala a nivel país. El mismo enfoque se adapta al alcance que cada cliente necesite: una comuna, una vertical o el universo completo.</p>
         </section>
         <section id="sec-5" class="reveal">
           <h2>Integración con tus sistemas</h2>
@@ -482,7 +482,7 @@
         <ul>
             <li>El catastro del SII (avalúo, superficies, destino, geolocalización), el CBR (dominio, ventas, gravámenes) y la oferta publicada del mercado son fuentes complementarias que por separado cuentan media historia.</li>
             <li>Un pipeline a medida las unifica por rol, comuna y predio mediante extracción, deduplicación por hash, ingesta incremental y un data warehouse en la nube consultable con Python y SQL.</li>
-            <li>Es la misma arquitectura detrás de Data Inmobiliaria, que indexa 9,5 millones de propiedades de Chile; el enfoque escala desde una comuna hasta el universo completo.</li>
+            <li>Es la misma arquitectura detrás de Data Inmobiliaria, que indexa 9,6 millones de roles del SII; el enfoque escala desde una comuna hasta el universo completo.</li>
             <li>La base se consulta por SQL, en dashboards de BI o en lenguaje natural con un LLM vía MCP, llevando consultas cruzadas de horas a un par de minutos, e integra con tu ERP/CRM.</li>
             <li>El uso de fuentes públicas es orientación general y no asesoría legal: cada proyecto debe validarse con un abogado según su uso final. Pipelines a medida, con 30 días de soporte post-entrega.</li>
         </ul>
@@ -498,7 +498,7 @@
       </details>
       <details class="q">
         <summary>¿Se pueden cruzar el SII, el CBR y la oferta de mercado en una sola base?</summary>
-        <p>Sí. Es justamente lo que hace un pipeline de datos a medida: extrae cada fuente, deduplica los registros repetidos y los unifica en un modelo común usando el rol del SII, la comuna y la geolocalización como llaves. El resultado es una base donde cada propiedad queda enlazada a su avalúo fiscal, su historia en el CBR y la oferta publicada del mercado. Es la misma arquitectura que sostiene Data Inmobiliaria, con 9,5 millones de propiedades indexadas en Chile.</p>
+        <p>Sí. Es justamente lo que hace un pipeline de datos a medida: extrae cada fuente, deduplica los registros repetidos y los unifica en un modelo común usando el rol del SII, la comuna y la geolocalización como llaves. El resultado es una base donde cada propiedad queda enlazada a su avalúo fiscal, su historia en el CBR y la oferta publicada del mercado. Es la misma arquitectura que sostiene Data Inmobiliaria, con 9,6 millones de roles del SII en Chile.</p>
       </details>
       <details class="q">
         <summary>¿Cómo se mantiene actualizado el pipeline?</summary>

@@ -155,7 +155,7 @@
           "name": "¿Funciona con Claude y ChatGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT, sin escribir SQL."
+            "text": "Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT, sin escribir SQL."
           }
         },
         {
@@ -453,7 +453,7 @@
         </section>
         <section id="sec-2" class="reveal">
           <h2>Qué es un servidor MCP (Model Context Protocol)</h2>
-          <p><strong>MCP (Model Context Protocol)</strong> es un estándar abierto que conecta modelos de lenguaje con los datos y sistemas de una organización a través de un componente llamado <strong>servidor MCP</strong>. Ese servidor no entrega la base completa al modelo: <strong>expone un conjunto acotado de herramientas y recursos</strong> que el modelo puede usar, y nada más.</p><p>En la práctica funciona así: el usuario pregunta en lenguaje natural, el modelo decide qué herramienta del servidor invocar (por ejemplo, "consultar transacciones de un período"), el servidor ejecuta esa consulta contra la fuente real y devuelve el resultado. El modelo redacta la respuesta sobre datos verdaderos, no sobre suposiciones. Los datos <strong>nunca se copian a otro lugar</strong>: viven donde siempre estuvieron y el servidor actúa como intermediario gobernado.</p><p>La ventaja frente a una integración hecha a la medida para cada modelo es que MCP es un <strong>estándar</strong>: el mismo servidor sirve para distintos asistentes. Hoy en Data Inmobiliaria, nuestro producto propio de datos del mercado inmobiliario chileno, operamos un servidor MCP que permite consultar <strong>9,5 millones de propiedades de Chile en lenguaje natural</strong> desde Claude o ChatGPT, sin que el usuario escriba una sola línea de SQL.</p>
+          <p><strong>MCP (Model Context Protocol)</strong> es un estándar abierto que conecta modelos de lenguaje con los datos y sistemas de una organización a través de un componente llamado <strong>servidor MCP</strong>. Ese servidor no entrega la base completa al modelo: <strong>expone un conjunto acotado de herramientas y recursos</strong> que el modelo puede usar, y nada más.</p><p>En la práctica funciona así: el usuario pregunta en lenguaje natural, el modelo decide qué herramienta del servidor invocar (por ejemplo, "consultar transacciones de un período"), el servidor ejecuta esa consulta contra la fuente real y devuelve el resultado. El modelo redacta la respuesta sobre datos verdaderos, no sobre suposiciones. Los datos <strong>nunca se copian a otro lugar</strong>: viven donde siempre estuvieron y el servidor actúa como intermediario gobernado.</p><p>La ventaja frente a una integración hecha a la medida para cada modelo es que MCP es un <strong>estándar</strong>: el mismo servidor sirve para distintos asistentes. Hoy en Data Inmobiliaria, nuestro producto propio de datos del mercado inmobiliario chileno, operamos un servidor MCP que permite consultar <strong>9,6 millones de roles del SII en lenguaje natural</strong> desde Claude o ChatGPT, sin que el usuario escriba una sola línea de SQL.</p>
         </section>
         <blockquote class="pullquote reveal"><span>Un servidor MCP (Model Context Protocol) conecta un LLM como Claude o ChatGPT con tus datos exponiendo herramientas acotadas, sin copiar la información a otro lugar.</span></blockquote>
         <section id="sec-3" class="reveal">
@@ -484,7 +484,7 @@
             <li>La seguridad se basa en cuatro pilares: acceso de solo lectura y acotado, datos que permanecen en tu entorno, trazabilidad de cada consulta y proveedores que no entrenan con tus datos.</li>
             <li>Para datos que cambian y donde importa saber de dónde sale cada respuesta, MCP y RAG suelen superar al fine-tuning, que es caro y deja los datos estáticos.</li>
             <li>La Ley 21.719 (orientación general, no asesoría legal) pide finalidad, minimización, licitud y responsabilidad: exponer solo lo necesario y registrar accesos, algo que un MCP facilita por diseño.</li>
-            <li>Caso real: el conector de Data Inmobiliaria es un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT.</li>
+            <li>Caso real: el conector de Data Inmobiliaria es un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT.</li>
         </ul>
       </div>
     </div>
@@ -514,7 +514,7 @@
       </details>
       <details class="q">
         <summary>¿Funciona con Claude y ChatGPT?</summary>
-        <p>Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,5 millones de propiedades de Chile en lenguaje natural desde Claude o ChatGPT, sin escribir SQL.</p>
+        <p>Sí. Al ser un estándar abierto, un mismo servidor MCP puede usarse desde distintos asistentes de IA. Nuestro producto propio Data Inmobiliaria ya expone un servidor MCP que permite consultar 9,6 millones de roles del SII en lenguaje natural desde Claude o ChatGPT, sin escribir SQL.</p>
       </details>
       <details class="q">
         <summary>¿Cómo se controla qué datos puede ver el modelo?</summary>

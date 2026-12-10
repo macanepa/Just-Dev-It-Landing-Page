@@ -370,8 +370,8 @@ const translations = {
       titleAccent: "eficiencia",
       stat1Number: "20+",
       stat1Label: "Proyectos exitosos",
-      stat2Number: "9,5M",
-      stat2Label: "Propiedades indexadas",
+      stat2Number: "9,6M",
+      stat2Label: "Roles del SII",
       stat3Number: "30 días",
       stat3Label: "Garantía post-entrega"
     },
@@ -395,7 +395,7 @@ const translations = {
       eyebrow: "Producto propio · PropTech",
       title: '<span class="gradient-text">Data Inmobiliaria</span>',
       sub: "Nuestra plataforma propia de datos del mercado inmobiliario chileno: validada, en producción y citada por la prensa. La prueba viva de lo que construimos a medida para tu empresa.",
-      statProps: "Propiedades indexadas",
+      statProps: "Roles del SII",
       statComunas: "Comunas",
       statYears: "de datos",
       statSources: "Datos oficiales",
@@ -415,7 +415,7 @@ const translations = {
       card1Title: "Mercado financiero (CMF)",
       card1Body: "Carteras de inversión de compañías de seguros y fondos: renta fija, acciones, fondos mutuos, derivados y bienes raíces. Valores cuota, patrimonio y activos, con historia diaria.",
       card2Title: "Propiedades e inmobiliario",
-      card2Body: "Avalúos y contribuciones, inscripciones y ventas de Conservadores de Bienes Raíces y publicaciones de portales, geolocalizados por comuna y predio. Es la base de Data Inmobiliaria: 9,5M de propiedades.",
+      card2Body: "Avalúos y contribuciones, inscripciones y ventas de Conservadores de Bienes Raíces y publicaciones de portales, geolocalizados por comuna y predio. Es la base de Data Inmobiliaria: 9,6 millones de roles.",
       card3Title: "Diario Oficial",
       card3Body: "Sociedades y eventos societarios, leyes y actos normativos, concesiones (eléctricas, mineras, marítimas, telecom), información judicial, expropiaciones y derechos de agua, estructurados y consultables.",
       card4Title: "Compras públicas",
@@ -482,7 +482,7 @@ const translations = {
       casoDI: {
         kicker: "Caso de éxito",
         title: "Data Inmobiliaria",
-        desc: "9,5 millones de propiedades indexadas. Nuestro producto propio, citado por la prensa."
+        desc: "9,6 millones de roles del SII. Nuestro producto propio, citado por la prensa."
       }
     },
 
@@ -866,8 +866,8 @@ const translations = {
       titleAccent: "efficiency",
       stat1Number: "20+",
       stat1Label: "Successful projects",
-      stat2Number: "9.5M",
-      stat2Label: "Indexed properties",
+      stat2Number: "9.6M",
+      stat2Label: "SII property records",
       stat3Number: "30 days",
       stat3Label: "Post-delivery warranty"
     },
@@ -891,7 +891,7 @@ const translations = {
       eyebrow: "Our own product · PropTech",
       title: '<span class="gradient-text">Data Inmobiliaria</span>',
       sub: "Our own real-estate data platform for Chile: validated, in production and cited by the press. Living proof of what we build, tailor-made, for your company.",
-      statProps: "Indexed properties",
+      statProps: "SII property records",
       statComunas: "Districts",
       statYears: "of data",
       statSources: "Official data",
@@ -911,7 +911,7 @@ const translations = {
       card1Title: "Financial market (CMF)",
       card1Body: "Investment portfolios of insurers and funds: fixed income, equities, mutual funds, derivatives and real estate. Unit values, net assets and holdings, with daily history.",
       card2Title: "Property & real estate",
-      card2Body: "Tax appraisals and property taxes, Real Estate Registry deeds and sales, and portal listings, geolocated by district and parcel. It's the foundation of Data Inmobiliaria: 9.5M properties.",
+      card2Body: "Tax appraisals and property taxes, Real Estate Registry deeds and sales, and portal listings, geolocated by district and parcel. It's the foundation of Data Inmobiliaria: 9.6 million property records.",
       card3Title: "Official Gazette",
       card3Body: "Companies and corporate events, laws and regulations, concessions (power, mining, maritime, telecom), judicial records, expropriations and water rights — structured and queryable.",
       card4Title: "Public procurement",
@@ -978,7 +978,7 @@ const translations = {
       casoDI: {
         kicker: "Case study",
         title: "Data Inmobiliaria",
-        desc: "9.5 million properties indexed. Our own product, cited by the press."
+        desc: "9.6 million SII property records. Our own product, cited by the press."
       }
     },
 

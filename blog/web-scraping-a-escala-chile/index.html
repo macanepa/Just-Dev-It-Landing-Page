@@ -445,7 +445,7 @@
       </aside>
       <article class="post-body">
         <section class="reveal lead-sec">
-          <p>Los datos que tu empresa necesita ya existen, pero están dispersos en decenas de fuentes públicas: catastros, registros, portales y boletines oficiales. Revisarlos a mano es lento, propenso a errores y se vuelve imposible cuando hablamos de millones de registros que cambian todos los días. El <strong>web scraping a escala</strong> resuelve ese problema: convierte fuentes desordenadas en un flujo de datos estructurado, actualizado y consultable.</p><p>En Just Dev It llevamos esta disciplina al extremo con nuestro producto propio, Data Inmobiliaria, que indexa <strong>9,5 millones de propiedades</strong> de Chile a partir de fuentes públicas. En este artículo explicamos cómo funciona una arquitectura de extracción seria, qué dice la ley chilena y cuánto cuesta un proyecto real.</p>
+          <p>Los datos que tu empresa necesita ya existen, pero están dispersos en decenas de fuentes públicas: catastros, registros, portales y boletines oficiales. Revisarlos a mano es lento, propenso a errores y se vuelve imposible cuando hablamos de millones de registros que cambian todos los días. El <strong>web scraping a escala</strong> resuelve ese problema: convierte fuentes desordenadas en un flujo de datos estructurado, actualizado y consultable.</p><p>En Just Dev It llevamos esta disciplina al extremo con nuestro producto propio, Data Inmobiliaria, que indexa <strong>9,6 millones de roles</strong> de Chile a partir de fuentes públicas. En este artículo explicamos cómo funciona una arquitectura de extracción seria, qué dice la ley chilena y cuánto cuesta un proyecto real.</p>
         </section>
         <section id="sec-1" class="reveal">
           <h2>El problema: datos públicos que nadie puede usar</h2>
@@ -462,7 +462,7 @@
         </section>
         <section id="sec-4" class="reveal">
           <h2>Resultados: de fuentes dispersas a una base consultable</h2>
-          <p>El caso más demostrativo es nuestro propio producto. Data Inmobiliaria indexa <strong>9,5 millones de propiedades</strong> de Chile a partir de fuentes públicas como el catastro del SII, los Conservadores de Bienes Raíces y el Diario Oficial. Eso no se logra a mano: es el resultado de una arquitectura de extracción que corre de forma continua y se mantiene sola la mayor parte del tiempo.</p><p>El patrón se repite en proyectos a medida para distintos sectores. Una administradora de fondos (AGF) puede monitorear registros financieros de la CMF; un grupo empresarial multi-sociedad puede consolidar información de compras públicas; un estudio de cobranza judicial puede seguir publicaciones del Diario Oficial. En todos los casos, el resultado es el mismo: tareas que antes tomaban <strong>horas pasan a minutos</strong>, y la información llega estructurada y al día.</p>
+          <p>El caso más demostrativo es nuestro propio producto. Data Inmobiliaria indexa <strong>9,6 millones de roles</strong> de Chile a partir de fuentes públicas como el catastro del SII, los Conservadores de Bienes Raíces y el Diario Oficial. Eso no se logra a mano: es el resultado de una arquitectura de extracción que corre de forma continua y se mantiene sola la mayor parte del tiempo.</p><p>El patrón se repite en proyectos a medida para distintos sectores. Una administradora de fondos (AGF) puede monitorear registros financieros de la CMF; un grupo empresarial multi-sociedad puede consolidar información de compras públicas; un estudio de cobranza judicial puede seguir publicaciones del Diario Oficial. En todos los casos, el resultado es el mismo: tareas que antes tomaban <strong>horas pasan a minutos</strong>, y la información llega estructurada y al día.</p>
         </section>
         <section id="sec-5" class="reveal">
           <h2>Legalidad en Chile: orientación general</h2>
@@ -484,7 +484,7 @@
             <li>La arquitectura típica combina extracción distribuida en Python, parseo HTTP para sitios estáticos y navegador headless para los dinámicos, con almacenamiento en un data warehouse sobre AWS, Azure o Google Cloud.</li>
             <li>Extraer datos públicos suele ser admisible en Chile si se respetan términos de uso y robots.txt; los datos personales exigen base de licitud y considerar la Ley 21.719. Es orientación general, no asesoría legal.</li>
             <li>El costo depende de número de fuentes, volumen, frecuencia y complejidad anti-bot. Proyectos a medida, con 30 días de garantía post-entrega.</li>
-            <li>El producto propio Data Inmobiliaria, con 9,5 millones de propiedades indexadas, demuestra que esta arquitectura opera de forma continua y reduce tareas de horas a minutos.</li>
+            <li>El producto propio Data Inmobiliaria, con 9,6 millones de roles del SII, demuestra que esta arquitectura opera de forma continua y reduce tareas de horas a minutos.</li>
         </ul>
       </div>
     </div>

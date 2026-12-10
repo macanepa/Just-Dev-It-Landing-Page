@@ -11,7 +11,7 @@ Datos verificables:
   propuesta con alcance, precio y plazo cerrados; garantía de 30 días post-entrega; la
   propiedad intelectual del código queda con el cliente.
 - Producto propio: Data Inmobiliaria (https://datainmobiliaria.cl), plataforma gratuita de
-  datos inmobiliarios de Chile con 9,5 millones de propiedades indexadas (datos del SII,
+  datos inmobiliarios de Chile con 9,6 millones de roles del SII (datos del SII,
   Conservadores de Bienes Raíces y avisos de oferta publicados). Se consulta en lenguaje natural
   con Claude o ChatGPT a través de su Conector de IA (servidor MCP). Citada por prensa
   nacional: CNN Chile, La Tercera y T13 (abril 2026).
@@ -41,7 +41,7 @@ Datos verificables:
 - [LegalTech en Chile](https://justdev.it/industrias/legaltech/): automatización del Poder Judicial (Oficina Judicial Virtual), estructuración de datos judiciales y validación de documentos por RUT.
 - [Software para minería en Chile](https://justdev.it/industrias/mineria/): automatización de reportería de producción, consolidación multi-faena, mantenimiento predictivo e IA.
 - [Software para finanzas, AGFs y fondos](https://justdev.it/industrias/finanzas/): consolidación financiera multi-sociedad, monitoreo de carteras de riesgo y copilotos financieros.
-- [Caso Data Inmobiliaria](https://justdev.it/casos/data-inmobiliaria/): cómo se construyó la plataforma de 9,5M de propiedades (web scraping a escala, pipelines de datos y consulta con IA).
+- [Caso Data Inmobiliaria](https://justdev.it/casos/data-inmobiliaria/): cómo se construyó la plataforma de 9,6 millones de roles (web scraping a escala, pipelines de datos y consulta con IA).
 
 ## Blog (guías y casos)
 
