@@ -885,6 +885,7 @@
         .bloghome-feat p{ font-size:.9rem; }
       }
     </style>
+    <style id="diseno-v4">/* Diseño v4: hero con diagrama del Context Core, transiciones entre páginas y apariciones por scroll sin JS (fuente legible en el historial de git) */@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}p{text-wrap:pretty}.section-title{letter-spacing:-.02em}.jdi-card-icon{background:linear-gradient(135deg,#04C7AA 0%,#9B61A4 100%)}.hero{padding:88px 32px 0}.hero-container{max-width:var(--rail-inner);grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px}.hero-copy{display:flex;flex-direction:column;gap:20px}.hero-title{font-size:clamp(2.4rem,4.4vw,3.9rem);line-height:1.05;letter-spacing:-.02em}.hero-description{max-width:36rem;color:#CBD5E1}.hero-tagline{color:#CBD5E1}.hero-visual{justify-content:flex-end}.cc-diagram{width:100%;max-width:520px;height:auto;overflow:visible}.cc-line{stroke-dasharray:1;stroke-dashoffset:1;animation:cc-draw .9s cubic-bezier(.4,0,.2,1) .25s forwards}.cc-line--out{animation-delay:.85s}.cc-nodes--in,.cc-nodes--out,.cc-core{opacity:0;animation:cc-in .5s cubic-bezier(.4,0,.2,1) forwards}.cc-core{animation-delay:.1s}.cc-nodes--out{animation-delay:1.2s}.cc-iso{animation:cc-float 6s ease-in-out 1.6s infinite}@keyframes cc-draw{to{stroke-dashoffset:0}}@keyframes cc-in{to{opacity:1}}@keyframes cc-float{0%,100%{translate:0 0}50%{translate:0 -3px}}.hero-trust{position:relative;max-width:var(--rail-inner);margin:72px auto 0;padding:26px 0 30px;border-top:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:24px 48px;flex-wrap:wrap}.hero-trust-label{font-family:var(--font-display);font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--jdi-neutral-400)}.hero-trust-label .gradient-text{color:inherit;background:none;-webkit-text-fill-color:currentColor}.hero-trust-logos{list-style:none;display:flex;align-items:center;gap:48px;flex-wrap:wrap}.hero-trust-logos img{width:auto;height:auto;object-fit:contain;opacity:.72;filter:grayscale(1) brightness(1.6);transition:opacity .25s,filter .25s}.hero-trust-logos li:hover img{opacity:1;filter:none}.hero-trust-logos .l-phc{max-height:48px;max-width:120px}.hero-trust-logos .l-contego{max-height:26px;max-width:150px}.hero-trust-logos .l-macal{max-height:22px;max-width:150px}.hero-trust-logos .l-ese{max-height:52px;max-width:52px;border-radius:5px;filter:grayscale(1)}@media (max-width:960px){.hero{padding:64px 24px 0}.hero-container{grid-template-columns:1fr;gap:36px}.hero-visual{display:flex;justify-content:center}.cc-diagram{max-width:440px}.hero-trust{margin-top:48px;justify-content:center;text-align:center}.hero-trust-logos{justify-content:center;gap:32px}}@media (max-width:600px){.hero{padding:44px 18px 0}.hero-copy{gap:16px}.cc-diagram{max-width:360px}.hero-trust{margin-top:36px;padding:22px 0 26px;gap:18px}.hero-trust-logos{display:grid;grid-template-columns:repeat(4,auto);gap:18px;align-items:center;justify-content:space-between;width:100%}.hero-trust-logos .l-phc{max-height:30px;max-width:64px}.hero-trust-logos .l-contego{max-height:16px;max-width:86px}.hero-trust-logos .l-macal{max-height:14px;max-width:88px}.hero-trust-logos .l-ese{max-height:38px;max-width:38px}}.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start;max-width:var(--rail-inner);margin-inline:auto}.split-head{position:sticky;top:112px;margin:0;display:block}.split-head .section-sub{margin-inline:0}.split-head .btn{margin-top:28px}.split-list{list-style:none;background:var(--surface-card);border:1px solid var(--border-default);border-radius:var(--radius-2xl);backdrop-filter:var(--blur-md);-webkit-backdrop-filter:var(--blur-md);padding:8px 32px}.feature-row{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:22px;padding:28px 0;border-top:1px solid rgba(255,255,255,.07)}.feature-row:first-child{border-top:0}.feature-row .jdi-card-icon{grid-row:span 2;width:52px;height:52px;margin:0}.feature-row .jdi-card-title{margin-bottom:.4rem}@media (max-width:960px){.split{grid-template-columns:1fr;gap:32px}.split-head{position:static}}@media (max-width:600px){.split-list{padding:4px 20px}.feature-row{grid-template-columns:44px minmax(0,1fr);column-gap:16px;padding:22px 0}.feature-row .jdi-card-icon{width:44px;height:44px}}@media (min-width:961px){.lp-cards--bento{grid-template-columns:repeat(3,minmax(0,1fr))}.lp-cards--bento>.jdi-card--wide{grid-column:span 2;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:24px;align-content:start;background:radial-gradient(120% 140% at 100% 0%,rgba(4,199,170,.10),transparent 55%),var(--surface-card)}.lp-cards--bento>.jdi-card--wide .jdi-card-icon{grid-row:span 2;margin:0}.lp-cards--bento>.jdi-card--wide:last-child{grid-column:1 / -1;padding:2rem 2.4rem}.lp-cards--bento>.jdi-card--wide:last-child .jdi-card-body{max-width:62ch}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.fade-in,.fade-in.visible{opacity:1;transform:none;transition:none;animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 60%}@media (min-width:601px){.lp-cards>.jdi-card,.route-card,.lp-portfolio>.lp-proj,.split-list>.feature-row{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}</style>
   </head>
 
         <body>
@@ -952,28 +953,13 @@
     <!-- ===== Barra de progreso de lectura ===== -->
     <div class="scroll-progress" aria-hidden="true"><i></i></div>
 
-    <!-- ===== Navegador de secciones (indica dónde estás) ===== -->
-    <nav class="section-dots" aria-label="Secciones de la página">
-      <a href="#hero" aria-label="Inicio"><span class="dot-label" data-i18n="nav.home">Inicio</span></a>
-      <a href="#ia" aria-label="IA"><span class="dot-label" data-i18n="nav.ia">IA</span></a>
-      <a href="#data-inmobiliaria" aria-label="Data Inmobiliaria"><span class="dot-label" data-i18n="nav.di">Data Inmobiliaria</span></a>
-      <a href="#datos" aria-label="Datos"><span class="dot-label" data-i18n="nav.data">Datos</span></a>
-      <a href="#servicios" aria-label="Servicios"><span class="dot-label" data-i18n="nav.services">Servicios</span></a>
-      <a href="#profundidad" aria-label="En profundidad"><span class="dot-label" data-i18n="routes.eyebrow">En profundidad</span></a>
-      <a href="#portafolio" aria-label="Portafolio"><span class="dot-label" data-i18n="nav.portfolio">Portafolio</span></a>
-      <a href="#clientes" aria-label="Clientes"><span class="dot-label" data-i18n="nav.clients">Clientes</span></a>
-      <a href="#nosotros" aria-label="Nosotros"><span class="dot-label" data-i18n="nav.about">Nosotros</span></a>
-      <a href="#blog-home" aria-label="Blog"><span class="dot-label">Blog</span></a>
-      <a href="#contacto" aria-label="Contacto"><span class="dot-label" data-i18n="nav.contact">Contacto</span></a>
-    </nav>
-
     <!-- ===== MAIN CONTENT ===== -->
     <main id="main-content">
       <!-- HERO -->
       <section class="hero" id="hero" aria-labelledby="hero-title">
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="hero-container">
-          <div class="hero-card">
+          <div class="hero-copy">
             <p class="jdi-eyebrow" data-i18n="hero.subtitle">Desarrollo de Software</p>
             <h1 class="hero-title" id="hero-title">
               <span data-i18n="hero.title">Desarrollo de Software a Medida para</span>
@@ -985,31 +971,20 @@
               <a href="#contacto" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Cotizar Proyecto</a>
               <a href="#portafolio" class="btn btn-secondary btn-lg" data-i18n="hero.ctaSecondary">Ver Proyectos</a>
             </div>
-            <div class="hero-stats" role="list">
-              <div class="jdi-stat" role="listitem">
-                <span class="jdi-stat-value" data-i18n="hero.stats.stat1Number">20+</span>
-                <span class="jdi-stat-label" data-i18n="hero.stats.stat1Label">Proyectos</span>
-              </div>
-              <div class="jdi-stat" role="listitem">
-                <span class="jdi-stat-value" data-i18n="hero.stats.stat2Number">5+</span>
-                <span class="jdi-stat-label" data-i18n="hero.stats.stat2Label">Años</span>
-              </div>
-              <div class="jdi-stat" role="listitem">
-                <span class="jdi-stat-value" data-i18n="hero.stats.stat3Number">100%</span>
-                <span class="jdi-stat-label" data-i18n="hero.stats.stat3Label">Satisfacción</span>
-              </div>
-            </div>
           </div>
 
           <div class="hero-visual" aria-hidden="true">
-            <img
-              class="hero-isotipo"
-              src="assets/images/Desktop/Isotipo_morado.svg"
-              alt=""
-              width="320"
-              height="320"
-            />
+            <svg class="cc-diagram" viewBox="0 0 480 380" width="480" height="380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><radialGradient id="cc-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9B61A4" stop-opacity=".34"/><stop offset="1" stop-color="#9B61A4" stop-opacity="0"/></radialGradient><linearGradient id="cc-borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B37BBF"/><stop offset="1" stop-color="#04C7AA"/></linearGradient><linearGradient id="cc-in" gradientUnits="userSpaceOnUse" x1="124" y1="0" x2="176" y2="0"><stop offset="0" stop-color="#04C7AA"/><stop offset="1" stop-color="#9B61A4"/></linearGradient><linearGradient id="cc-out" gradientUnits="userSpaceOnUse" x1="304" y1="0" x2="360" y2="0"><stop offset="0" stop-color="#9B61A4"/><stop offset="1" stop-color="#04C7AA"/></linearGradient></defs><circle cx="240" cy="190" r="170" fill="url(#cc-halo)"/><g class="cc-lines" fill="none" stroke-width="2" stroke-linecap="round"><path class="cc-line" pathLength="1" stroke="url(#cc-in)" d="M124 90 C152 90 148 160 176 160"/><path class="cc-line" pathLength="1" stroke="url(#cc-in)" d="M124 190 L176 190"/><path class="cc-line" pathLength="1" stroke="url(#cc-in)" d="M124 290 C152 290 148 220 176 220"/><path class="cc-line cc-line--out" pathLength="1" stroke="url(#cc-out)" d="M304 172 C334 172 330 130 360 130"/><path class="cc-line cc-line--out" pathLength="1" stroke="url(#cc-out)" d="M304 208 C334 208 330 250 360 250"/></g><g class="cc-nodes cc-nodes--in" font-family="Poppins, system-ui, sans-serif" font-size="15" font-weight="600"><g><rect x="4" y="67" width="120" height="46" rx="23" fill="#131C2E" stroke="rgba(155,97,164,.45)"/><circle cx="24" cy="90" r="4" fill="#04C7AA"/><text x="38" y="95" fill="#E2E8F0">ERP</text></g><g><rect x="4" y="167" width="120" height="46" rx="23" fill="#131C2E" stroke="rgba(155,97,164,.45)"/><circle cx="24" cy="190" r="4" fill="#04C7AA"/><text x="38" y="195" fill="#E2E8F0">CRM</text></g><g><rect x="4" y="267" width="120" height="46" rx="23" fill="#131C2E" stroke="rgba(155,97,164,.45)"/><circle cx="24" cy="290" r="4" fill="#04C7AA"/><text x="38" y="295" fill="#E2E8F0">BigQuery</text></g></g><g class="cc-core"><rect x="176" y="112" width="128" height="156" rx="28" fill="#151A2B" stroke="url(#cc-borde)" stroke-width="1.5"/><g class="cc-iso" transform="translate(219 132) scale(.33)" fill="#B37BBF"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></g><text x="240" y="208" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F1F5F9">Context Core</text><rect x="213" y="222" width="54" height="22" rx="11" fill="rgba(4,199,170,.14)" stroke="rgba(4,199,170,.55)"/><text x="240" y="237.5" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-size="11" font-weight="600" fill="#26E0C0" letter-spacing=".08em">MCP</text></g><g class="cc-nodes cc-nodes--out" font-family="Poppins, system-ui, sans-serif" font-size="15" font-weight="600"><g><rect x="360" y="107" width="112" height="46" rx="23" fill="#131C2E" stroke="rgba(4,199,170,.45)"/><text x="416" y="135" text-anchor="middle" fill="#E2E8F0">Claude</text></g><g><rect x="360" y="227" width="112" height="46" rx="23" fill="#131C2E" stroke="rgba(4,199,170,.45)"/><text x="416" y="255" text-anchor="middle" fill="#E2E8F0">ChatGPT</text></g></g></svg>
           </div>
+        </div>
+        <div class="hero-trust" id="clientes">
+          <p class="hero-trust-label" data-i18n-html="clients.title"><span class="gradient-text">Clientes</span> que Confían</p>
+          <ul class="hero-trust-logos" role="list">
+            <li><img class="l-phc" decoding="async" src="assets/images/Desktop/partner1.webp" alt="Pacific Hydro Chile" width="400" height="200" loading="lazy" /></li>
+            <li><img class="l-contego" decoding="async" src="assets/images/Desktop/partner2.webp" alt="Contego" width="1000" height="184" loading="lazy" /></li>
+            <li><img class="l-macal" decoding="async" src="assets/images/Desktop/macal.svg" alt="Macal" width="313" height="50" loading="lazy" /></li>
+            <li><img class="l-ese" decoding="async" src="assets/images/Desktop/ese.png" alt="ESE Business School — Universidad de los Andes" width="196" height="223" loading="lazy" /></li>
+          </ul>
         </div>
       </section>
 
@@ -1042,32 +1017,30 @@
 
       <!-- ===== AGENTES & IA (destacado) ===== -->
       <section class="lp-section lp-section--alt" id="ia" aria-labelledby="ia-title">
-        <div class="section-head section-head--center fade-in">
-          <div>
+        <div class="split">
+          <div class="section-head split-head fade-in">
             <p class="jdi-eyebrow" data-i18n="aiSection.eyebrow">Inteligencia Artificial</p>
             <h2 id="ia-title" class="section-title" data-i18n-html="aiSection.title">Conversa con tu empresa y tus <span class="gradient-text">datos</span></h2>
             <p class="section-sub" data-i18n="aiSection.subtitle">Agentes y asistentes de IA a medida para preguntarle a tu información en lenguaje natural, de forma trazable y segura — sin que tus datos salgan de tu entorno.</p>
+            <a href="/servicios/agentes-ia/" class="btn btn-primary" data-i18n="aiSection.cta">Ver Agentes de IA</a>
           </div>
-        </div>
-        <div class="lp-cards" role="group" aria-label="Capacidades de IA — desliza para ver más en móvil" tabindex="0">
-          <article class="jdi-card service-card">
+          <div class="split-list">
+            <article class="feature-row">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-117.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="aiSection.card1Title">Pregúntale a tus datos</h3>
             <p class="jdi-card-body" data-i18n="aiSection.card1Body">Tu equipo consulta en lenguaje natural y obtiene respuestas, tablas y gráficos. La IA conversa; los números salen de datos validados, no inventados.</p>
-          </article>
-          <article class="jdi-card service-card">
+            </article>
+            <article class="feature-row">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-108.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="aiSection.card2Title">Trazable y de solo lectura</h3>
             <p class="jdi-card-body" data-i18n="aiSection.card2Body">Cada respuesta cita su fuente y el asistente nunca modifica tus sistemas. La decisión siempre es humana.</p>
-          </article>
-          <article class="jdi-card service-card">
+            </article>
+            <article class="feature-row">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-110.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="aiSection.card3Title">Sobre lo que ya tienes</h3>
             <p class="jdi-card-body" data-i18n="aiSection.card3Body">Montamos una capa de IA sobre tu infraestructura actual con servidores MCP a medida. Empiezas acotado y creces por capas.</p>
-          </article>
-        </div>
-        <div style="text-align: center; margin-top: 2.5rem;">
-          <a href="/servicios/agentes-ia/" class="btn btn-primary" data-i18n="aiSection.cta">Ver Agentes de IA</a>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -1157,13 +1130,13 @@
             <p class="section-sub" data-i18n="dataSection.sub">Extraemos, consolidamos y dejamos consultables grandes volúmenes de datos públicos y de mercado de Chile. Estos son los dominios que ya trabajamos a escala.</p>
           </div>
         </div>
-        <div class="lp-cards" role="group" aria-label="Datos y fuentes que trabajamos — desliza para ver más en móvil" tabindex="0">
+        <div class="lp-cards lp-cards--bento" role="group" aria-label="Datos y fuentes que trabajamos — desliza para ver más en móvil" tabindex="0">
           <article class="jdi-card service-card">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-100.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="dataSection.card1Title">Mercado financiero (CMF)</h3>
             <p class="jdi-card-body" data-i18n="dataSection.card1Body">Carteras de inversión de compañías de seguros y fondos: renta fija, acciones, fondos mutuos, derivados y bienes raíces. Valores cuota, patrimonio y activos, con historia diaria.</p>
           </article>
-          <article class="jdi-card service-card">
+          <article class="jdi-card jdi-card--wide service-card">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-105.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="dataSection.card2Title">Propiedades e inmobiliario</h3>
             <p class="jdi-card-body" data-i18n="dataSection.card2Body">Avalúos y contribuciones, inscripciones y ventas de Conservadores de Bienes Raíces y publicaciones de portales, geolocalizados por comuna y predio. Es la base de Data Inmobiliaria: 9,6 millones de roles.</p>
@@ -1183,7 +1156,7 @@
             <h3 class="jdi-card-title card-title" data-i18n="dataSection.card5Title">Energía y operación</h3>
             <p class="jdi-card-body" data-i18n="dataSection.card5Body">Costos marginales y generación del Coordinador Eléctrico Nacional, consolidados con datos de operación de las centrales para reportería y dashboards.</p>
           </article>
-          <article class="jdi-card service-card">
+          <article class="jdi-card jdi-card--wide service-card">
             <div class="jdi-card-icon" aria-hidden="true"><img src="assets/icons/icon-117.svg" alt="" width="28" height="28" loading="lazy" /></div>
             <h3 class="jdi-card-title card-title" data-i18n="dataSection.card6Title">A medida, sobre tus fuentes</h3>
             <p class="jdi-card-body" data-i18n="dataSection.card6Body">¿Otra fuente pública o tus propios sistemas? Construimos el pipeline para los datos que tu negocio necesita y los dejamos consultables en tu data warehouse.</p>
@@ -1448,32 +1421,9 @@
       </section>
 
       <!-- ===== CLIENTES ===== -->
-      <section class="lp-section" id="clientes" aria-labelledby="clientes-title">
-        <div class="section-head section-head--center fade-in">
-          <div>
-            <p class="jdi-eyebrow" data-i18n="nav.clients">Clientes</p>
-            <h2 id="clientes-title" class="section-title" data-i18n-html="clients.title"><span class="gradient-text">Clientes</span> que Confían</h2>
-            <p class="section-sub" data-i18n="clients.subtitle">Empresas de energía, legal y servicios que confían en nuestro desarrollo a medida</p>
-          </div>
-        </div>
-        <div class="clients-grid">
-          <div class="client-logo-card">
-            <img src="assets/images/Desktop/partner1.webp" alt="Pacific Hydro Chile" width="200" height="80" loading="lazy" />
-          </div>
-          <div class="client-logo-card">
-            <img src="assets/images/Desktop/partner2.webp" alt="Contego" width="200" height="80" loading="lazy" />
-          </div>
-          <div class="client-logo-card">
-            <img src="assets/images/Desktop/macal.svg" alt="Macal" width="313" height="50" loading="lazy" />
-          </div>
-          <div class="client-logo-card">
-            <img src="assets/images/Desktop/ese.png" alt="ESE Business School — Universidad de los Andes" width="196" height="223" loading="lazy" />
-          </div>
-        </div>
-      </section>
 
       <!-- ===== EQUIPO ===== -->
-      <section class="lp-section" id="nosotros" aria-labelledby="equipo-title" style="padding-top: 0">
+      <section class="lp-section" id="nosotros" aria-labelledby="equipo-title">
         <div class="section-head section-head--center fade-in">
           <div>
             <p class="jdi-eyebrow" data-i18n="nav.about">Nosotros</p>
