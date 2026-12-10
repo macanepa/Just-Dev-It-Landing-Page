@@ -15,7 +15,8 @@ const translations = {
       "hero": {
         "pillTag": "Nuevo",
         "lead": "Construimos software a medida y la capa de contexto que conecta la IA con los datos de tu empresa. <strong>Trabajas directo con quienes lo programan.</strong>",
-        "ctaSecondary": "Conoce Context Core"
+        "ctaSecondary": "Conoce Context Core",
+        "cue": "Baja para sumergirte"
       },
       "console": {
         "bar": "Claude · conectado a tu Context Core",
@@ -673,7 +674,8 @@ const translations = {
       "hero": {
         "pillTag": "New",
         "lead": "We build custom software and the context layer that connects AI to your company's data. <strong>You work directly with the people who write the code.</strong>",
-        "ctaSecondary": "Discover Context Core"
+        "ctaSecondary": "Discover Context Core",
+        "cue": "Scroll to dive in"
       },
       "console": {
         "bar": "Claude · connected to your Context Core",
