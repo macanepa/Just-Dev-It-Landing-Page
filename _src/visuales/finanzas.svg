@@ -1,0 +1,10 @@
+<circle cx="240" cy="190" r="170" fill="url(#v4-halo)"/>
+<g class="vl"><path class="v-draw" pathLength="1" d="M124 82C156 82 150 168 178 168"/><path class="v-draw" pathLength="1" d="M124 190H178"/><path class="v-draw" pathLength="1" d="M124 298C156 298 150 212 178 212"/><path class="v-draw" pathLength="1" style="--d:1s" d="M282 190H316"/></g>
+<g class="v-in" style="--d:.1s"><rect class="vn" x="4" y="59" width="120" height="46" rx="23"/><circle class="vdot" cx="24" cy="82" r="4"/><text class="vt" x="38" y="87">ERP</text></g>
+<g class="v-in" style="--d:.2s"><rect class="vn" x="4" y="167" width="120" height="46" rx="23"/><circle class="vdot" cx="24" cy="190" r="4"/><text class="vt" x="38" y="195">Excel</text></g>
+<g class="v-in" style="--d:.3s"><rect class="vn" x="4" y="275" width="120" height="46" rx="23"/><circle class="vdot" cx="24" cy="298" r="4"/><text class="vt" x="38" y="303">CRM</text></g>
+<g class="v-in" style="--d:.55s"><rect class="vp" x="178" y="138" width="104" height="104" rx="26"/><path d="M212 168h36M212 168l20 22-20 22h36" fill="none" stroke="#B37BBF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="v-in" style="--d:1.2s"><rect class="vn-g" x="316" y="60" width="160" height="260" rx="20"/><text class="vt" x="334" y="92">Dashboard</text>
+<rect class="vb" x="334" y="108" width="62" height="7" rx="3.5"/>
+<g fill="url(#v4-barra)"><rect class="v-up" style="--d:1.5s" x="336" y="212" width="16" height="48" rx="4"/><rect class="v-up" style="--d:1.6s" x="360" y="190" width="16" height="70" rx="4"/><rect class="v-up" style="--d:1.7s" x="384" y="222" width="16" height="38" rx="4"/><rect class="v-up" style="--d:1.8s" x="408" y="172" width="16" height="88" rx="4"/><rect class="v-up" style="--d:1.9s" x="432" y="160" width="16" height="100" rx="4"/></g>
+<path d="M334 260H458" stroke="rgba(255,255,255,.08)"/><rect class="vb" x="334" y="280" width="48" height="7" rx="3.5"/><rect x="334" y="294" width="76" height="7" rx="3.5" fill="#26E0C0" opacity=".55"/></g>

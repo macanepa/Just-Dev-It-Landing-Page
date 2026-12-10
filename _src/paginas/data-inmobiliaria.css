@@ -1,0 +1,11 @@
+/* Caso DI: la página usa Poppins 400 y 500; el hero trae logo y cifras propias */
+.v4-caso .v4-vis .vt, .v4-caso .v4-vis .vt-s, .v4-caso .v4-vis .vt-m { font-weight: 500; }
+.v4-caso .page-hero .hero-logo { margin: 0 0 1.25rem; width: 200px; }
+.v4-caso .page-hero h1 { font-size: clamp(1.95rem, 3.2vw, 2.85rem); }
+@media (min-width: 641px) { .v4-caso .page-hero .hero-ctas { flex-direction: row; } }
+.v4-caso .page-hero .stats-band { justify-content: flex-start; max-width: none; margin: 2.25rem 0 0; padding: 0; gap: .9rem; }
+.v4-caso .page-hero .stat { flex: 1 1 0; min-width: 0; max-width: 200px; text-align: left; padding: 1.15rem 1.1rem; border-radius: 18px; }
+.v4-caso .page-hero .stat-n { font-size: 1.6rem; }
+.v4-caso .breadcrumbs { max-width: 76rem; }
+.v4-caso .feature-grid > .feature-card:first-child:nth-last-child(odd) { grid-column: auto; }
+@media (max-width: 960px) { .v4-caso .page-hero .stat { max-width: none; } }

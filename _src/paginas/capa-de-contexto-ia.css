@@ -1,0 +1,13 @@
+/* Context Core: el diagrama propio del hero (mismo del home) */
+.cc-diagram { width: 100%; max-width: 500px; height: auto; overflow: visible; }
+.cc-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: cc-draw .9s cubic-bezier(.4, 0, .2, 1) .25s forwards; }
+.cc-line--out { animation-delay: .85s; }
+.cc-nodes--in, .cc-nodes--out, .cc-core { opacity: 0; animation: cc-in .5s cubic-bezier(.4, 0, .2, 1) forwards; }
+.cc-core { animation-delay: .1s; }
+.cc-nodes--out { animation-delay: 1.2s; }
+.cc-iso { animation: cc-float 6s ease-in-out 1.6s infinite; }
+@keyframes cc-draw { to { stroke-dashoffset: 0; } }
+@keyframes cc-in { to { opacity: 1; } }
+@keyframes cc-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -3px; } }
+@media (max-width: 960px) { .cc-diagram { max-width: 420px; } }
+@media (max-width: 640px) { .cc-diagram { max-width: 340px; } }

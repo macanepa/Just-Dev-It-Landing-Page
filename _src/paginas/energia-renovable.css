@@ -1,0 +1,3 @@
+/* Aerogenerador: el rotor gira lento sobre su eje */
+.v4-vis .v-rotor { transform-box: view-box; transform-origin: 124px 138px; animation: v4-spin 18s linear infinite; }
+@keyframes v4-spin { to { rotate: 360deg; } }

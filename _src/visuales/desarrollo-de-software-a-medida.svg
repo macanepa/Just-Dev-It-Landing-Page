@@ -1,0 +1,14 @@
+<circle cx="230" cy="190" r="175" fill="url(#v4-halo)"/>
+<g class="v-in" style="--d:.05s"><rect class="vp" x="12" y="36" width="350" height="290" rx="22"/><circle cx="38" cy="60" r="4" fill="rgba(255,255,255,.16)"/><circle cx="54" cy="60" r="4" fill="rgba(255,255,255,.16)"/><circle cx="70" cy="60" r="4" fill="rgba(255,255,255,.16)"/><path d="M12 82H362" stroke="rgba(255,255,255,.06)"/>
+<g fill="rgba(148,163,184,.22)"><rect x="34" y="102" width="10" height="6" rx="2"/><rect x="34" y="126" width="10" height="6" rx="2"/><rect x="34" y="150" width="10" height="6" rx="2"/><rect x="34" y="174" width="10" height="6" rx="2"/><rect x="34" y="198" width="10" height="6" rx="2"/><rect x="34" y="222" width="10" height="6" rx="2"/><rect x="34" y="246" width="10" height="6" rx="2"/><rect x="34" y="270" width="10" height="6" rx="2"/></g>
+<rect x="62" y="101" width="44" height="8" rx="4" fill="#B37BBF"/><rect x="112" y="101" width="86" height="8" rx="4" fill="rgba(241,245,249,.55)"/>
+<rect x="80" y="125" width="54" height="8" rx="4" fill="#26E0C0" opacity=".8"/><rect x="140" y="125" width="110" height="8" rx="4" fill="rgba(148,163,184,.35)"/>
+<rect x="80" y="149" width="38" height="8" rx="4" fill="#B37BBF" opacity=".8"/><rect x="124" y="149" width="72" height="8" rx="4" fill="rgba(241,245,249,.45)"/><rect x="202" y="149" width="52" height="8" rx="4" fill="#26E0C0" opacity=".6"/>
+<rect x="98" y="173" width="128" height="8" rx="4" fill="rgba(148,163,184,.3)"/>
+<rect x="98" y="197" width="60" height="8" rx="4" fill="#B37BBF" opacity=".7"/><rect x="164" y="197" width="96" height="8" rx="4" fill="rgba(241,245,249,.4)"/>
+<rect x="80" y="221" width="88" height="8" rx="4" fill="rgba(148,163,184,.3)"/>
+<rect x="62" y="245" width="44" height="8" rx="4" fill="#B37BBF"/><rect x="112" y="245" width="64" height="8" rx="4" fill="#26E0C0" opacity=".75"/>
+<rect class="v-cursor" x="182" y="243" width="2.5" height="12" rx="1" fill="#26E0C0"/></g>
+<g class="v-in" style="--d:.7s"><g class="v-float"><rect class="vn" x="276" y="70" width="150" height="50" rx="16"/><circle class="vdot" cx="300" cy="95" r="4"/><text class="vt" x="314" y="100">Python</text></g></g>
+<g class="v-in" style="--d:.95s"><rect class="vn-g" x="300" y="150" width="168" height="50" rx="16"/><path d="M322 168l-7 7 7 7M336 168l7 7-7 7" fill="none" stroke="#26E0C0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="vt" x="356" y="180">API</text></g>
+<g class="v-in" style="--d:1.2s"><rect class="vn" x="286" y="230" width="156" height="50" rx="16"/><ellipse cx="310" cy="249" rx="9" ry="3.5" fill="none" stroke="#B37BBF" stroke-width="1.5"/><path d="M301 249v13c0 2 4 3.5 9 3.5s9-1.5 9-3.5v-13" fill="none" stroke="#B37BBF" stroke-width="1.5"/><text class="vt" x="330" y="260">SQL</text></g>
