@@ -80,6 +80,14 @@
         </div>
       </section>
 
+      <!-- ===== MANIFIESTO ===== -->
+      <section class="man5" id="contexto" aria-labelledby="man-title">
+        <div class="wrap">
+          <p class="kicker"><span data-i18n="home5.man.kicker">Por qué Context Core</span></p>
+          <h2 class="man5-text" id="man-title" data-i18n-html="home5.man.text"><span class="w">Hoy</span> <span class="w">la</span> <span class="w">IA</span> <span class="w">es</span> <span class="w">un</span> <span class="w">experto</span> <span class="w">que</span> <span class="w">no</span> <span class="w">sabe</span> <span class="w">nada</span> <span class="w">de</span> <span class="w">tu</span> <span class="w">empresa.</span> <span class="w">Nosotros</span> <span class="w">le</span> <span class="g"><span class="w">damos</span> <span class="w">el</span> <span class="w">contexto:</span></span> <span class="w">tus</span> <span class="w">datos,</span> <span class="w">tus</span> <span class="w">documentos</span> <span class="w">y</span> <span class="w">tus</span> <span class="w">procesos,</span> <span class="w">con</span> <span class="w">los</span> <span class="w">permisos</span> <span class="w">que</span> <span class="w">cada</span> <span class="w">persona</span> <span class="w">ya</span> <span class="w">tiene.</span></h2>
+        </div>
+      </section>
+
       <!-- ===== SERVICIOS (bento) ===== -->
       <section class="sec" id="servicios" aria-labelledby="servicios-title">
         <div class="wrap">
@@ -195,6 +203,8 @@
           </div>
         </div>
       </section>
+
+      <div class="mq5" aria-hidden="true"><div class="mq5-track"><span class="o" data-i18n="home5.mq.cc">Context Core</span><i></i><span class="f" data-i18n="home5.mq.sw">Software a medida</span><i></i><span class="o" data-i18n="home5.mq.de">Ingeniería de datos</span><i></i><span class="f" data-i18n="home5.mq.ag">Agentes de IA</span><i></i><span class="o" data-i18n="home5.mq.rpa">Automatización RPA</span><i></i><span class="o" data-i18n="home5.mq.cc">Context Core</span><i></i><span class="f" data-i18n="home5.mq.sw">Software a medida</span><i></i><span class="o" data-i18n="home5.mq.de">Ingeniería de datos</span><i></i><span class="f" data-i18n="home5.mq.ag">Agentes de IA</span><i></i><span class="o" data-i18n="home5.mq.rpa">Automatización RPA</span><i></i></div></div>
 
       <!-- ===== DATA INMOBILIARIA ===== -->
       <section class="sec di5" id="data-inmobiliaria" aria-labelledby="di-title">
@@ -414,6 +424,7 @@
       <section class="sec sec--tight" id="contacto" aria-labelledby="contacto-title">
         <div class="wrap">
           <div class="ct5">
+            <div class="ct5-in">
             <div class="ct5-grid">
               <div class="ct5-head">
                 <p class="kicker"><b>08</b><span data-i18n="nav.contact">Contacto</span></p>
@@ -422,7 +433,6 @@
                 <p class="meta" data-i18n="contact.location">Las Condes, Santiago, Chile</p>
               </div>
               <div class="ct5-side">
-                <h3 class="sr-only" data-i18n="contact.calendarCard.title">Agenda una reunión</h3>
                 <ul class="ct5-list" role="list">
                   <li data-i18n="contact.calendarCard.feature1">Videollamada de 45 minutos</li>
                   <li data-i18n="contact.calendarCard.feature2">Hablamos de tu proyecto en detalle</li>
@@ -433,19 +443,14 @@
                   <div><strong data-i18n="contact.stats.s1Number">30 días</strong><span data-i18n="contact.stats.s1Label">Garantía post-entrega</span></div>
                   <div><strong data-i18n="contact.stats.s2Number">+20</strong><span data-i18n="contact.stats.s2Label">Proyectos ejecutados</span></div>
                 </div>
-                <button class="btn5 btn5--primary magnetic" type="button" data-gcal-open><span data-i18n="contact.calendarCard.cta">Agendar reunión</span><span class="arr" aria-hidden="true">&rarr;</span></button>
-                <p class="note" data-i18n="contact.calendarCard.note">Selecciona el horario que mejor te acomode</p>
-                <div class="ct5-channels">
-                  <p data-i18n="contact.channels.label">¿Prefieres hablar directo con nosotros?</p>
-                  <div>
-                    <a href="https://wa.me/56994545281?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Just%20Dev%20It" target="_blank" rel="noopener" class="btn5 btn5--ghost contact-channel" data-channel="whatsapp" data-i18n="contact.channels.whatsapp">WhatsApp directo</a>
-                    <a href="mailto:joaquin@justdev.it" class="btn5 btn5--ghost contact-channel" data-channel="email" data-i18n="contact.channels.email">Correo directo</a>
-                  </div>
+                <div class="ct5-who">
+                  <span class="av"><img src="assets/images/Desktop/joaquin-espildora.webp" alt="" width="48" height="48" loading="lazy" decoding="async" /><img src="assets/images/Desktop/matias-canepa.webp" alt="" width="48" height="48" loading="lazy" decoding="async" /></span>
+                  <p data-i18n-html="home5.ct.who">Hablas directo con los socios fundadores, <strong>Joaquín y Matías</strong>.</p>
                 </div>
               </div>
 
               <div class="ct5-form">
-                <form id="contact-form" class="lp-form" action="https://formspree.io/f/xpwzegdb" method="POST" aria-label="Formulario de contacto">
+                <form id="contact-form" class="lp-form" action="https://formspree.io/f/xpwzegdb" method="POST" novalidate aria-label="Formulario de contacto">
                   <div class="form-row">
                     <div class="form-group">
                       <label for="name" data-i18n="contact.form.nameLabel">Nombre y apellido</label>
@@ -480,7 +485,22 @@
                   <p data-i18n="contact.form.successBody">Te escribimos al correo que dejaste. Si quieres adelantar la conversación, agenda una reunión.</p>
                   <button type="button" class="btn5 btn5--ghost" data-gcal-open data-i18n="contact.calendarCard.cta">Agendar reunión</button>
                 </div>
+                <div class="ct5-alt">
+                  <div class="ct5-alt-txt">
+                    <h3 data-i18n="contact.calendarCard.title">Agenda una reunión</h3>
+                    <p data-i18n="contact.calendarCard.description">Reserva directamente una videollamada de 45 minutos con nuestro equipo. Sin compromiso.</p>
+                  </div>
+                  <button class="btn5 btn5--primary magnetic" type="button" data-gcal-open><span data-i18n="contact.calendarCard.cta">Agendar reunión</span><span class="arr" aria-hidden="true">&rarr;</span></button>
+                </div>
+                <div class="ct5-channels">
+                  <p data-i18n="contact.channels.label">¿Prefieres hablar directo con nosotros?</p>
+                  <div>
+                    <a href="https://wa.me/56994545281?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20Just%20Dev%20It" target="_blank" rel="noopener" class="btn5 btn5--ghost contact-channel" data-channel="whatsapp" data-i18n="contact.channels.whatsapp">WhatsApp directo</a>
+                    <a href="mailto:joaquin@justdev.it" class="btn5 btn5--ghost contact-channel" data-channel="email" data-i18n="contact.channels.email">Correo directo</a>
+                  </div>
+                </div>
               </div>
+            </div>
             </div>
           </div>
         </div>
@@ -537,6 +557,7 @@
           </div>
         </div>
       </div>
+      <div class="footer-mega" aria-hidden="true"><img src="assets/images/Desktop/logo-principal-blanco.svg" alt="" width="1240" height="443" loading="lazy" decoding="async" /></div>
       <div class="footer-bottom">
         <p data-i18n-html="footer.bottom.copyright">&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
         <p data-i18n-html="footer.bottom.credits">Hecho con 💜 en Chile</p>

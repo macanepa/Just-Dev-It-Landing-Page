@@ -32,6 +32,10 @@ const translations = {
         "foot": "Solo lectura, con los permisos que cada persona ya tiene"
       },
       "trust": "Han confiado en nosotros",
+      "man": {
+        "kicker": "Por qué Context Core",
+        "text": "<span class=\"w\">Hoy</span> <span class=\"w\">la</span> <span class=\"w\">IA</span> <span class=\"w\">es</span> <span class=\"w\">un</span> <span class=\"w\">experto</span> <span class=\"w\">que</span> <span class=\"w\">no</span> <span class=\"w\">sabe</span> <span class=\"w\">nada</span> <span class=\"w\">de</span> <span class=\"w\">tu</span> <span class=\"w\">empresa.</span> <span class=\"w\">Nosotros</span> <span class=\"w\">le</span> <span class=\"g\"><span class=\"w\">damos</span> <span class=\"w\">el</span> <span class=\"w\">contexto:</span></span> <span class=\"w\">tus</span> <span class=\"w\">datos,</span> <span class=\"w\">tus</span> <span class=\"w\">documentos</span> <span class=\"w\">y</span> <span class=\"w\">tus</span> <span class=\"w\">procesos,</span> <span class=\"w\">con</span> <span class=\"w\">los</span> <span class=\"w\">permisos</span> <span class=\"w\">que</span> <span class=\"w\">cada</span> <span class=\"w\">persona</span> <span class=\"w\">ya</span> <span class=\"w\">tiene.</span>"
+      },
       "services": {
         "kicker": "Qué hacemos",
         "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
@@ -61,6 +65,13 @@ const translations = {
         "iaF3": "Riesgo: bajo",
         "iaTitle": "IA aplicada",
         "iaBody": "Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos a escala."
+      },
+      "mq": {
+        "cc": "Context Core",
+        "sw": "Software a medida",
+        "de": "Ingeniería de datos",
+        "ag": "Agentes de IA",
+        "rpa": "Automatización RPA"
       },
       "di": {
         "kicker": "Producto propio",
@@ -133,6 +144,9 @@ const translations = {
       "team": {
         "title": "Hablas con <span class=\"grad\">quienes lo construyen</span>",
         "sub": "Just Dev It SpA nació en 2023 en Santiago. Sin capas de ventas ni intermediarios: cada proyecto lo llevamos nosotros."
+      },
+      "ct": {
+        "who": "Hablas directo con los socios fundadores, <strong>Joaquín y Matías</strong>."
       }
     },
     // home5:fin
@@ -777,6 +791,20 @@ const translations = {
       "team": {
         "title": "You talk to <span class=\"grad\">the people who build it</span>",
         "sub": "Just Dev It SpA was founded in 2023 in Santiago. No sales layers or middlemen: we run every project ourselves."
+      },
+      "man": {
+        "kicker": "Why Context Core",
+        "text": "<span class=\"w\">Today</span> <span class=\"w\">AI</span> <span class=\"w\">is</span> <span class=\"w\">an</span> <span class=\"w\">expert</span> <span class=\"w\">who</span> <span class=\"w\">knows</span> <span class=\"w\">nothing</span> <span class=\"w\">about</span> <span class=\"w\">your</span> <span class=\"w\">company.</span> <span class=\"w\">We</span> <span class=\"g\"><span class=\"w\">give</span> <span class=\"w\">it</span> <span class=\"w\">the</span> <span class=\"w\">context:</span></span> <span class=\"w\">your</span> <span class=\"w\">data,</span> <span class=\"w\">your</span> <span class=\"w\">documents</span> <span class=\"w\">and</span> <span class=\"w\">your</span> <span class=\"w\">processes,</span> <span class=\"w\">with</span> <span class=\"w g\">the</span> <span class=\"w\">permissions</span> <span class=\"w\">each</span> <span class=\"w\">person</span> <span class=\"w\">already</span> <span class=\"w\">has.</span>"
+      },
+      "mq": {
+        "cc": "Context Core",
+        "sw": "Custom software",
+        "de": "Data engineering",
+        "ag": "AI agents",
+        "rpa": "RPA automation"
+      },
+      "ct": {
+        "who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
       }
     },
     // home5:fin

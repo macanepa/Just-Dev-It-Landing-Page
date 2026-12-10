@@ -106,7 +106,7 @@ main, footer { position: relative; z-index: 1; }
 .magnetic { transition: translate .35s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease); }
 .card5:hover::before { opacity: 1; }
 
-/* ===== Formularios =====
+/* ===== Formularios ===== */
 .lp-form, .form-success { background: rgba(10, 14, 26, .55); border: 1px solid var(--line-2); border-radius: var(--r); padding: clamp(22px, 3vw, 34px); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .form-group { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; position: relative; }
@@ -129,7 +129,7 @@ textarea.form-input { min-height: 132px; resize: vertical; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 90; padding: 12px 18px; border-radius: 12px; font-size: .9rem; color: #fff; background: #7F1D1D; border: 1px solid #EF4444; box-shadow: 0 20px 50px -20px #000; }
 .toast.success { background: #064E3B; border-color: var(--gr); }
 /* ===== Pie ===== */
-.site-footer { margin-top: clamp(80px, 10vw, 140px); border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .015), transparent); }
+.site-footer { margin-top: clamp(48px, 6vw, 96px); border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(255, 255, 255, .015), transparent); }
 .footer-top { max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 72px var(--pad) 48px; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 2fr); gap: 48px; }
 .footer-brand img { height: 34px; width: auto; margin-bottom: 1.2rem; }
 .footer-brand p { font-size: .92rem; max-width: 22rem; }
@@ -139,6 +139,10 @@ textarea.form-input { min-height: 132px; resize: vertical; }
 .footer-cols a { color: var(--ink-2); transition: color .2s; }
 .footer-cols a:hover { color: #fff; }
 .footer-bottom { max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 22px var(--pad) 36px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .8rem; color: var(--ink-4); }
+
+/* marca gigante al pie */
+.footer-mega { max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 8px var(--pad) 0; opacity: .07; pointer-events: none; -webkit-mask-image: linear-gradient(180deg, #000 20%, transparent 92%); mask-image: linear-gradient(180deg, #000 20%, transparent 92%); }
+.footer-mega img { width: 100%; height: auto; }
 
 /* ===== Agenda (modal) ===== */
 .gcal-modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgba(5, 8, 15, .78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }

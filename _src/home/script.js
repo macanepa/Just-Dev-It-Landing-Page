@@ -1,4 +1,19 @@
 (function () {
+  // Luz del hero que sigue al cursor
+  var hero = document.querySelector(".h5-hero");
+  if (hero && window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var hf = 0;
+    hero.addEventListener("pointermove", function (e) {
+      if (hf) return;
+      hf = requestAnimationFrame(function () {
+        var r = hero.getBoundingClientRect();
+        hero.style.setProperty("--hx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+        hero.style.setProperty("--hy", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+        hf = 0;
+      });
+    }, { passive: true });
+  }
+
   // Sección activa en el menú
   if ("IntersectionObserver" in window) {
     var links = {};

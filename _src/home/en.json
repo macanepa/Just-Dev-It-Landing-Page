@@ -107,5 +107,13 @@
   "home5.team.sub": "Just Dev It SpA was founded in 2023 in Santiago. No sales layers or middlemen: we run every project ourselves.",
   "home5.services.ccChip1": "Read-only",
   "home5.services.ccChip2": "Each person's permissions",
-  "home5.services.ccChip3": "Every answer with its source"
+  "home5.services.ccChip3": "Every answer with its source",
+  "home5.man.kicker": "Why Context Core",
+  "home5.man.text": "<span class=\"w\">Today</span> <span class=\"w\">AI</span> <span class=\"w\">is</span> <span class=\"w\">an</span> <span class=\"w\">expert</span> <span class=\"w\">who</span> <span class=\"w\">knows</span> <span class=\"w\">nothing</span> <span class=\"w\">about</span> <span class=\"w\">your</span> <span class=\"w\">company.</span> <span class=\"w\">We</span> <span class=\"g\"><span class=\"w\">give</span> <span class=\"w\">it</span> <span class=\"w\">the</span> <span class=\"w\">context:</span></span> <span class=\"w\">your</span> <span class=\"w\">data,</span> <span class=\"w\">your</span> <span class=\"w\">documents</span> <span class=\"w\">and</span> <span class=\"w\">your</span> <span class=\"w\">processes,</span> <span class=\"w\">with</span> <span class=\"w g\">the</span> <span class=\"w\">permissions</span> <span class=\"w\">each</span> <span class=\"w\">person</span> <span class=\"w\">already</span> <span class=\"w\">has.</span>",
+  "home5.mq.cc": "Context Core",
+  "home5.mq.sw": "Custom software",
+  "home5.mq.de": "Data engineering",
+  "home5.mq.ag": "AI agents",
+  "home5.mq.rpa": "RPA automation",
+  "home5.ct.who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
 }
