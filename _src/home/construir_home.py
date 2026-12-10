@@ -138,7 +138,7 @@ def main() -> None:
         b64 = subset_base64(FUENTES / archivo, texto)
         caras.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{b64}) format('woff2')}}")
     # 500 se pide en el menú: lo resuelve la de 400 con síntesis desactivada
-    css = "".join(caras) + minificar_css((SRC / "home.css").read_text(encoding="utf-8"))
+    css = "".join(caras) + minificar_css((RAIZ / "_src" / "v5" / "base.css").read_text(encoding="utf-8")) + minificar_css((SRC / "home.css").read_text(encoding="utf-8"))
 
     script = (SRC / "script.js").read_text(encoding="utf-8")
     html = (

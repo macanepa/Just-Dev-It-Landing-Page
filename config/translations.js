@@ -102,7 +102,7 @@ const translations = {
         "s3t": "Construcción por etapas",
         "s3": "Entregas incrementales que tu equipo puede usar en cada etapa, sin esperar al final del proyecto.",
         "s4t": "Traspaso y operación",
-        "s4": "Documentación, código de propiedad de tu empresa y acompañamiento después de la entrega."
+        "s4": "Documentación, traspaso a tu equipo y acompañamiento después de la entrega."
       },
       "work": {
         "kicker": "Proyectos",
@@ -743,7 +743,7 @@ const translations = {
         "s3t": "Built in stages",
         "s3": "Incremental deliveries your team can use at every stage, without waiting for the end of the project.",
         "s4t": "Handover and operation",
-        "s4": "Documentation, code owned by your company and support after delivery."
+        "s4": "Documentation, handover to your team and support after delivery."
       },
       "work": {
         "kicker": "Projects",
