@@ -343,11 +343,12 @@ const translations = {
         casoDI: "Caso: Data Inmobiliaria",
         ia: "Inteligencia Artificial",
         agentesIa: "Agentes de IA",
+        contextCore: "Capa de contexto para IA",
         mineria: "Minería"
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It. Todos los derechos reservados.",
+        copyright: "&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.",
         credits: "Hecho con 💜 en Chile"
       }
     },
@@ -445,6 +446,16 @@ const translations = {
       cta: "Ver página",
       colServicios: "Servicios",
       colIndustrias: "Industrias",
+      contextcore: {
+        kicker: "Servicio",
+        title: "Capa de contexto para IA",
+        desc: "La IA de tu empresa conectada a tus sistemas y documentos con servidores MCP, en tu infraestructura."
+      },
+      pilar: {
+        kicker: "Servicio",
+        title: "Desarrollo de software a medida",
+        desc: "Automatización, datos e integración de sistemas. El código y la documentación quedan en tu empresa."
+      },
       rpa: {
         kicker: "Servicio",
         title: "Automatización RPA",
@@ -839,11 +850,12 @@ const translations = {
         casoDI: "Case Study: Data Inmobiliaria",
         ia: "Artificial Intelligence",
         agentesIa: "AI Agents",
+        contextCore: "AI Context Layer",
         mineria: "Mining"
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It. All rights reserved.",
+        copyright: "&copy; 2026 Just Dev It SpA · Chilean tax ID (RUT) 77.868.183-8 · Las Condes, Santiago, Chile. All rights reserved.",
         credits: "Made with 💜 in Chile"
       }
     },
@@ -941,6 +953,16 @@ const translations = {
       cta: "View page",
       colServicios: "Services",
       colIndustrias: "Industries",
+      contextcore: {
+        kicker: "Service",
+        title: "AI context layer",
+        desc: "Your company's AI connected to your systems and documents through MCP servers, on your infrastructure."
+      },
+      pilar: {
+        kicker: "Service",
+        title: "Custom software development",
+        desc: "Automation, data and system integration. Code and documentation stay with your company."
+      },
       rpa: {
         kicker: "Service",
         title: "RPA Automation",

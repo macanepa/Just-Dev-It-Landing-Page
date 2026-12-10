@@ -1003,7 +1003,8 @@
       .routes-col{display:flex;flex-direction:column;gap:1rem}
       .routes-col-head{display:flex;align-items:center;gap:.7rem;margin:0 0 .4rem;font-family:var(--font-display,'Poppins',sans-serif);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--jdi-purple-light,#B37BBF);font-weight:700}
       .routes-col-head::after{content:"";flex:1;height:1px;background:var(--border-default,rgba(155,97,164,.18))}
-      .routes-feat{max-width:1120px;margin:1.6rem auto 0}
+      .routes-feat{max-width:1120px;margin:1.6rem auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem 1.4rem}
+      @media (max-width:900px){.routes-feat{grid-template-columns:1fr}}
       @media (max-width:760px){.routes-cols{grid-template-columns:1fr;gap:1.6rem}}
 
       /* ===== Sección Blog del home ===== */
@@ -1538,6 +1539,18 @@
           </div>
         </div>
         <div class="routes-feat fade-in">
+          <a class="route-card" href="/servicios/capa-de-contexto-ia/">
+            <span class="route-card-kicker" data-i18n="routes.contextcore.kicker">Servicio</span>
+            <h3 data-i18n="routes.contextcore.title">Capa de contexto para IA</h3>
+            <p data-i18n="routes.contextcore.desc">La IA de tu empresa conectada a tus sistemas y documentos con servidores MCP, en tu infraestructura.</p>
+            <span class="route-card-cta"><span data-i18n="routes.cta">Ver página</span> &rarr;</span>
+          </a>
+          <a class="route-card" href="/servicios/desarrollo-de-software-a-medida/">
+            <span class="route-card-kicker" data-i18n="routes.pilar.kicker">Servicio</span>
+            <h3 data-i18n="routes.pilar.title">Desarrollo de software a medida</h3>
+            <p data-i18n="routes.pilar.desc">Automatización, datos e integración de sistemas. El código y la documentación quedan en tu empresa.</p>
+            <span class="route-card-cta"><span data-i18n="routes.cta">Ver página</span> &rarr;</span>
+          </a>
           <a class="route-card" href="/casos/data-inmobiliaria/">
             <span class="route-card-kicker" data-i18n="routes.casoDI.kicker">Caso de éxito</span>
             <h3 data-i18n="routes.casoDI.title">Data Inmobiliaria</h3>
@@ -1921,6 +1934,7 @@
           <div>
             <h3 data-i18n="footer.services.title">Servicios</h3>
             <ul role="list">
+              <li><a href="/servicios/capa-de-contexto-ia/" data-i18n="footer.links.contextCore">Capa de contexto para IA</a></li>
               <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de Software a Medida</a></li>
               <li><a href="/servicios/automatizacion-rpa/" data-i18n="footer.links.rpa">Automatización RPA</a></li>
               <li><a href="/servicios/data-engineering/" data-i18n="footer.services.item3">Data Engineering</a></li>
@@ -1961,7 +1975,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n-html="footer.bottom.copyright">&copy; 2026 Just Dev It. Todos los derechos reservados.</p>
+        <p data-i18n-html="footer.bottom.copyright">&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
         <p data-i18n-html="footer.bottom.credits">Hecho con 💜 en Chile</p>
       </div>
       <div class="sr-only" aria-hidden="true">
