@@ -234,7 +234,7 @@ def construir(slug: str) -> None:
     cuerpo = re.sub(r"\n{3,}", "\n\n", cuerpo).strip()
 
     # Context Core lleva el video explicativo apenas después del hero
-    video = (f'      <section class="page-section page-section--video"><h2>Context Core en <span class="accent">34 segundos</span></h2>{comun.video_cc()}</section>\n'
+    video = (f'      <section class="page-section page-section--video"><h2>Context Core en <span class="accent">38 segundos</span></h2>{comun.video_cc()}</section>\n'
              if slug == "capa-de-contexto-ia" else "")
     pagina = ("    " + noscript(fuente) + "\n" + comun.encabezado(activo)
               + '    <main id="main-content">\n' + hero5 + video + "      " + cuerpo + "\n"

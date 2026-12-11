@@ -120,11 +120,12 @@ PIE = '''    <footer class="site-footer" role="contentinfo">
 SCRIPT_BASE = (V5 / "base.js")
 
 
-# Video explicativo de Context Core (34 s, sin voz). Lo usan el home y la página de Context Core.
+# Video explicativo de Context Core (38 s, sin voz; versión 2 del 10-12-2026). Lo usan el home y la página de Context Core.
 VIDEO_TEXTOS = ["Tu equipo ya usa IA.", "Pero la IA no conoce tu empresa.", "Tus datos están en tus sistemas.",
                 "Context Core los conecta a la IA.", "Ahora responde con tus datos y cita la fuente.",
                 "Solo lectura: no modifica tus sistemas.", "Cada persona ve solo lo que ya puede ver.",
-                "Funciona dentro de Claude o ChatGPT.", "Context Core, de Just Dev It."]
+                "Funciona dentro de Claude, ChatGPT o Gemini.", "A la IA no le falta inteligencia. Le falta contexto.",
+                "Context Core by Just Dev It."]
 
 
 def video_cc(i18n: bool = False) -> str:
@@ -132,8 +133,8 @@ def video_cc(i18n: bool = False) -> str:
     k = (lambda clave: f' data-i18n="home5.vid.{clave}"') if i18n else (lambda clave: "")
     lineas = "".join(f"<li{k(f't{i}')}>{t}</li>" for i, t in enumerate(VIDEO_TEXTOS, 1))
     return (f'<figure class="vid5 rv" data-vid>'
-            f'<div class="vid5-marco"><video class="vid5-v" muted loop playsinline preload="none" data-poster="/assets/video/context-core-poster.webp" width="1920" height="1080" aria-label="Video de 34 segundos: qué es Context Core">'
-            f'<source src="/assets/video/context-core.webm" type="video/webm"><source src="/assets/video/context-core.mp4" type="video/mp4"></video>'
+            f'<div class="vid5-marco"><video class="vid5-v" muted loop playsinline preload="none" data-poster="/assets/video/context-core-v2-poster.webp" width="1920" height="1080" aria-label="Video de 38 segundos: qué es Context Core">'
+            f'<source src="/assets/video/context-core-v2.webm" type="video/webm"><source src="/assets/video/context-core-v2.mp4" type="video/mp4"></video>'
             f'<button class="vid5-son" type="button" aria-pressed="false" data-on="Activar sonido" data-off="Silenciar"><span{k("son")}>Activar sonido</span></button></div>'
-            f'<figcaption{k("cap")}>Context Core en 34 segundos: de dónde salen las respuestas y qué no puede hacer la IA.</figcaption>'
+            f'<figcaption{k("cap")}>Context Core en 38 segundos: de dónde salen las respuestas y qué no puede hacer la IA.</figcaption>'
             f'<details><summary{k("ver")}>Ver el texto del video</summary><ol>{lineas}</ol></details></figure>')
