@@ -1,6 +1,6 @@
 # Just Dev It
 
-> Just Dev It SpA (RUT 77.868.183-8) es una consultora chilena de software, datos e inteligencia
+> Just Dev It SpA es una consultora chilena de software, datos e inteligencia
 > artificial, fundada en 2023 en Santiago de Chile (Las Condes) por Joaquín Espíldora (CEO) y
 > Matías Cánepa (CTO). Construye software a medida, pipelines de datos, automatizaciones (RPA),
 > agentes de IA y Context Core: la capa de contexto que conecta Claude, ChatGPT u otra IA

@@ -269,3 +269,8 @@ main:has(#t-todos:not(:checked)) .bi-card--wide .t { font-size: 1.08rem; }
 @media (max-width: 640px) {
   main .bi-card .media, main .bi-card.bi-card--wide .media, main:has(#t-todos:not(:checked)) .bi-card--wide .media, .bp-relc .media { aspect-ratio: 2.4 / 1; }
 }
+
+/* Páginas legales: sin portada, con las otras políticas al final */
+.bp--legal .bp-hero { padding-bottom: clamp(24px, 4vw, 48px); }
+.bp-legal-otras { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: .92rem; color: var(--ink-3); }
+.bp-legal-otras a { color: var(--gr-l, #26E0C0); }

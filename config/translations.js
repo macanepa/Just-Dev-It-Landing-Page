@@ -540,7 +540,9 @@ const translations = {
         messageLabel: "Mensaje",
         messagePlaceholder: "Cuéntanos sobre tu proyecto...",
         submitButton: "Enviar mensaje",
-        note: "Solo usamos estos datos para responderte.",
+        note: "Usamos estos datos para responderte.",
+        optin: "Quiero recibir novedades de Just Dev It y Data Inmobiliaria por correo (opcional).",
+        privacy: "Política de privacidad",
         successTitle: "Recibimos tu mensaje",
         successBody: "Te escribimos al correo que dejaste. Si quieres adelantar la conversación, agenda una reunión.",
         messages: {
@@ -600,7 +602,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. Todos los derechos reservados.",
         credits: "Hecho con 💜 en Chile"
       }
     },
@@ -1300,7 +1302,9 @@ const translations = {
         messageLabel: "Message",
         messagePlaceholder: "Tell us about your project...",
         submitButton: "Send message",
-        note: "We only use this information to reply to you.",
+        note: "We use this information to reply to you.",
+        optin: "I'd like to receive news from Just Dev It and Data Inmobiliaria by email (optional).",
+        privacy: "Privacy policy",
         successTitle: "We got your message",
         successBody: "We will write to the email you left. If you want to move faster, book a meeting.",
         messages: {
@@ -1360,7 +1364,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · Chilean tax ID (RUT) 77.868.183-8 · Las Condes, Santiago, Chile. All rights reserved.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. All rights reserved.",
         credits: "Made with 💜 in Chile"
       }
     },
