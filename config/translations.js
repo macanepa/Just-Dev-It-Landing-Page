@@ -122,7 +122,7 @@ const translations = {
         "g_mapaT": "El mercado, sobre el mapa",
         "g_mapaP": "Marcas una isócrona y tienes al instante sus estadísticas y cada propiedad que cae dentro, con ventas, oferta y catastro.",
         "c8t": "Isócronas",
-        "c8d": "Marcas lo que queda a 10 minutos caminando y al lado aparecen sus estadísticas.",
+        "c8d": "Marcas lo que queda a 15 minutos caminando y al lado aparecen sus estadísticas.",
         "c10t": "Cada propiedad en la zona",
         "c10d": "Todo lo que cae dentro de la isócrona, marcado sobre el mapa con su precio.",
         "c9t": "Estadísticas al instante",
@@ -153,6 +153,8 @@ const translations = {
         "c14d": "Conectas Claude, ChatGPT o Gemini y le preguntas por tasaciones, precios y comparables.",
         "c15t": "Cada cifra con su fuente",
         "c15d": "Responde con los datos oficiales y dice de dónde salen.",
+        "pista1": "Usa la rueda para recorrer",
+        "pista2": "Rueda para avanzar o volver",
         "chatK": "Chat de Data Inmobiliaria",
         "chatQ": "¿Cuánto ha subido el m² de los departamentos en Providencia desde el 2000?",
         "chatP": "Revisando compraventas inscritas",
@@ -538,7 +540,9 @@ const translations = {
         messageLabel: "Mensaje",
         messagePlaceholder: "Cuéntanos sobre tu proyecto...",
         submitButton: "Enviar mensaje",
-        note: "Solo usamos estos datos para responderte.",
+        note: "Usamos estos datos para responderte.",
+        optin: "Quiero recibir novedades de Just Dev It y Data Inmobiliaria por correo (opcional).",
+        privacy: "Política de privacidad",
         successTitle: "Recibimos tu mensaje",
         successBody: "Te escribimos al correo que dejaste. Si quieres adelantar la conversación, agenda una reunión.",
         messages: {
@@ -598,7 +602,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. Todos los derechos reservados.",
         credits: "Hecho con 💜 en Chile"
       }
     },
@@ -884,7 +888,7 @@ const translations = {
         "c7t": "Local market",
         "c7d": "How UF/m² has moved around the property, and recent sales.",
         "c8t": "Isochrones",
-        "c8d": "Mark what is within a 10-minute walk and its statistics appear right beside it.",
+        "c8d": "Mark what is within a 15-minute walk and its statistics appear right beside it.",
         "c9t": "Instant statistics",
         "c9d": "Average, median, quartiles and spread of UF/m² for the area.",
         "c10t": "Every property in the area",
@@ -896,7 +900,9 @@ const translations = {
         "c14t": "AI connector",
         "c14d": "Connect Claude, ChatGPT or Gemini and ask about appraisals, prices and comparables.",
         "c15t": "Every figure with its source",
-        "c15d": "It answers with official data and says where it comes from."
+        "c15d": "It answers with official data and says where it comes from.",
+        "pista1": "Use the scroll wheel to browse",
+        "pista2": "Scroll to move forward or back"
       },
       "data": {
         "kicker": "Data we master",
@@ -1296,7 +1302,9 @@ const translations = {
         messageLabel: "Message",
         messagePlaceholder: "Tell us about your project...",
         submitButton: "Send message",
-        note: "We only use this information to reply to you.",
+        note: "We use this information to reply to you.",
+        optin: "I'd like to receive news from Just Dev It and Data Inmobiliaria by email (optional).",
+        privacy: "Privacy policy",
         successTitle: "We got your message",
         successBody: "We will write to the email you left. If you want to move faster, book a meeting.",
         messages: {
@@ -1356,7 +1364,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · Chilean tax ID (RUT) 77.868.183-8 · Las Condes, Santiago, Chile. All rights reserved.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. All rights reserved.",
         credits: "Made with 💜 in Chile"
       }
     },

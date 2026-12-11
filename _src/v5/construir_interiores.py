@@ -173,6 +173,7 @@ def construir(slug: str) -> None:
     ruta, activo, seccion, corto, frase, rel = PAGINAS[slug]
     fuente = subprocess.run(["git", "show", f"{FUENTE}:{ruta}/index.html"], cwd=RAIZ, capture_output=True, check=True).stdout.decode("utf-8-sig")
     fuente = fuente.replace("\r\n", "\n")
+    fuente = re.sub(r'\n\s*"taxID": "[^"]*",', "", fuente)  # el RUT de la empresa no va en el sitio (11-12-2026)
     for a, b in CORRECCIONES.get(slug, []):
         patron = re.compile(r"\s+".join(re.escape(w) for w in a.split(" ")))
         fuente, n = patron.subn(lambda m: b, fuente)

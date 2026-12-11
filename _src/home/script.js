@@ -197,7 +197,9 @@
   [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
   var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600,cerca=false;
   r.style.setProperty("--dur",DUR/1000+"s");
-  function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src")}}
+  // La versión liviana carga primero; en pantallas grandes, la de alta resolución la reemplaza para los zoom
+  function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src");var hd=im.getAttribute("data-hd");
+    if(hd&&visor.clientWidth*(window.devicePixelRatio||1)>900){var h=new Image();h.onload=function(){im.src=hd};h.src=hd}}}
   function caps(){return [].slice.call(grupos[s].querySelectorAll(".dvc-cap"))}
   function encuadrar(){
     var cap=caps()[v],f=JSON.parse(cap.getAttribute("data-f")),c=capas[f[0]],img=c.querySelector("img");
@@ -229,6 +231,35 @@
     encuadrar();
     clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}
   function sig(){var cs=caps();if(v+1<cs.length)mostrar(s,v+1);else mostrar((s+1)%grupos.length,0)}
+  function ant(){if(v>0)mostrar(s,v-1);else{var g=(s-1+grupos.length)%grupos.length;mostrar(g,grupos[g].querySelectorAll(".dvc-cap").length-1)}}
+  // Con el mouse sobre la imagen, la rueda recorre las secciones dentro de ella, además del avance solo.
+  // Para no atrapar a quien solo va bajando: un gesto de rueda que partió moviendo la página la sigue moviendo,
+  // la imagen tiene que verse casi entera, y en el primer o el último paso la rueda vuelve a mover la página.
+  var acum=0,bloqueo=0,ultima=0,gesto="",tx0=null,ty0=0,apagar;
+  visor.setAttribute("tabindex","0");visor.setAttribute("aria-label","Recorrido por Data Inmobiliaria: usa la rueda o las flechas para avanzar");
+  function visible(){var b=visor.getBoundingClientRect();return (Math.min(b.bottom,innerHeight)-Math.max(b.top,0))/b.height>.8}
+  function guiar(on){clearTimeout(apagar);r.classList.toggle("guiado",on);if(on)apagar=setTimeout(function(){r.classList.remove("guiado")},1400)}
+  visor.addEventListener("wheel",function(e){
+    var ahora=Date.now(),d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+    if(ahora-ultima>300)gesto=visible()?"visor":"pagina";
+    ultima=ahora;
+    if(gesto!=="visor")return;
+    var primero=s===0&&v===0,ultimo=s===grupos.length-1&&v===caps().length-1;
+    if((d>0&&ultimo)||(d<0&&primero)){gesto="pagina";guiar(false);return}
+    // Tras cada paso la rueda queda tomada hasta que se calma: la inercia de un trackpad no salta varios pasos
+    e.preventDefault();guiar(true);if(ahora<bloqueo){bloqueo=Math.max(bloqueo,ahora+140);return}
+    acum+=d;if(Math.abs(acum)<40)return;
+    (acum>0?sig:ant)();acum=0;bloqueo=ahora+450},{passive:false});
+  visor.addEventListener("pointerleave",function(){gesto="";acum=0;guiar(false)});
+  // La rueda fuera de la imagen también cuenta: si la página venía bajando, el gesto sigue siendo de la página
+  addEventListener("wheel",function(e){if(!visor.contains(e.target)){ultima=Date.now();gesto="pagina"}},{passive:true,capture:true});
+  visor.addEventListener("keydown",function(e){
+    if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();sig()}
+    else if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();ant()}});
+  // En el celular, deslizar la imagen de lado avanza o retrocede
+  visor.addEventListener("touchstart",function(e){tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+  visor.addEventListener("touchend",function(e){if(tx0===null)return;var dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)(dx<0?sig:ant)();tx0=null},{passive:true});
   tabs.forEach(function(t,i){t.addEventListener("click",function(){mostrar(i,0)})});
   grupos.forEach(function(g,i){[].forEach.call(g.querySelectorAll(".dvc-cap"),function(c,j){c.addEventListener("click",function(){mostrar(i,j)})})});
   r.addEventListener("pointerenter",function(){r.classList.add("pausa");clearTimeout(tm)});
