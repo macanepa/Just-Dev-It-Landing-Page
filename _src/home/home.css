@@ -133,14 +133,15 @@
 .di8-ic svg { width: 20px; height: 20px; }
 .di8-feats h3 { font-size: 1.02rem; margin-bottom: .25rem; }
 .di8-feats p { font-size: .9rem; }
-.di8-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
-.di8-card { --pc: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; padding: var(--pc); border-radius: var(--r); border: 1px solid var(--line); overflow: hidden;
+.di8-duo { display: grid; gap: 16px; }
+.di8-card { --pc: clamp(24px, 3.4vw, 48px); display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-rows: auto auto auto 1fr; column-gap: clamp(28px, 4vw, 64px); align-content: start; padding: var(--pc); border-radius: var(--r); border: 1px solid var(--line); overflow: hidden;
   background: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .012)); }
 .di8-k { font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #9DB7CF; margin-bottom: .7rem; }
 .di8-h { font-size: clamp(1.3rem, 1.8vw, 1.6rem); margin-bottom: 1.2rem; }
-.di8-p { font-size: .95rem; color: var(--ink-2); margin: -.4rem 0 1.4rem; }
+.di8-p { font-size: .98rem; color: var(--ink-2); margin: -.4rem 0 1.6rem; max-width: 34rem; }
 /* chat de Data Inmobiliaria (su propio look: azul acero sobre marino) */
-.di8-chat { margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 20px; background: #1C2B42; border: 1px solid rgba(143, 170, 196, .22); }
+.di8-card > .di8-chat, .di8-card > .di8-shot { grid-column: 2; grid-row: 1 / -1; }
+.di8-chat { align-self: center; display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 20px; background: #1C2B42; border: 1px solid rgba(143, 170, 196, .22); }
 .di8-chat-top { display: flex; align-items: center; gap: 10px; font-size: .84rem; font-weight: 600; color: #9DB7CF; }
 .di8-chat-top svg { width: 20px; height: 20px; fill: #8FAAC4; }
 .di8-q { align-self: flex-end; max-width: 88%; padding: 12px 15px; border-radius: 16px 16px 5px 16px; background: #4C6A85; color: #fff; font-size: .92rem; line-height: 1.45; }
@@ -169,7 +170,7 @@
 .di8-nodo svg { width: 28px; height: 28px; fill: #8FAAC4; }
 .di8-nodo b { font-size: .8rem; font-weight: 600; color: #fff; }
 .di8-nodo small { font-size: .64rem; color: #9DB7CF; }
-.di8-shot { margin: auto 0 calc(-1 * var(--pc)); border-radius: 14px 14px 0 0; overflow: hidden; border: 1px solid var(--line-2); border-bottom: 0; }
+.di8-shot { align-self: end; margin: 0 0 calc(-1 * var(--pc)); border-radius: 14px 14px 0 0; overflow: hidden; border: 1px solid var(--line-2); border-bottom: 0; }
 .di8-shot img { width: 100%; height: auto; }
 .di5-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(88px, 10vw, 128px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .di5-stats div { padding: 24px 22px; border-right: 1px solid var(--line); }
@@ -297,7 +298,10 @@
   .h8-aura i:nth-child(2) { width: 64vw; height: 64vw; right: 10vw; top: 60vw; }
   .h8-aura i:nth-child(3) { width: 50vw; height: 50vw; right: -14vw; top: 40vw; }
   .ctx8-grid { grid-template-columns: 1fr; }
-  .di8-feats, .di8-duo { grid-template-columns: 1fr; }
+  .di8-feats { grid-template-columns: 1fr; }
+  .di8-card { grid-template-columns: 1fr; grid-template-rows: none; }
+  .di8-card > .di8-chat, .di8-card > .di8-shot { grid-column: auto; grid-row: auto; }
+  .di8-shot { margin-top: 8px; }
   .di8-tag { display: none; }
   .sv6-grid { grid-template-columns: 1fr; }
   .sv6-aside { display: none; }
