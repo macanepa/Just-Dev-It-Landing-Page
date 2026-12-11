@@ -37,11 +37,11 @@ def _subset(ttf: pathlib.Path, texto: str) -> str:
 
 
 def caras_poppins(texto_pagina: str) -> str:
-    """@font-face de Poppins 400/600/800 con los glifos que usa la página (más un juego básico)."""
+    """@font-face de Poppins 400/600 con los glifos que usa la página (más un juego básico)."""
     glifos = set(texto_pagina + "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,;:!?¡¿'\"()%+-/&@#*·→←↗×©áéíóúÁÉÍÓÚñÑüÜ")
     texto = "".join(sorted(c for c in glifos if ord(c) >= 32))
     salida = []
-    for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf"), (800, "Poppins-ExtraBold.ttf")]:
+    for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf")]:
         salida.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{_subset(FUENTES / archivo, texto)}) format('woff2')}}")
     # Respaldo con las medidas de Poppins: el cambio de fuente (swap) no mueve el diseño
     salida.append(FALLBACK)
@@ -110,7 +110,6 @@ PIE = '''    <footer class="site-footer" role="contentinfo">
             <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
         </div>
       </div>
-      <div class="footer-mega" aria-hidden="true"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="" width="1240" height="443" loading="lazy" decoding="async" /></div>
       <div class="footer-bottom">
         <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
         <p>Hecho con 💜 en Chile</p>

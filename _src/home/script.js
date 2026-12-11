@@ -1,134 +1,52 @@
 (function () {
-  // Hero: la aurora y la consola siguen levemente al cursor; el menú cambia de tono sobre la hoja blanca
-  var hero = document.querySelector(".h6");
   var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (hero && !quieto && window.matchMedia("(pointer: fine)").matches) {
-    var hf = 0;
-    hero.addEventListener("pointermove", function (e) {
-      if (hf) return;
-      hf = requestAnimationFrame(function () {
-        var r = hero.getBoundingClientRect();
-        hero.style.setProperty("--px", ((e.clientX - r.left) / r.width - .5).toFixed(3));
-        hero.style.setProperty("--py", ((e.clientY - r.top) / r.height - .5).toFixed(3));
-        hf = 0;
-      });
-    }, { passive: true });
-    hero.addEventListener("pointerleave", function () { hero.style.setProperty("--px", "0"); hero.style.setProperty("--py", "0"); });
-  }
-  var hoja = document.querySelector(".h6-hoja"), cab = document.querySelector(".site-header");
-  if (hoja && cab && "IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) { cab.classList.toggle("sobre-claro", es[0].isIntersecting); }, { rootMargin: "0px 0px -92% 0px" }).observe(hoja);
-  }
 
-  // La demo (pasos y consola) parte recién cuando el visitante llega a ella, y termina sola
-  var demo = document.querySelector(".dem5");
-  if (demo) {
-    var escena = demo.querySelector(".dem5-stage") || demo;
-    if ("IntersectionObserver" in window && !quieto) {
-      var od = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { demo.classList.add("ver"); od.disconnect(); } }, { threshold: .4 });
-      od.observe(escena);
-    } else { demo.classList.add("ver"); }
-  }
-
-  // Manifiesto: al entrar, las palabras se encienden en orden por tiempo (no por scroll)
-  var man = document.querySelector(".man5");
-  if (man && "IntersectionObserver" in window && !quieto && man.getBoundingClientRect().top > window.innerHeight * .6) {
-    man.querySelectorAll(".man5-text .w").forEach(function (w, i) { w.style.setProperty("--i", i); });
-    man.classList.add("espera");
-    var om = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { man.classList.remove("espera"); om.disconnect(); } }, { rootMargin: "0px 0px -30% 0px" });
-    om.observe(man);
-  }
-
-  // Asterisco de Just Dev It hecho de puntos de datos: se arma al cargar, recibe datos desde las fuentes y reacciona al cursor.
-  // Nunca depende del scroll: quieto o en movimiento, siempre se lee el asterisco.
-  var lienzo = document.querySelector(".h6-iso");
-  if (lienzo && lienzo.getContext && hero) {
-    var iniciar = function () {
-      var caja = lienzo.parentNode, ctx = lienzo.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      var W = 0, H = 0, P = [], F = [], FU = [], t0 = performance.now(), ult = 0, vis = true, vivo = true, raf = 0, ptr = { x: -1e4, y: -1e4 };
-      var POLI = [[14.65,12.01,0,26.67,28.43,55.09,38.68,65.34,28.43,75.89,0,104.32,14.65,118.97,43.08,90.55,53.33,79.99,57.73,75.89,63.88,69.74,67.98,65.34,63.88,61.24,57.73,55.09,53.33,50.69,43.08,40.44],
-        [72.67,0,51.87,0,51.87,40.44,62.12,50.69,66.52,55.09,72.67,61.24,76.77,65.34,72.67,69.74,66.52,75.89,62.12,79.99,51.87,90.55,51.87,130.98,72.67,130.98,72.67,90.55,101.1,118.97,115.75,104.32,87.33,75.89,127.76,75.89,127.76,55.09,87.33,55.09,115.75,26.67,101.1,12.01,72.67,40.44]];
-      var TONOS = ["76,29,149", "109,40,217", "155,97,164", "14,116,144", "4,150,130"];
-      function preparar() {
-        var r = caja.getBoundingClientRect();
-        W = r.width; H = r.height;
-        lienzo.width = Math.round(W * dpr); lienzo.height = Math.round(H * dpr);
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        var lado = Math.min(W, H) * .8, esc = lado / 131, ox = (W - 128 * esc) / 2, oy = (H - 131 * esc) / 2;
-        var off = document.createElement("canvas"), oc = off.getContext("2d"), S = Math.ceil(lado) + 4;
-        off.width = S; off.height = S;
-        oc.fillStyle = "#000";
-        POLI.forEach(function (p) { oc.beginPath(); oc.moveTo(p[0] * esc, p[1] * esc); for (var i = 2; i < p.length; i += 2) oc.lineTo(p[i] * esc, p[i + 1] * esc); oc.closePath(); oc.fill(); });
-        var dat = oc.getImageData(0, 0, S, S).data, cand = [], paso = Math.max(2, Math.round(lado / (W < 600 ? 78 : 112)));
-        for (var y = 0; y < S; y += paso) for (var x = 0; x < S; x += paso) if (dat[(y * S + x) * 4 + 3] > 120) cand.push([x, y]);
-        var max = W < 600 ? 1500 : 3200;
-        while (cand.length > max) cand.splice(Math.floor(Math.random() * cand.length), 1);
-        P = cand.map(function (c) {
-          var tx = ox + c[0] + (Math.random() - .5) * paso * .8, ty = oy + c[1] + (Math.random() - .5) * paso * .8;
-          var ang = Math.random() * 6.2832, dist = (.6 + Math.random()) * Math.max(W, H);
-          return { x: W / 2 + Math.cos(ang) * dist, y: H / 2 + Math.sin(ang) * dist, vx: 0, vy: 0, tx: tx, ty: ty,
-            f: Math.random() * 6.28, s: Math.random() * 1.1 + 1.7, k: Math.min(4, Math.floor((c[0] / S) * 5)), d: Math.random() * .5 };
-        });
-        // fuentes: el centro de cada etiqueta, en coordenadas del lienzo
-        F = [].map.call(caja.querySelectorAll(".h6-src"), function (e) { var q = e.getBoundingClientRect(); return [q.left - r.left + q.width / 2, q.top - r.top + q.height / 2]; });
-        FU = [];
-      }
-      function dibujar(ahora) {
-        raf = 0;
-        if (!vis || !vivo) return;
-        var t = (ahora - t0) / 1000, dt = Math.min(.05, ult ? (ahora - ult) / 1000 : .016); ult = ahora;
-        ctx.clearRect(0, 0, W, H);
-        // onda de luz lenta que recorre el asterisco: le da vida sin moverlo de su forma
-        var onda = (t * .32) % 1.6 - .3, lotes = [[], [], [], [], []], vivos = [], i, p, ax, ay, ddx, ddy, d2;
-        for (i = 0; i < P.length; i++) {
-          p = P[i];
-          if (t < p.d && !quieto) continue;
-          ax = (p.tx + Math.sin(t * 1.3 + p.f) * 1.4 - p.x) * .045; ay = (p.ty + Math.cos(t * 1.1 + p.f) * 1.4 - p.y) * .045;
-          ddx = p.x - ptr.x; ddy = p.y - ptr.y; d2 = ddx * ddx + ddy * ddy;
-          if (d2 < 8100) { var dn = Math.sqrt(d2) || 1, fz = (1 - dn / 90) * 2.6; ax += ddx / dn * fz; ay += ddy / dn * fz; }
-          p.vx = (p.vx + ax) * .84; p.vy = (p.vy + ay) * .84;
-          p.x += p.vx; p.y += p.vy;
-          if (Math.abs((p.tx + p.ty) / (W + H) - onda) < .045) vivos.push(p); else lotes[p.k].push(p);
-        }
-        for (var k = 0; k < 5; k++) {
-          ctx.fillStyle = "rgba(" + TONOS[k] + ",.92)";
-          var L = lotes[k];
-          for (i = 0; i < L.length; i++) ctx.fillRect(L[i].x, L[i].y, L[i].s, L[i].s);
-        }
-        ctx.fillStyle = "rgba(4,199,170,.95)";
-        for (i = 0; i < vivos.length; i++) ctx.fillRect(vivos[i].x - .6, vivos[i].y - .6, vivos[i].s + 1.2, vivos[i].s + 1.2);
-        // datos que viajan desde cada fuente hasta un punto del asterisco
-        if (F.length && t > 1.4 && !quieto) {
-          if (FU.length < 60 && Math.random() < dt * 22) {
-            var o = F[Math.floor(Math.random() * F.length)], dest = P[Math.floor(Math.random() * P.length)];
-            FU.push({ x0: o[0], y0: o[1], x1: dest.tx, y1: dest.ty, cx: (o[0] + dest.tx) / 2 + (Math.random() - .5) * W * .25, cy: (o[1] + dest.ty) / 2 + (Math.random() - .5) * H * .25, u: 0, v: .45 + Math.random() * .35, k: dest.k });
-          }
-          for (i = FU.length - 1; i >= 0; i--) {
-            var q = FU[i]; q.u += dt * q.v;
-            if (q.u >= 1) { FU.splice(i, 1); continue; }
-            var e = q.u < .5 ? 2 * q.u * q.u : 1 - Math.pow(-2 * q.u + 2, 2) / 2, m = 1 - e;
-            var x = m * m * q.x0 + 2 * m * e * q.cx + e * e * q.x1, y = m * m * q.y0 + 2 * m * e * q.cy + e * e * q.y1;
-            ctx.fillStyle = "rgba(" + TONOS[q.k] + "," + (Math.sin(q.u * Math.PI) * .9).toFixed(2) + ")";
-            ctx.fillRect(x, y, 2.4, 2.4);
-          }
-        }
-        if (!quieto) raf = requestAnimationFrame(dibujar);
-      }
-      function seguir() { if (!raf && vis && vivo) { ult = 0; raf = requestAnimationFrame(dibujar); } }
-      preparar();
-      if (quieto) { P.forEach(function (p) { p.x = p.tx; p.y = p.ty; p.d = 0; }); }
-      caja.classList.add("on");
-      if (window.matchMedia("(pointer: fine)").matches && !quieto) {
-        caja.addEventListener("pointermove", function (e) { var r = lienzo.getBoundingClientRect(); ptr.x = e.clientX - r.left; ptr.y = e.clientY - r.top; }, { passive: true });
-        caja.addEventListener("pointerleave", function () { ptr.x = ptr.y = -1e4; });
-      }
-      new IntersectionObserver(function (es) { vis = es[0].isIntersecting; seguir(); }).observe(caja);
-      document.addEventListener("visibilitychange", function () { vivo = !document.hidden; seguir(); });
-      var rt = 0;
-      window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { preparar(); P.forEach(function (p) { p.x = p.tx; p.y = p.ty; p.d = 0; }); seguir(); }, 200); });
-      seguir();
+  // Hero: la consola de Claude responde, una tras otra, tres preguntas de una empresa (textos traducibles en .h8-esc)
+  var chat = document.querySelector(".h8-chat");
+  if (chat) {
+    var qEl = chat.querySelector(".h8-q"), tEl = chat.querySelector(".h8-tools"), aEl = chat.querySelector(".h8-a");
+    var fuentes = document.querySelectorAll(".h8-src span"), esc = document.querySelectorAll(".h8-esc > div"), timers = [], corriendo = false;
+    var leer = function (n) {
+      var d = esc[n % esc.length], v = [].map.call(d.querySelectorAll("span"), function (x) { return x.textContent; });
+      return { q: v[0], t: [[d.getAttribute("data-s1"), v[1], v[2]], [d.getAttribute("data-s2"), v[3], v[4]]], a: v[5], c: [v[6], v[7]] };
     };
-    if ("requestIdleCallback" in window) requestIdleCallback(iniciar, { timeout: 900 }); else setTimeout(iniciar, 400);
+    var luz = function (k) { fuentes.forEach(function (f) { f.classList.toggle("on", f.getAttribute("data-s") === k); }); };
+    var luego = function (ms, f) { timers.push(setTimeout(f, ms)); };
+    var span = function (cls, txt) { var e = document.createElement("span"); if (cls) e.className = cls; e.textContent = txt; return e; };
+    var citas = function (e) { var c = document.createElement("div"); c.className = "h8-c"; e.c.forEach(function (x) { c.appendChild(span("", x)); }); return c; };
+    var herr = function (x) { var e = span("h8-tool", ""), em = document.createElement("em"); e.appendChild(document.createElement("i")); e.appendChild(document.createTextNode(x[1] + " ")); em.textContent = x[2]; e.appendChild(em); return e; };
+    var correr = function (n, primera) {
+      var e = leer(n), t = 0;
+      chat.classList.remove("sale"); tEl.textContent = ""; aEl.textContent = ""; luz("");
+      if (primera) { qEl.textContent = e.q; t = 300; }
+      else {
+        var k = 0, cur = span("cur", "");
+        (function tipear() { k++; qEl.textContent = e.q.slice(0, k); qEl.appendChild(cur); if (k < e.q.length) luego(24, tipear); })();
+        t = e.q.length * 24 + 350;
+      }
+      luego(t, function () { qEl.textContent = e.q; });
+      e.t.forEach(function (x, j) {
+        luego(t + j * 650, function () { luz(x[0]); var h = herr(x); tEl.appendChild(h); luego(520, function () { h.classList.add("ok"); }); });
+      });
+      t += e.t.length * 650 + 300;
+      var pal = e.a.split(" ");
+      luego(t, function () {
+        luz(""); var k2 = 0;
+        (function fluir() { k2++; aEl.textContent = pal.slice(0, k2).join(" "); if (k2 < pal.length) luego(32, fluir); else aEl.appendChild(citas(e)); })();
+      });
+      t += pal.length * 32 + 4400;
+      luego(t, function () { chat.classList.add("sale"); });
+      luego(t + 450, function () { correr(n + 1, false); });
+    };
+    var parar = function () { timers.forEach(clearTimeout); timers = []; corriendo = false; };
+    var partir = function () { if (!corriendo) { corriendo = true; correr(0, true); } };
+    if (!quieto && esc.length) {
+      // parte cuando la consola está en pantalla y se detiene fuera de ella o con la pestaña oculta
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) { if (es[0].isIntersecting && !document.hidden) partir(); else parar(); }).observe(chat);
+      } else { partir(); }
+      document.addEventListener("visibilitychange", function () { if (document.hidden) parar(); });
+    }
   }
 
   // Servicios: el índice marca el servicio en pantalla y los puntos cambian de forma (asterisco, código, datos, ciclo, chat, documento)
@@ -154,7 +72,7 @@
     if (cv && cv.getContext && cv.offsetParent !== null) {
       var arrancar = function () {
         var cx = cv.getContext("2d"), dp = Math.min(window.devicePixelRatio || 1, 1.5), L = 0, N = 1300, PT = [], FORMAS = {}, verlo = false, rf = 0, tt0 = performance.now(), pm = { x: -1e4, y: -1e4 };
-        var COL = ["196,139,208", "170,120,200", "140,140,210", "60,200,190", "38,224,192"];
+        var COL = sv.classList.contains("sec-claro") ? ["109,40,217", "124,58,237", "155,97,164", "8,145,178", "4,150,130"] : ["196,139,208", "170,120,200", "140,140,210", "60,200,190", "38,224,192"];
         var POL = POLI_JDI();
         function dibujarForma(nombre, c, S) {
           c.fillStyle = c.strokeStyle = "#000"; c.lineJoin = "miter"; c.lineCap = "butt";

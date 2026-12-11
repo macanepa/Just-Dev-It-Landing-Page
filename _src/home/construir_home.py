@@ -1,7 +1,7 @@
 """Arma index.html del home v5 desde _src/home/ (body.html, home.css, script.js, en.json).
 
 Conserva del index.html actual todo el <head> salvo los <style> (metas, schema, GTM) y el noscript
-de GTM. Incrusta Poppins 400/600/800 subseteada a los glifos que usa la página (es y en) y escribe
+de GTM. Incrusta Poppins 400/600 subseteada a los glifos que usa la página (es y en) y escribe
 el bloque home5 de config/translations.js: el español sale del propio HTML (una sola fuente) y el
 inglés de en.json. Después corre _src/inyectar_v4.py para la capa común.
 
@@ -134,7 +134,7 @@ def main() -> None:
     glifos = set(cuerpo + t + "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .,;:!?¡¿'\"()%+-/&@#*·→←↗×©")
     texto = "".join(sorted(c for c in glifos if ord(c) >= 32))
     caras = []
-    for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf"), (800, "Poppins-ExtraBold.ttf")]:
+    for peso, archivo in [(400, "Poppins-Regular.ttf"), (600, "Poppins-SemiBold.ttf")]:
         b64 = subset_base64(FUENTES / archivo, texto)
         caras.append(f"@font-face{{font-family:'Poppins';font-style:normal;font-weight:{peso};font-display:swap;src:url(data:font/woff2;base64,{b64}) format('woff2')}}")
     # 500 se pide en el menú: lo resuelve la de 400 con síntesis desactivada

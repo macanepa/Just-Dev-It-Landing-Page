@@ -15,39 +15,52 @@ const translations = {
       "hero": {
         "pillTag": "Nuevo",
         "lead": "Construimos software a medida y la capa de contexto que conecta la IA con los datos de tu empresa. <strong>Trabajas directo con quienes lo programan.</strong>",
-        "ctaSecondary": "Conoce Context Core",
-        "srcMail": "Correo",
-        "cue": "Baja para sumergirte"
+        "ctaSecondary": "Conoce Context Core"
+      },
+      "console": {
+        "bar": "Claude · conectado a tu Context Core",
+        "foot": "Solo lectura, con los permisos que cada persona ya tiene",
+        "ej": "Ejemplo",
+        "sP": "Planillas",
+        "sC": "Correo",
+        "e1q": "¿Qué contratos con proveedores vencen este trimestre?",
+        "e1t1": "Consultando el ERP",
+        "e1s1": "proveedores",
+        "e1t2": "Leyendo contratos en Drive",
+        "e1s2": "cláusulas",
+        "e1a": "Vencen cuatro contratos este trimestre. Te dejo el responsable y la cláusula de renovación de cada uno.",
+        "e1c1": "[1] Contrato marco · Drive",
+        "e1c2": "[2] Maestro de proveedores · ERP",
+        "e2q": "¿Cómo cerró el mes la sociedad 2 contra el presupuesto?",
+        "e2t1": "Leyendo el cierre contable",
+        "e2s1": "sociedad 2",
+        "e2t2": "Cruzando con el presupuesto",
+        "e2s2": "planillas",
+        "e2a": "Las ventas quedaron sobre el presupuesto y los gastos bajo lo planificado. Te dejo el detalle por cuenta.",
+        "e2c1": "[1] Cierre contable · ERP",
+        "e2c2": "[2] Presupuesto anual · Planillas",
+        "e3q": "¿Qué clientes no han respondido la última cotización?",
+        "e3t1": "Revisando oportunidades abiertas",
+        "e3s1": "CRM",
+        "e3t2": "Buscando la última respuesta",
+        "e3s2": "correo",
+        "e3a": "Son seis clientes. Te los ordeno por monto y te dejo el último correo de cada uno.",
+        "e3c1": "[1] Oportunidades · CRM",
+        "e3c2": "[2] Correo de ventas"
       },
       "trust": "Han confiado en nosotros",
       "man": {
         "kicker": "Por qué Context Core",
-        "text": "<span class=\"w\">Hoy</span> <span class=\"w\">la</span> <span class=\"w\">IA</span> <span class=\"w\">es</span> <span class=\"w\">un</span> <span class=\"w\">experto</span> <span class=\"w\">que</span> <span class=\"w\">no</span> <span class=\"w\">sabe</span> <span class=\"w\">nada</span> <span class=\"w\">de</span> <span class=\"w\">tu</span> <span class=\"w\">empresa.</span> <span class=\"w\">Nosotros</span> <span class=\"w\">le</span> <span class=\"g\"><span class=\"w\">damos</span> <span class=\"w\">el</span> <span class=\"w\">contexto:</span></span> <span class=\"w\">tus</span> <span class=\"w\">datos,</span> <span class=\"w\">tus</span> <span class=\"w\">documentos</span> <span class=\"w\">y</span> <span class=\"w\">tus</span> <span class=\"w\">procesos,</span> <span class=\"w\">con</span> <span class=\"w\">los</span> <span class=\"w\">permisos</span> <span class=\"w\">que</span> <span class=\"w\">cada</span> <span class=\"w\">persona</span> <span class=\"w\">ya</span> <span class=\"w\">tiene.</span>"
-      },
-      "demo": {
-        "kicker": "Así se ve",
-        "title": "Pregúntale a tu empresa, <span class=\"grad\">como a un colega</span>",
-        "sub": "Tu equipo pregunta en palabras simples desde Claude o ChatGPT. La IA consulta tus sistemas con los permisos de cada persona y responde citando la fuente.",
-        "s1": "Preguntas en Claude o ChatGPT, en palabras simples.",
-        "s2": "Context Core consulta tus sistemas con los permisos de cada persona.",
-        "s3": "La respuesta llega con la fuente de cada dato."
-      },
-      "console": {
-        "bar": "Claude · conectado a tu Context Core",
-        "q": "¿Qué contratos con proveedores vencen este trimestre y quién es el responsable de cada uno?",
-        "t1": "Consultando el ERP",
-        "t1s": "proveedores",
-        "t2": "Leyendo contratos en Drive",
-        "t2s": "cláusulas",
-        "t3": "Cruzando con el CRM",
-        "t3s": "responsables",
-        "a": "Encontré los contratos que vencen este trimestre. Te los dejo con su responsable y la cláusula de renovación de cada uno.",
-        "c1": "[1] Contrato marco de proveedores",
-        "c2": "[2] ERP · maestro de proveedores",
-        "foot": "Solo lectura, con los permisos que cada persona ya tiene"
+        "t1": "La IA no conoce tu empresa.",
+        "t2": "Nosotros le damos el contexto.",
+        "p1t": "Tus datos",
+        "p1": "ERP, CRM, planillas y bases de datos, consultados cuando alguien pregunta.",
+        "p2t": "Tus documentos",
+        "p2": "Contratos, políticas, actas y correos. Cada respuesta dice de dónde sale.",
+        "p3t": "Tus permisos",
+        "p3": "Cada persona ve solo lo que ya puede ver, y nada se modifica en tus sistemas."
       },
       "services": {
-        "ccLink": "Ver Context Core",
         "kicker": "Qué hacemos",
         "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
         "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
@@ -60,6 +73,7 @@ const translations = {
         "ccChip1": "Solo lectura",
         "ccChip2": "Permisos de cada persona",
         "ccChip3": "Cada respuesta con su fuente",
+        "ccLink": "Ver Context Core",
         "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
         "swC1": "Aplicaciones web",
         "swC2": "APIs e integraciones",
@@ -682,23 +696,38 @@ const translations = {
       "hero": {
         "pillTag": "New",
         "lead": "We build custom software and the context layer that connects AI to your company's data. <strong>You work directly with the people who write the code.</strong>",
-        "ctaSecondary": "Discover Context Core",
-        "cue": "Scroll to dive in",
-        "srcMail": "Email"
+        "ctaSecondary": "Discover Context Core"
       },
       "console": {
         "bar": "Claude · connected to your Context Core",
-        "q": "Which supplier contracts expire this quarter, and who owns each one?",
-        "t1": "Querying the ERP",
-        "t1s": "suppliers",
-        "t2": "Reading contracts in Drive",
-        "t2s": "clauses",
-        "t3": "Cross-checking the CRM",
-        "t3s": "owners",
-        "a": "I found the contracts that expire this quarter. Here they are with their owner and the renewal clause of each one.",
-        "c1": "[1] Supplier master agreement",
-        "c2": "[2] ERP · supplier master data",
-        "foot": "Read-only, with the permissions each person already has"
+        "foot": "Read-only, with the permissions each person already has",
+        "ej": "Example",
+        "sP": "Spreadsheets",
+        "sC": "Email",
+        "e1q": "Which supplier contracts expire this quarter?",
+        "e1t1": "Querying the ERP",
+        "e1s1": "suppliers",
+        "e1t2": "Reading contracts in Drive",
+        "e1s2": "clauses",
+        "e1a": "Four contracts expire this quarter. Here is the owner and the renewal clause of each one.",
+        "e1c1": "[1] Master agreement · Drive",
+        "e1c2": "[2] Supplier master · ERP",
+        "e2q": "How did company 2 close the month against budget?",
+        "e2t1": "Reading the accounting close",
+        "e2s1": "company 2",
+        "e2t2": "Comparing with the budget",
+        "e2s2": "spreadsheets",
+        "e2a": "Sales came in above budget and expenses below plan. Here is the detail by account.",
+        "e2c1": "[1] Accounting close · ERP",
+        "e2c2": "[2] Annual budget · Spreadsheets",
+        "e3q": "Which clients haven't answered our last quote?",
+        "e3t1": "Reviewing open opportunities",
+        "e3s1": "CRM",
+        "e3t2": "Looking for the last reply",
+        "e3s2": "email",
+        "e3a": "Six clients. I sorted them by amount and added the last email from each one.",
+        "e3c1": "[1] Opportunities · CRM",
+        "e3c2": "[2] Sales inbox"
       },
       "trust": "Trusted by",
       "services": {
@@ -811,18 +840,17 @@ const translations = {
       },
       "man": {
         "kicker": "Why Context Core",
-        "text": "<span class=\"w\">Today</span> <span class=\"w\">AI</span> <span class=\"w\">is</span> <span class=\"w\">an</span> <span class=\"w\">expert</span> <span class=\"w\">who</span> <span class=\"w\">knows</span> <span class=\"w\">nothing</span> <span class=\"w\">about</span> <span class=\"w\">your</span> <span class=\"w\">company.</span> <span class=\"w\">We</span> <span class=\"g\"><span class=\"w\">give</span> <span class=\"w\">it</span> <span class=\"w\">the</span> <span class=\"w\">context:</span></span> <span class=\"w\">your</span> <span class=\"w\">data,</span> <span class=\"w\">your</span> <span class=\"w\">documents</span> <span class=\"w\">and</span> <span class=\"w\">your</span> <span class=\"w\">processes,</span> <span class=\"w\">with</span> <span class=\"w g\">the</span> <span class=\"w\">permissions</span> <span class=\"w\">each</span> <span class=\"w\">person</span> <span class=\"w\">already</span> <span class=\"w\">has.</span>"
+        "t1": "AI doesn't know your company.",
+        "t2": "We give it the context.",
+        "p1t": "Your data",
+        "p1": "ERP, CRM, spreadsheets and databases, queried when someone asks.",
+        "p2t": "Your documents",
+        "p2": "Contracts, policies, minutes and email. Every answer says where it comes from.",
+        "p3t": "Your permissions",
+        "p3": "Each person sees only what they can already see, and nothing changes in your systems."
       },
       "ct": {
         "who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
-      },
-      "demo": {
-        "kicker": "What it looks like",
-        "title": "Ask your company, <span class=\"grad\">like you would ask a colleague</span>",
-        "sub": "Your team asks in plain words from Claude or ChatGPT. The AI queries your systems with each person's permissions and answers citing the source.",
-        "s1": "You ask in Claude or ChatGPT, in plain words.",
-        "s2": "Context Core queries your systems with each person's permissions.",
-        "s3": "The answer comes with the source of every figure."
       }
     },
     // home5:fin
