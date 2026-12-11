@@ -1,0 +1,76 @@
+{
+  "slug": "como-construimos-conector-ia-data-inmobiliaria",
+  "title": "El conector de IA de Data Inmobiliaria, por dentro | Just Dev It",
+  "h1": "Cómo construimos el conector de IA de Data Inmobiliaria",
+  "description": "El caso técnico del servidor MCP que conecta Claude y ChatGPT con los datos del mercado inmobiliario chileno: arquitectura, herramientas, costos y aprendizajes.",
+  "kicker": "Caso técnico · MCP",
+  "cover": "mcp",
+  "date": "2026-12-10",
+  "lead": "<p>Data Inmobiliaria reúne en un solo lugar los datos públicos del mercado inmobiliario chileno: <strong>9,6 millones de roles del SII</strong>, las compraventas inscritas en los Conservadores desde 1998 y los avisos de los portales. Durante años, sacarle una respuesta a esos datos exigía planillas o un analista que supiera SQL. Con el conector de IA, cualquier persona le pregunta en palabras simples desde Claude o ChatGPT.</p><p>Este es el caso técnico: cómo está armado, qué decisiones tomamos y qué aprendimos al ponerlo en producción.</p>",
+  "sections": [
+    {
+      "h2": "Qué es el conector y cómo se usa",
+      "html": "<p>El conector es un <strong>servidor MCP</strong> (Model Context Protocol) público, en <code>mcp.datainmobiliaria.cl</code>. MCP es el estándar abierto que usan Claude y ChatGPT para conectarse con datos y sistemas externos: el servidor ofrece un conjunto de herramientas y el modelo decide cuál usar para responder cada pregunta.</p><p>Para usarlo, la persona agrega la dirección del conector en Claude o en ChatGPT y entra con su cuenta de Data Inmobiliaria. Desde ahí pregunta por una dirección, una comuna o un tipo de propiedad: cuánto se transó, a qué precio por metro cuadrado, qué dice la normativa del terreno o cuál es su valor estimado. Data Inmobiliaria tiene un plan gratuito y planes pagados.</p>"
+    },
+    {
+      "h2": "La arquitectura, en cuatro capas",
+      "html": "<p>El conector no le entrega la base de datos al modelo. Le entrega una forma ordenada de preguntarle:</p><ul><li><strong>Datos.</strong> Las fuentes oficiales (SII, Conservadores y portales) se consolidan en un data warehouse en BigQuery, con vistas preparadas para consulta. El conector lee esas vistas y nunca escribe sobre ellas.</li><li><strong>Catálogo.</strong> Antes de responder, el modelo lee un catálogo que describe cada tabla y columna, los conceptos del dominio (qué es un ROL, cómo se cuentan los períodos) y qué fuente usar para cada tipo de pregunta.</li><li><strong>Herramientas.</strong> Una consulta flexible con estimación previa de costo y, al lado, herramientas específicas para lo que no conviene resolver con una consulta libre: identificar un ROL, la ficha y las contribuciones de una propiedad, el detalle de sus ventas, la tasación automática, la normativa del Plan Regulador, imágenes de fachada y satelitales, e isócronas de tiempo de viaje.</li><li><strong>Control.</strong> Cada llamada pasa por la cuenta de la persona: cuotas según su plan, un tope por consulta y un registro de uso.</li></ul>"
+    },
+    {
+      "h2": "Seis decisiones de diseño que hicieron la diferencia",
+      "html": "<p><strong>1. El catálogo va primero.</strong> Un modelo que no sabe qué hay en la base inventa columnas. Por eso la primera llamada de cada conversación es al catálogo, y las demás herramientas no responden hasta que el modelo lo leyó.</p><p><strong>2. Consulta flexible, pero con freno.</strong> Una consulta flexible permite responder preguntas que nadie anticipó. Para que eso no se vuelva caro, cada consulta se estima antes de correr y tiene un tope de volumen.</p><p><strong>3. Herramientas propias donde una consulta libre se equivoca.</strong> Identificar un ROL a partir de una dirección, tasar una propiedad o leer la normativa de un terreno son tareas con reglas propias. Para esas hay herramientas dedicadas, con su método documentado.</p><p><strong>4. Hablar como persona.</strong> Quienes usan el conector son corredores, abogados, inversionistas o dueños de propiedades. Las instrucciones del servidor le piden al modelo responder en lenguaje cotidiano, sin mostrar tablas, códigos ni consultas, y traducir cada código a un nombre legible.</p><p><strong>5. Preguntar antes de suponer.</strong> Cuando una pregunta admite varias lecturas, como precio transado, avalúo fiscal o precio pedido en avisos, el modelo propone una interpretación y un par de alternativas antes de ejecutar.</p><p><strong>6. Lo del usuario, también.</strong> El conector lee y guarda lo que la persona tiene en la plataforma, como favoritos y zonas dibujadas en el mapa, para que la conversación parta de su propio trabajo.</p>"
+    },
+    {
+      "h2": "Lo que aprendimos al ponerlo en producción",
+      "html": "<ul><li><strong>El catálogo pesa tanto como el modelo.</strong> Si una tabla o un concepto está mal descrito, la respuesta sale mal aunque el modelo sea bueno. Mantener el catálogo es parte del producto, no documentación aparte.</li><li><strong>El costo se diseña desde el principio.</strong> Estimación previa, topes por consulta y cuotas por plan permiten ofrecer un plan gratuito sin perder el control del gasto.</li><li><strong>La frontera entre conversar y calcular tiene que ser explícita.</strong> El modelo redacta; los números salen de la base. Esa regla es la que hace que las respuestas se puedan revisar.</li><li><strong>Un mismo servidor sirve para varios asistentes.</strong> El conector funciona con Claude y con ChatGPT, y el chat propio de Data Inmobiliaria consulta por ese mismo conector.</li></ul>"
+    },
+    {
+      "h2": "La misma arquitectura, con los datos de tu empresa",
+      "html": "<p>El conector de Data Inmobiliaria sigue la misma arquitectura que usamos en un <a href=\"/servicios/capa-de-contexto-ia/\">Context Core</a>: los datos se quedan donde están, un catálogo le explica al modelo qué hay, herramientas acotadas definen qué puede hacer y cada respuesta indica de dónde salió. Lo que cambia son las fuentes: en vez del SII y los Conservadores, tu ERP, tu CRM, tus documentos y tus procesos, con los permisos que cada persona ya tiene.</p><p>Si quieres ver el producto completo, revisa el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a>. Si quieres llevar esta arquitectura a tu operación, <a href=\"/#contacto\">conversemos</a>.</p>"
+    }
+  ],
+  "pullquote": "Un buen conector no le abre la base de datos al modelo: le da un catálogo, herramientas acotadas y un freno de costos.",
+  "pullquote_after": 2,
+  "takeaways": [
+    "El conector de Data Inmobiliaria es un servidor MCP público que conecta Claude y ChatGPT con 9,6 millones de roles del SII y las compraventas desde 1998.",
+    "Está armado en cuatro capas: datos de solo lectura, catálogo, herramientas y control por cuenta.",
+    "El catálogo va primero: el modelo lo lee antes de usar cualquier otra herramienta.",
+    "Las consultas flexibles se estiman antes de correr y tienen tope; lo que tiene reglas propias usa herramientas dedicadas.",
+    "La misma arquitectura es la base de un Context Core sobre los datos de tu empresa."
+  ],
+  "faqs": [
+    [
+      "¿Qué es el conector de IA de Data Inmobiliaria?",
+      "Es un servidor MCP que permite consultar los datos de Data Inmobiliaria desde Claude o ChatGPT en palabras simples: transacciones, precios, normativa y valor estimado de propiedades en Chile."
+    ],
+    [
+      "¿Necesito saber SQL para usarlo?",
+      "No. Preguntas en lenguaje cotidiano y el modelo decide qué herramienta usar. Las consultas y las tablas quedan fuera de la conversación."
+    ],
+    [
+      "¿Funciona con ChatGPT?",
+      "Sí. MCP es un estándar abierto y el conector funciona con Claude y con ChatGPT. Cada asistente tiene su forma de agregar un conector y Data Inmobiliaria tiene una guía para cada uno."
+    ],
+    [
+      "¿El conector es gratis?",
+      "Para usarlo necesitas una cuenta de Data Inmobiliaria. Data Inmobiliaria tiene un plan gratuito y planes pagados; el detalle está en datainmobiliaria.cl."
+    ],
+    [
+      "¿Pueden construir algo así con los datos de mi empresa?",
+      "Sí. Es lo que hacemos con un Context Core: la misma arquitectura sobre tu ERP, tu CRM y tus documentos, montada en tu infraestructura y con los permisos de cada persona."
+    ]
+  ],
+  "related": [
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "rag-documentos-internos-empresa",
+    "pipeline-datos-sii-conservador-bienes-raices"
+  ],
+  "dek": "El servidor MCP que conecta Claude y ChatGPT con los datos del mercado inmobiliario chileno: cómo está armado y qué aprendimos en producción.",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "caso",
+    "agentes"
+  ],
+  "modified": "2026-12-11"
+}

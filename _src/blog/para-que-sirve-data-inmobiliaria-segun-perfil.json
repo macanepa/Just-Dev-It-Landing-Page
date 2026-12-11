@@ -1,0 +1,97 @@
+{
+  "slug": "para-que-sirve-data-inmobiliaria-segun-perfil",
+  "title": "Para qué sirve Data Inmobiliaria por perfil | Just Dev It",
+  "h1": "Para qué sirve Data Inmobiliaria según tu perfil: siete usos con ejemplos",
+  "description": "Cómo usan Data Inmobiliaria corredores, tasadores, inversionistas, propietarios, abogados, inmobiliarias y bancos: qué resuelve, qué herramienta y un ejemplo.",
+  "dek": "Corredores, tasadores, inversionistas, propietarios, abogados, inmobiliarias, bancos y fondos: qué pregunta resuelve cada uno y con qué parte de la plataforma.",
+  "kicker": "Data Inmobiliaria · Usos por perfil",
+  "cover": "mcp",
+  "date": "2026-12-11",
+  "modified": "2026-12-11",
+  "tema": "datos",
+  "next": [
+    "caso",
+    "cc",
+    "datos"
+  ],
+  "lead": "<p><a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">Data Inmobiliaria</a> es la plataforma de datos del mercado inmobiliario chileno que construimos y operamos en Just Dev It. Reúne 9,6 millones de roles del SII en 346 comunas, las compraventas inscritas en los Conservadores desde 1998, la normativa de los planes reguladores y los avisos de los portales.</p><p>Con la misma base se responden preguntas muy distintas. Un corredor busca comparables para fijar un precio y un abogado ubica las inscripciones de un rol. Esta guía recorre siete perfiles: qué pregunta resuelve cada uno, qué parte de la plataforma usa y un ejemplo concreto.</p>",
+  "sections": [
+    {
+      "h2": "Las piezas de Data Inmobiliaria, en una línea cada una",
+      "html": "<p>Data Inmobiliaria tiene estas piezas, que se combinan según lo que necesites:</p><ul><li><strong>Ficha de la propiedad:</strong> todo lo de un rol en una página: avalúo, contribuciones, construcción, ventas inscritas, copropiedad, mercado de la zona y normativa del terreno. La explicamos dato por dato en <a href=\"/blog/como-leer-ficha-propiedad-avaluo-fiscal-rol/\">cómo leer la ficha de una propiedad</a>.</li><li><strong>Detalle de publicación:</strong> el precio de un aviso y su historial de cambios.</li><li><strong>Mapa:</strong> dibujas un polígono, un rectángulo o un círculo, o pides una isócrona (hasta dónde llegas en 5 a 60 minutos caminando o en auto), y ves las ventas, la oferta o el catastro de esa área con sus estadísticas: promedio, mediana, cuartiles y dispersión del UF/m². Los registros se descargan a Excel.</li><li><strong>Zonas comparadas:</strong> zonas en el mismo mapa, lado a lado, cada una con su distribución de precios.</li><li><strong>Mi espacio:</strong> las propiedades favoritas y los polígonos que guardas tú y tu organización, para volver a ellos.</li><li><strong>Chat de Data Inmobiliaria:</strong> le escribes en tus palabras y responde con los datos de la plataforma.</li><li><strong>Conector de IA:</strong> conectas Claude, ChatGPT o Gemini y le preguntas desde tu propio asistente. Lee también lo que guardaste en Mi espacio.</li></ul><p>Hay un plan gratuito y planes pagados. El detalle está en Planes y precios de <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>. Las empresas tienen también API e integración con sus herramientas de análisis.</p>"
+    },
+    {
+      "h2": "Corredores: un precio de publicación que puedes defender",
+      "html": "<p>A un corredor, Data Inmobiliaria le sirve para fijar el precio de publicación con ventas reales y mostrarle al dueño de dónde sale.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿a cuánto se vendieron de verdad las propiedades parecidas y cuánto piden los avisos de la zona?</li><li><strong>Qué usa:</strong> la ficha, con sus pestañas Copropiedad y Mercado; Detalle de publicación para el historial de los avisos; el chat; el enlace para compartir la ficha y Mi espacio para su cartera.</li><li><strong>Ejemplo:</strong> un dueño en Ñuñoa quiere publicar su departamento más caro de lo que sugieren las ventas. Le preguntas al chat, en tus palabras, a cuánto se vendieron los departamentos de ese edificio este año, y revisas la ficha: en Copropiedad, las ventas del mismo edificio, y en Mercado, las del último año en 1.000 metros. Pegas en Detalle de publicación dos avisos parecidos de la zona y ves si han bajado de precio en los últimos meses. Le mandas al dueño el enlace de la ficha, que se abre sin cuenta, y conversan sobre esas cifras.</li></ul>"
+    },
+    {
+      "h2": "Tasadores: comparables y normas para el informe",
+      "html": "<p>Para un tasador, la plataforma acorta la búsqueda de comparables y deja las normas del terreno listas para copiar al informe.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿qué ventas comparables respaldan el valor y qué normas urbanísticas tiene el terreno?</li><li><strong>Qué usa:</strong> la ficha, con la clase, la calidad, el año y la superficie neta del SII y el detalle de cada venta; la pestaña Mercado con filtros de destino, superficie y período; el bloque Normas para tasar y las zonas comparadas del mapa.</li><li><strong>Ejemplo:</strong> para tasar una casa de 140 m² en Maipú, armas la muestra en Mercado: destino habitacional, 1.000 metros, superficie dentro del 30% hacia arriba y hacia abajo, tres años y mediana, con las ventas atípicas fuera. Abres las más cercanas para revisar que su calidad y su año se parezcan a los de la casa. Copias Normas para tasar al informe y lo contrastas con el Certificado de Informaciones Previas. Si el sector cambia de un lado a otro de una avenida, dibujas una zona a cada lado y comparas sus medianas.</li></ul><p>El valor estimado de la ficha es una referencia automática y no reemplaza el informe de un tasador.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/zonas.webp\" alt=\"Dos zonas comparadas en el mapa de Data Inmobiliaria en Las Condes, Zona A y Zona B con 300 ventas cada una; el panel muestra la distribución comparada del UF/m², con medianas de 66,76 y 70,82, y el promedio, mínimo, máximo y cuartiles de cada zona\" width=\"1600\" height=\"936\" loading=\"lazy\" decoding=\"async\" /><figcaption>Zonas comparadas: cada zona con su promedio, mediana, cuartiles y dispersión del UF/m².</figcaption></figure>"
+    },
+    {
+      "h2": "Inversionistas: comparar zonas por precio y arriendo",
+      "html": "<p>Un inversionista usa el mapa para comparar zonas por el precio por metro cuadrado que se paga y por los arriendos que se piden, antes de visitar una sola propiedad.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿en qué sector se compra más barato por m² y cuánto se pide de arriendo alrededor?</li><li><strong>Qué usa:</strong> el mapa con isócronas, las fuentes Ventas y Oferta, las estadísticas de cada zona, Mi espacio y el conector de IA.</li><li><strong>Ejemplo:</strong> dudas entre dos estaciones de metro. En el mapa marcas una isócrona de 10 minutos caminando en cada una y miras la mediana de UF/m² de las ventas habitacionales. Después cambias a Oferta para ver los arriendos publicados en las mismas zonas. Guardas las dos isócronas en Mi espacio y le pides al conector, desde Claude, que compare tus dos zonas guardadas: la mediana de UF/m² de las ventas y la de los arriendos publicados en cada una.</li></ul><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/isocrona.webp\" alt=\"Isócrona de 10 minutos caminando en el centro de Santiago en el mapa de Data Inmobiliaria, con los avisos en oferta dentro del área y el panel de estadísticas del UF/m²; abajo, la sábana de datos con 1.800 registros\" width=\"1568\" height=\"898\" loading=\"lazy\" decoding=\"async\" /><figcaption>Una isócrona de 10 minutos caminando, con los avisos que quedan dentro y sus estadísticas.</figcaption></figure>"
+    },
+    {
+      "h2": "Propietarios que quieren vender o arrendar",
+      "html": "<p>Si tienes una propiedad y quieres venderla o arrendarla, Data Inmobiliaria te da una referencia de precio con datos oficiales antes de hablar con un corredor o publicar.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿cuánto vale mi propiedad, en cuánto podría arrendarla y tengo deudas de contribuciones?</li><li><strong>Qué usa:</strong> la ficha: la tasación estimada, con valor y arriendo; las ventas del edificio o de la zona; las contribuciones y deudas; y Detalle de publicación para los avisos parecidos.</li><li><strong>Ejemplo:</strong> quieres vender tu casa en La Florida. Buscas tu rol, miras el valor y el arriendo estimados como punto de partida y los contrastas con las ventas de casas de tamaño parecido en la pestaña Mercado. Revisas en ver deudas que no haya cuotas vencidas antes de que lo pregunte el comprador. Si tu terreno es grande, la pestaña Normativa te dice cuántos m² más permite construir, un dato que le importa a una inmobiliaria.</li></ul>"
+    },
+    {
+      "h2": "Abogados y estudios de títulos: ubicar las inscripciones",
+      "html": "<p>A un abogado, Data Inmobiliaria le sirve para ubicar las compraventas inscritas de un rol y sus datos de inscripción antes de pedir copias al Conservador.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿qué compraventas tiene inscritas esta propiedad, con qué fojas, número y año, y cómo se pagaron?</li><li><strong>Qué usa:</strong> el historial de ventas de la ficha con su detalle: tipo de operación, inscripción (fojas, número y año), escritura (fecha y repertorio), forma de pago y cuántos vendedores y compradores hubo y en qué proporción. También las contribuciones y deudas y, en las copropiedades del Conservador de Santiago, el número del plano archivado.</li><li><strong>Ejemplo:</strong> antes de un estudio de títulos, revisas el historial del rol y anotas la inscripción de cada compraventa, que la ficha muestra en fojas, número y año. Con eso pides al Conservador las copias exactas que necesitas y ves de entrada si alguna venta fue conjunta con otras propiedades o se pagó con crédito.</li></ul><p>La ficha no muestra hipotecas, gravámenes, prohibiciones ni el dominio vigente. El estudio de títulos se sigue haciendo con los certificados y copias que entrega el Conservador; Data Inmobiliaria te ayuda a llegar con la información ordenada.</p>"
+    },
+    {
+      "h2": "Inmobiliarias: qué se puede construir y a qué precio se vende",
+      "html": "<p>Una inmobiliaria usa la normativa y el mercado juntos: cuánto permite construir un terreno y a qué precio se vende lo que hay alrededor.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿cuántos m² y cuántas viviendas permite este terreno, y a cuánto se venden los departamentos de la zona?</li><li><strong>Qué usa:</strong> la pestaña Normativa, con zona, constructibilidad, ocupación de suelo, altura, densidad, lo construido y lo que queda, y las áreas de riesgo y protección patrimonial del MINVU; la capa de normativa del mapa, que pinta las zonas del plan regulador sobre cada predio; y las ventas y el catastro del mapa.</li><li><strong>Ejemplo:</strong> te ofrecen tres casas contiguas para un proyecto. En el mapa activas la capa de normativa y ves en qué zona cae cada predio. En la ficha de cada uno anotas los m² construibles, las viviendas máximas y si tiene alguna restricción en la cartografía del MINVU. Después dibujas un polígono alrededor y miras la mediana de UF/m² de las ventas habitacionales de los últimos dos años. Antes de ofertar, pides el Certificado de Informaciones Previas de cada predio.</li></ul><p>La normativa es indicativa: lo que rige es el certificado de la Dirección de Obras Municipales.</p>"
+    },
+    {
+      "h2": "Bancos y fondos: seguir zonas y llevar los datos a sus sistemas",
+      "html": "<p>Para un banco o un fondo, Data Inmobiliaria sirve para seguir el mercado de las zonas donde tiene garantías o activos, y para llevar esos datos a sus propias herramientas.</p><ul><li><strong>Pregunta que resuelve:</strong> ¿cómo se mueve el precio por metro cuadrado en las zonas que me importan?</li><li><strong>Qué usa:</strong> el mapa y las zonas comparadas; Mi espacio de la organización, para compartir polígonos dentro del equipo; el conector de IA; y, para integrar, la API y la conexión con herramientas de análisis como Power BI o Metabase.</li><li><strong>Ejemplo:</strong> un equipo de riesgo guarda en Mi espacio los polígonos de las comunas donde concentra garantías. Cada trimestre le pide al conector, desde ChatGPT, la mediana de UF/m² de las ventas de cada polígono frente al mismo trimestre del año anterior. Lo que debe quedar en su panel llega por API.</li></ul><p>Con el conector, la IA solo ve los datos de Data Inmobiliaria del plan, no el correo ni los archivos de la persona, y cada consulta queda registrada en el panel de consumo. El valor estimado de la ficha es una referencia y no reemplaza una tasación formal.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/conector.webp\" alt=\"Página del conector de IA de Data Inmobiliaria: conecta Data Inmobiliaria con Claude, ChatGPT o Gemini en tres pasos, con los requisitos de cuenta y la elección de asistente\" width=\"1600\" height=\"1333\" loading=\"lazy\" decoding=\"async\" /><figcaption>El conector de IA se agrega en Claude, ChatGPT o Gemini en tres pasos.</figcaption></figure>"
+    },
+    {
+      "h2": "Lo que la plataforma no reemplaza y cómo partir",
+      "html": "<p>Data Inmobiliaria ordena datos oficiales para decidir con más información, pero hay documentos que se siguen pidiendo a quien los emite:</p><ul><li>el <strong>Certificado de Informaciones Previas</strong>, en la Dirección de Obras Municipales, para la normativa que rige (<a href=\"https://www.minvu.gob.cl/elementos-tecnicos/leyes/d-f-l-n458-de-1976-ley-general-de-urbanismo-y-construcciones/\" target=\"_blank\" rel=\"noopener\">Ley General de Urbanismo y Construcciones</a>, artículo 116);</li><li>los <strong>certificados y copias del Conservador</strong>, para el dominio vigente, las hipotecas y los gravámenes;</li><li>el <a href=\"https://www.sii.cl/aprenda_sobre_impuestos/certificado_avaluo.pdf\" target=\"_blank\" rel=\"noopener\"><strong>certificado de avalúo</strong> del SII</a>, cuando un trámite lo exige;</li><li>una <strong>tasación formal</strong>, cuando la operación la pide.</li></ul><p>Para partir, crea una cuenta en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>, busca una propiedad que conozcas y recorre su ficha. Si la vas a usar para trabajar, mira los planes pagados y el <a href=\"https://datainmobiliaria.cl/conector-ia?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">conector de IA</a>.</p><p>Data Inmobiliaria es nuestro producto y también muestra cómo trabajamos. El conector usa la misma arquitectura de un <a href=\"/servicios/capa-de-contexto-ia/\">Context Core</a>: un catálogo que le explica al modelo qué hay en los datos y herramientas acotadas para consultarlos. Lo contamos en <a href=\"/blog/como-construimos-conector-ia-data-inmobiliaria/\">cómo construimos el conector de IA de Data Inmobiliaria</a> y en el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a>.</p>"
+    }
+  ],
+  "pullquote": "Con la misma ficha, un corredor arma comparables para fijar un precio y un abogado ubica las inscripciones de un rol.",
+  "pullquote_after": 4,
+  "takeaways": [
+    "Data Inmobiliaria reúne 9,6 millones de roles del SII, compraventas inscritas desde 1998, normativa de planes reguladores y avisos de portales.",
+    "Corredores y tasadores la usan para armar comparables con ventas reales y para llevar al informe las normas del terreno.",
+    "Inversionistas e inmobiliarias comparan zonas en el mapa con isócronas y estadísticas, y revisan cuánto permite construir cada terreno.",
+    "Los abogados ubican la inscripción de cada compraventa antes de pedir copias al Conservador; la plataforma no muestra hipotecas ni gravámenes.",
+    "Bancos y fondos siguen zonas guardadas en Mi espacio, preguntan desde Claude, ChatGPT o Gemini y llevan los datos a sus sistemas por API.",
+    "Hay un plan gratuito y planes pagados."
+  ],
+  "faqs": [
+    [
+      "¿Data Inmobiliaria es gratis?",
+      "Tiene un plan gratuito y planes pagados. El detalle está en Planes y precios de datainmobiliaria.cl."
+    ],
+    [
+      "¿Sirve Data Inmobiliaria para tasar una propiedad?",
+      "Sirve para armar comparables con ventas inscritas, revisar la clase, la calidad y la superficie que registra el SII y copiar las normas del terreno al informe. El valor estimado de la ficha es una referencia automática y no reemplaza una tasación formal."
+    ],
+    [
+      "¿Muestra hipotecas, gravámenes o prohibiciones?",
+      "No. Muestra las compraventas inscritas con su inscripción, escritura, forma de pago y partes. Hipotecas, gravámenes, prohibiciones y dominio vigente se revisan con los certificados del Conservador."
+    ],
+    [
+      "¿Puedo usar Data Inmobiliaria desde Claude, ChatGPT o Gemini?",
+      "Sí, con el conector de IA, que se agrega en tu asistente en unos minutos. Necesitas una cuenta de Data Inmobiliaria. La IA solo ve los datos de Data Inmobiliaria."
+    ],
+    [
+      "¿Hay API para empresas?",
+      "Sí. Las empresas pueden conectar los datos a sus sistemas por API REST e integrarlos con herramientas como Power BI o Metabase. También hay desarrollos a medida."
+    ],
+    [
+      "¿Qué es Mi espacio?",
+      "Es donde guardas propiedades favoritas y polígonos del mapa, tuyos y de tu organización, para volver a ellos. El conector de IA también lo lee, así que puedes preguntarle por tus zonas guardadas."
+    ]
+  ],
+  "related": [
+    "como-leer-ficha-propiedad-avaluo-fiscal-rol",
+    "preguntar-ia-propiedad-conector-data-inmobiliaria",
+    "datos-inmobiliarios-sii-conservador-un-solo-lugar"
+  ]
+}

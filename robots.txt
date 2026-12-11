@@ -20,6 +20,7 @@ Disallow: /*.md$
 Disallow: /*.ps1$
 Disallow: /.git/
 Disallow: /.vscode/
+Disallow: /_preview/
 
 # Sitemap
 Sitemap: https://justdev.it/sitemap.xml
@@ -77,3 +78,20 @@ Allow: /
 
 User-agent: CCBot
 Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Resumen para modelos de lenguaje: https://justdev.it/llms.txt (texto completo: /llms-full.txt)

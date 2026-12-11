@@ -10,3 +10,4 @@ exclude:
   - CLAUDE.md      # contexto interno del proyecto (founders, pendientes, IDs)
   - README.md      # readme de desarrollo
   - netlify.toml   # configuración MUERTA (el deploy real es GitHub Pages, no Netlify)
+  - AGENTS.md      # instrucciones internas para IA (reglas de contenido y diseño)

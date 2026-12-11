@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Conectar ChatGPT o Claude a los datos de tu empresa | Just Dev It</title>
+    <meta name="description" content="Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/" />
+    <meta property="og:title" content="Conectar ChatGPT o Claude a los datos de tu empresa | Just Dev It" />
+    <meta property="og:description" content="Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno." />
+    <meta property="og:image" content="https://justdev.it/assets/og/blog-conectar-chatgpt-claude-datos-empresa.jpg" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-10" />
+    <meta property="article:modified_time" content="2026-12-10" />
+    <meta property="article:section" content="IA · Context Core" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Conectar ChatGPT o Claude a los datos de tu empresa | Just Dev It" />
+    <meta name="twitter:description" content="Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno." />
+    <meta name="twitter:image" content="https://justdev.it/assets/og/blog-conectar-chatgpt-claude-datos-empresa.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control",
+          "item": "https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control",
+      "description": "Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno.",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/rag.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/",
+      "mainEntityOfPage": "https://justdev.it/blog/conectar-chatgpt-claude-datos-empresa/",
+      "wordCount": 731,
+      "timeRequired": "PT4M",
+      "articleSection": "IA · Context Core",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo conectar ChatGPT o Claude al ERP de mi empresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con un servidor MCP que exponga consultas de solo lectura sobre el ERP. El modelo pregunta a través de esas herramientas y el servidor controla qué se puede ver y con qué permisos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mis datos se usan para entrenar el modelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En sus planes empresariales, los principales proveedores declaran que no entrenan sus modelos con los datos de sus clientes. Conviene confirmarlo en el contrato del plan que uses. Con un conector, además, el modelo solo recibe lo que pidió en esa consulta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre RAG y MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RAG busca fragmentos de documentos y se los entrega al modelo. MCP le da al modelo herramientas para consultar sistemas en vivo. En una empresa suelen convivir: RAG para documentos y MCP para datos de sistemas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve el mismo conector para Claude y para ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. MCP es un estándar abierto y un mismo servidor puede usarse desde ambos asistentes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es un Context Core?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es la capa que conecta la IA con los datos de tu empresa: catálogo de fuentes y conceptos, herramientas de solo lectura, los permisos que tu empresa ya administra y un registro de cada consulta. Lo implementamos sobre tu infraestructura."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">IA · Context Core</span>
+            <h1 class="bp-title">Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control</h1>
+            <p class="bp-dek">Subir archivos, RAG o un conector MCP: qué riesgo tiene cada camino y cómo se hace con permisos, trazabilidad y los datos en tu entorno.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-10">10 dic 2026</time></li><li>4 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/rag.svg" alt="Ilustración del artículo: IA · Context Core" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Camino 1: subir archivos al chat</a></li><li><a href="#sec-2">Camino 2: un buscador sobre tus documentos (RAG)</a></li><li><a href="#sec-3">Camino 3: un conector a tus sistemas (MCP)</a></li><li><a href="#sec-4">Lo que les falta a los tres: el contexto de la empresa</a></li><li><a href="#sec-5">Cuatro reglas para hacerlo bien</a></li><li><a href="#sec-6">Cómo se implementa, paso a paso</a></li><li><a href="#sec-7">Errores comunes</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Camino 1: subir archivos al chat</a></li><li><a href="#sec-2">Camino 2: un buscador sobre tus documentos (RAG)</a></li><li><a href="#sec-3">Camino 3: un conector a tus sistemas (MCP)</a></li><li><a href="#sec-4">Lo que les falta a los tres: el contexto de la empresa</a></li><li><a href="#sec-5">Cuatro reglas para hacerlo bien</a></li><li><a href="#sec-6">Cómo se implementa, paso a paso</a></li><li><a href="#sec-7">Errores comunes</a></li></ol></details>
+            <div class="bp-lead">
+              <p>Tu equipo ya usa ChatGPT o Claude. La pregunta que sigue es obvia: ¿cómo hago que responda con los datos de mi empresa y no solo con lo que sabe de internet?</p><p>Hay tres caminos, con costos y riesgos muy distintos. Esta guía los compara y explica cómo se hace bien: con los permisos de cada persona, cada respuesta trazable y los datos sin salir de tu entorno.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>Subir archivos al chat sirve para consultas puntuales, pero deja copias viejas, sin permisos ni registro.</li><li>RAG funciona bien sobre documentos; los datos que viven en el ERP o el CRM se consultan mejor con un conector MCP.</li><li>Un conector MCP bien diseñado es de solo lectura, respeta los permisos de cada persona y cita la fuente.</li><li>La pieza que suele faltar es el contexto de la empresa: qué significa cada dato y qué fuente manda.</li><li>Un Context Core reúne catálogo, herramientas, permisos y registro, montado en tu infraestructura.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Camino 1: subir archivos al chat</h2>
+            <p>Es lo primero que todos prueban: adjuntar una planilla o un PDF y preguntar. Sirve para una consulta puntual, pero no escala:</p><ul><li><strong>La copia queda vieja</strong> apenas cambia el dato original.</li><li><strong>No hay permisos:</strong> quien sube el archivo decide qué ve el modelo, y esa copia queda en la cuenta de esa persona.</li><li><strong>No hay registro:</strong> nadie sabe qué información salió de la empresa ni para qué se usó.</li></ul><p>Para un análisis aislado está bien. Para que un equipo trabaje todos los días con la IA, no.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Camino 2: un buscador sobre tus documentos (RAG)</h2>
+            <p>Con <strong>RAG</strong> (generación aumentada por recuperación), los documentos se indexan y, ante cada pregunta, el sistema trae los fragmentos más relevantes y se los entrega al modelo junto con la pregunta. Funciona muy bien para manuales, políticas, contratos y normativa, y permite citar el documento de origen.</p><p>Sus límites aparecen con los datos que viven en sistemas: un saldo, una venta del mes o el estado de un contrato están en el ERP o en el CRM, no en un PDF. Además, el índice hay que mantenerlo al día y los permisos de cada documento hay que replicarlos. Lo explicamos en detalle en <a href="/blog/rag-documentos-internos-empresa/">RAG sobre tus documentos internos</a>.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Camino 3: un conector a tus sistemas (MCP)</h2>
+            <p>Con un <strong>servidor MCP</strong> (Model Context Protocol), el modelo no recibe una copia de tus datos: recibe herramientas para consultarlos en vivo. El servidor define qué se puede preguntar, contra qué sistema y con qué permisos, y todo lo demás no existe para la IA. Es un estándar abierto, así que el mismo servidor sirve para Claude y para ChatGPT.</p><p>Bien diseñado, un conector es de solo lectura, deja cada consulta registrada y responde con la fuente. Lo vemos en <a href="/blog/que-es-mcp-conectar-datos-llm-seguro/">qué es un servidor MCP</a> y en un caso real: <a href="/blog/como-construimos-conector-ia-data-inmobiliaria/">cómo construimos el conector de Data Inmobiliaria</a>.</p>
+          </section>
+          <section id="sec-4" class="bp-sec">
+            <h2>Lo que les falta a los tres: el contexto de la empresa</h2>
+            <p>Conectar los datos no basta. El modelo también necesita saber <strong>qué significan</strong>: qué fuente manda cuando dos sistemas no coinciden, cómo se calcula un margen en tu empresa, qué es un cliente activo, quién puede ver qué. Sin eso, la IA responde con seguridad cosas que tu equipo sabe que no son así.</p><p>Esa capa es la que llamamos <a href="/servicios/capa-de-contexto-ia/">Context Core</a>: un catálogo de fuentes y conceptos, herramientas de solo lectura sobre tus sistemas y documentos, los permisos que tu empresa ya administra y un registro de cada consulta. Se monta en tu infraestructura y se usa desde la herramienta de IA que tu equipo ya tiene.</p>
+          </section>
+          <blockquote class="bp-quote"><p>Conectar los datos no basta: el modelo tiene que saber qué significan, qué fuente manda y quién puede ver qué.</p></blockquote>
+          <section id="sec-5" class="bp-sec">
+            <h2>Cuatro reglas para hacerlo bien</h2>
+            <ul><li><strong>Solo lectura.</strong> La IA consulta, no escribe. Lo que se edita se sigue editando en la herramienta de siempre.</li><li><strong>Cada persona ve lo suyo.</strong> El permiso sale de la identidad corporativa que tu empresa ya administra y se aplica dentro de la consulta, antes de traer el resultado.</li><li><strong>Los originales no se mueven.</strong> Los documentos y los datos quedan donde están, con su versión. El índice solo apunta a ellos.</li><li><strong>Tu área de tecnología decide.</strong> Subir a producción lo gobierna tu equipo, y cada respuesta indica de qué fuente salió, lo que permite defender el diseño ante cumplimiento y ante la <a href="/blog/cumplir-ley-21719-ia-datos-empresa/">Ley 21.719</a>.</li></ul>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Cómo se implementa, paso a paso</h2>
+            <ol><li><strong>Diagnóstico.</strong> Entrevistas con las áreas, inventario de fuentes y de las preguntas que hoy cuestan, y una arquitectura propuesta.</li><li><strong>Incubación en un área.</strong> Se parte donde el problema es más agudo, no donde es más fácil: si funciona en el caso más exigente, funciona en los demás.</li><li><strong>Verificación.</strong> Se mide contra dos métricas acordadas al inicio, para saber si de verdad ahorra tiempo o mejora decisiones.</li><li><strong>Extensión.</strong> La capa es una sola para toda la empresa: sumar un área es sumar sus fuentes, su grupo de identidad y sus permisos.</li></ol>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Errores comunes</h2>
+            <ul><li>Darle al modelo acceso amplio "para probar" y dejarlo así.</li><li>No registrar qué se consultó, quién y con qué resultado.</li><li>Esperar que el modelo adivine las reglas del negocio en vez de escribirlas en el catálogo.</li><li>Mezclar datos personales sin revisar la finalidad y la base legal.</li><li>No definir un dueño para cada fuente: cuando un dato está mal, alguien tiene que corregirlo en su origen.</li></ul>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Puedo conectar ChatGPT o Claude al ERP de mi empresa?</summary><p>Sí, con un servidor MCP que exponga consultas de solo lectura sobre el ERP. El modelo pregunta a través de esas herramientas y el servidor controla qué se puede ver y con qué permisos.</p></details><details><summary>¿Mis datos se usan para entrenar el modelo?</summary><p>En sus planes empresariales, los principales proveedores declaran que no entrenan sus modelos con los datos de sus clientes. Conviene confirmarlo en el contrato del plan que uses. Con un conector, además, el modelo solo recibe lo que pidió en esa consulta.</p></details><details><summary>¿Qué diferencia hay entre RAG y MCP?</summary><p>RAG busca fragmentos de documentos y se los entrega al modelo. MCP le da al modelo herramientas para consultar sistemas en vivo. En una empresa suelen convivir: RAG para documentos y MCP para datos de sistemas.</p></details><details><summary>¿Sirve el mismo conector para Claude y para ChatGPT?</summary><p>Sí. MCP es un estándar abierto y un mismo servidor puede usarse desde ambos asistentes.</p></details><details><summary>¿Qué es un Context Core?</summary><p>Es la capa que conecta la IA con los datos de tu empresa: catálogo de fuentes y conceptos, herramientas de solo lectura, los permisos que tu empresa ya administra y un registro de cada consulta. Lo implementamos sobre tu infraestructura.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/servicios/capa-de-contexto-ia/"><strong>Context Core</strong><span>La capa de contexto que conecta la IA con los datos de tu empresa.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/agentes-ia/"><strong>Agentes de IA</strong><span>Asistentes que consultan tus sistemas con permisos y cada respuesta trazable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/inteligencia-artificial/"><strong>Inteligencia artificial</strong><span>IA aplicada a procesos concretos, sobre tus propios datos.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/como-construimos-conector-ia-data-inmobiliaria/"><span class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Caso técnico · MCP</span><span class="t">Cómo construimos el conector de IA de Data Inmobiliaria</span></span></a><a class="card5 bp-relc rv" href="/blog/que-es-mcp-conectar-datos-llm-seguro/"><span class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">IA · MCP</span><span class="t">Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura</span></span></a><a class="card5 bp-relc rv" href="/blog/cumplir-ley-21719-ia-datos-empresa/"><span class="media"><img src="/assets/images/blog/compliance.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">IA · Cumplimiento</span><span class="t">Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            <a class="lnk" href="/servicios/capa-de-contexto-ia/"><span>Conoce Context Core</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

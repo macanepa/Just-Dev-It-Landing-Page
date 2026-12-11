@@ -1,0 +1,97 @@
+{
+  "slug": "cuanto-vale-mi-departamento-comparables-uf-m2",
+  "title": "Cuánto vale tu departamento, con ventas reales | Just Dev It",
+  "h1": "Cómo saber cuánto vale tu departamento con comparables de venta y el UF/m² de tu zona",
+  "description": "Cómo estimar el valor de tu departamento o casa con ventas inscritas en el Conservador: elegir la zona, leer el UF/m², comparar sectores y sus límites.",
+  "kicker": "Data Inmobiliaria · Valor de una propiedad",
+  "cover": "rag",
+  "date": "2026-12-11",
+  "lead": "<p>Para saber cuánto vale tu departamento necesitas tres cosas: ventas parecidas que se hayan cerrado de verdad, una zona bien elegida y una forma correcta de leer el precio por metro cuadrado. Con eso llegas a un rango de valor que puedes defender venta por venta. Una cifra exacta no sale de los datos de escritorio: para eso está la tasación con visita.</p><p>Esta guía muestra cómo hacerlo en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">Data Inmobiliaria</a>, la plataforma de datos del mercado inmobiliario chileno que <a href=\"/casos/data-inmobiliaria/\">construimos y operamos en Just Dev It</a>. Reúne los 9,6 millones de roles del catastro del SII y las compraventas inscritas en los Conservadores desde 1998, en las 346 comunas del país. Los pasos sirven igual para una casa, una oficina o un local.</p>",
+  "sections": [
+    {
+      "h2": "Qué es un comparable y por qué tiene que ser una venta inscrita",
+      "html": "<p>Un comparable es una propiedad parecida a la tuya, cercana y vendida hace poco, cuyo precio de venta conoces. Sirve como referencia porque refleja lo que alguien pagó.</p><p>La fuente de ese precio importa. Una compraventa se completa cuando se inscribe en el Registro de Propiedad del Conservador de Bienes Raíces: el <a href=\"https://www.bcn.cl/leychile/navegar?idNorma=172986\" target=\"_blank\" rel=\"noopener\">artículo 686 del Código Civil</a> dice que la tradición del dominio de un bien raíz se hace por esa inscripción. El precio que queda registrado es el de cierre, después de la negociación.</p><p>Un aviso en un portal muestra otra cosa: el precio que pide el vendedor. Ese precio puede bajar varias veces antes de que la propiedad se venda, o la propiedad puede no venderse. Si estimas el valor con avisos, es probable que te quede alto. Los avisos te sirven para saber contra quién compites si vas a vender. Para fijar el valor, usa ventas.</p><p>En Data Inmobiliaria cada venta trae su fecha de inscripción, su precio en UF, la superficie y el UF/m².</p>"
+    },
+    {
+      "h2": "Dónde se mira: la pestaña Mercado de la ficha y el mapa",
+      "html": "<p>Data Inmobiliaria tiene dos caminos para buscar comparables: la pestaña Mercado de la ficha de tu propiedad y el mapa.</p><ul><li><strong>Ficha de la propiedad.</strong> Buscas por dirección o por rol y abres la pestaña Mercado. Ahí eliges el destino, el radio en metros, la superficie mínima y máxima, el período (de 1 a 10 años) y si quieres ver la mediana o el promedio. Te muestra cómo se ha movido el UF/m² de la zona, con una media móvil de 3 meses, y la lista de ventas recientes con su fecha de inscripción, precio, superficie y UF/m².</li><li><strong>Mapa.</strong> En el <a href=\"https://datainmobiliaria.cl/reports/mapa?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">mapa</a> dibujas una zona y el panel de estadísticas calcula el UF/m² de lo que queda adentro, con la capa de ventas, de oferta o de catastro.</li></ul><p>La ficha es el camino más corto para una propiedad. El mapa sirve cuando quieres elegir tú la zona con más cuidado o comparar dos sectores.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/mercado.webp\" alt=\"Pestaña Mercado de una ficha de Data Inmobiliaria en Providencia, con filtros de destino, radio de 1.000 metros, período de 2 años y método mediana, el gráfico de evolución del precio en UF/m² y la tabla de ventas recientes en la zona\" width=\"1600\" height=\"1899\" loading=\"lazy\" decoding=\"async\" /><figcaption>Pestaña Mercado de una ficha en Providencia, con radio de 1.000 m y 2 años. En este caso las ventas de la zona son oficinas.</figcaption></figure>"
+    },
+    {
+      "h2": "Cómo elegir la zona: isócrona, polígono o radio",
+      "html": "<p>La zona correcta es la que un comprador miraría como alternativa a tu propiedad. En Data Inmobiliaria hay tres formas de marcarla:</p><ul><li><strong>Isócrona.</strong> Es el área a la que se llega desde un punto en un tiempo dado. En el mapa eliges caminando o en auto, entre 5 y 60 minutos. Una isócrona de 10 minutos caminando desde tu edificio o desde la estación de metro más cercana respeta calles, autopistas, ríos y cerros, algo que un círculo no hace.</li><li><strong>Polígono o rectángulo.</strong> Lo dibujas a mano. Úsalo cuando sabes dónde cambia el barrio: una avenida que separa dos mercados, un parque o la línea del metro.</li><li><strong>Radio.</strong> Es lo más simple y es lo que usa la pestaña Mercado de la ficha (en el mapa, el círculo). Funciona bien en barrios parejos. En el borde de un barrio mezcla mercados distintos.</li></ul><p>Una regla práctica: parte con una zona chica y agrándala solo si te faltan ventas. Una zona grande te da más datos, pero también más ventas que no se parecen a la tuya.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/isocrona.webp\" alt=\"Mapa de Data Inmobiliaria con una isócrona de 10 minutos caminando desde la Plaza de Armas de Santiago, los avisos marcados dentro del área y el panel de estadísticas con promedio, mínimo, máximo, cuartiles y desviación estándar del UF/m²\" width=\"1568\" height=\"898\" loading=\"lazy\" decoding=\"async\" /><figcaption>Isócrona de 10 minutos caminando desde la Plaza de Armas, con la capa de oferta: lo que se ve son precios publicados en avisos. Para estimar valor se usa la capa de ventas.</figcaption></figure>"
+    },
+    {
+      "h2": "Filtra para comparar lo comparable",
+      "html": "<p>Un buen comparable se parece a tu propiedad en destino, tamaño y fecha de venta. Antes de mirar cualquier promedio, limpia la muestra:</p><ul><li><strong>Mismo destino.</strong> Departamentos con departamentos. Una oficina o un estacionamiento en la muestra mueve todas las cifras.</li><li><strong>Superficie parecida.</strong> Usa un rango alrededor de la superficie de tu propiedad, para no mezclar estudios con departamentos familiares.</li><li><strong>Período reciente.</strong> Dos o tres años es un buen punto de partida. Si hay pocas ventas, amplía el período antes que la zona.</li><li><strong>Sin ventas atípicas.</strong> La ficha trae la opción Excluir atípicas, que viene encendida y aplica a toda la plataforma. Oculta ventas que ensucian el análisis, como un precio muy lejano al avalúo fiscal, la venta de derechos parciales o varios registros de la misma propiedad el mismo día. Si la apagas, ves todas las ventas, con las atípicas marcadas.</li><li><strong>Ojo con las ventas de varias unidades.</strong> Si en una misma compraventa entraron el departamento, el estacionamiento y la bodega, el precio cubre las tres. Revisa el detalle de la venta antes de usarla.</li></ul><p>La <a href=\"https://datainmobiliaria.cl/api-docs?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">documentación pública de la API de Data Inmobiliaria</a> lista todos los motivos por los que una venta queda marcada como atípica. Entre ellos están un monto cero o simbólico, un UF/m² fuera del rango esperado y una inscripción hecha tres años o más después de la escritura.</p>"
+    },
+    {
+      "h2": "Cómo leer las estadísticas del UF/m²",
+      "html": "<p>El UF/m² es el precio de venta en UF dividido por la superficie. La UF se reajusta con la inflación (el <a href=\"https://www.sii.cl/valores_y_fechas/uf/uf2026.htm\" target=\"_blank\" rel=\"noopener\">SII publica su valor de cada día</a>), así que comparar UF/m² entre años ya descuenta la inflación. En Data Inmobiliaria el precio va en UF de la fecha de escritura.</p><p>El panel de estadísticas del mapa entrega estos números para cada zona:</p><ul><li><strong>Promedio:</strong> el valor medio de los UF/m² de la muestra. Una sola venta extrema lo mueve.</li><li><strong>Mediana:</strong> el valor del medio. La mitad de las ventas está bajo ella y la otra mitad sobre ella. Por eso conviene como referencia central cuando hay ventas raras en la muestra.</li><li><strong>Cuartiles (Q1 y Q3):</strong> el 25% de las ventas está bajo Q1 y el 75% bajo Q3. Entre los dos queda la mitad central del mercado, que es tu banda razonable.</li><li><strong>Mínimo y máximo:</strong> los extremos. Suelen ser casos especiales y sirven más para detectar errores que para estimar.</li><li><strong>Desviación estándar:</strong> cuánto se alejan las ventas del promedio. Si es grande al lado del promedio, la zona es dispareja o la muestra mezcla propiedades distintas.</li></ul><p>Mira también cuántos registros hay detrás de cada zona, porque el panel lo muestra. Con pocas ventas, cualquier estadística es frágil. Y si el promedio y la mediana están muy separados, hay ventas extremas tirando hacia un lado.</p>"
+    },
+    {
+      "h2": "Cómo comparar dos zonas",
+      "html": "<p>Para comparar dos zonas, compara sus medianas y mira cuánto se traslapan sus rangos. En el mapa puedes dibujar dos zonas y el panel muestra la distribución del UF/m² de cada una, una sobre otra.</p><p>Un ejemplo con dos sectores de Las Condes, con 300 registros de venta cada uno. La zona A tiene una mediana de 66,76 UF/m² y la zona B, de 70,82 UF/m²: una diferencia de unos 4 UF/m², cerca de 6%. Pero la mitad central de la zona A va de 53,6 a 82,99 UF/m² y la de la zona B, de 52,84 a 85,99. Los rangos casi coinciden. La lectura correcta es que los dos sectores se venden en niveles parecidos y que la diferencia de medianas es chica al lado de la dispersión de cada uno.</p><p>Esa capa muestra el histórico de ventas. Antes de sacar una conclusión sobre hoy, deja en las dos zonas el mismo período, el mismo destino y un rango de superficie parecido.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/zonas.webp\" alt=\"Mapa de Data Inmobiliaria con dos zonas rectangulares en Las Condes, la A en verde y la B en azul, con sus ventas marcadas y el panel de estadísticas que compara promedio, mediana, cuartiles, mínimo, máximo y desviación estándar del UF/m² de cada zona\" width=\"1600\" height=\"936\" loading=\"lazy\" decoding=\"async\" /><figcaption>Dos zonas de Las Condes con la capa de ventas. El panel compara la distribución del UF/m² de cada una.</figcaption></figure>"
+    },
+    {
+      "h2": "Del UF/m² a un rango de valor",
+      "html": "<p>Para pasar del UF/m² a un valor, multiplica la mediana y los cuartiles de tus comparables por la superficie de tu propiedad. Con números de ejemplo: si la mitad central de las ventas parecidas está entre 60 y 75 UF/m², con una mediana de 68, y tu departamento tiene 70 m², el rango razonable va de 4.200 a 5.250 UF, con el centro cerca de 4.760 UF.</p><p>Después ajusta con lo que los datos no ven: piso, orientación, vista, estado, remodelaciones, estacionamiento y bodega. Ubica tu propiedad dentro del rango, salvo que tengas una razón clara para sacarla.</p><p>Usa la misma superficie que usan los comparables, la del catastro del SII. Esa superficie es la que la municipalidad informa al SII: una ampliación reciente o no regularizada puede no aparecer. Si tu departamento tiene metros que el catastro no registra, el cálculo con la superficie del catastro te dará un valor menor al que esperas. Conviene saberlo antes de negociar.</p><p>La ficha ofrece además una tasación estimada, con valor y arriendo. Es una referencia automática para propiedades habitacionales, y la documentación de Data Inmobiliaria aclara que no es una tasación formal ni tiene valor legal. Tómala como un dato más al lado de tus comparables. Si prefieres pedir este análisis en palabras, el <a href=\"https://datainmobiliaria.cl/conector-ia?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">conector de IA</a> hace lo mismo desde Claude, ChatGPT o Gemini; cómo lo construimos está en <a href=\"/blog/como-construimos-conector-ia-data-inmobiliaria/\">este caso técnico</a>.</p>"
+    },
+    {
+      "h2": "Cuándo sirve el avalúo fiscal y cuándo no",
+      "html": "<p>El avalúo fiscal sirve para calcular las contribuciones y para comparar propiedades entre sí. Para estimar el precio de venta no sirve.</p><p>Es el valor que fija el SII para cobrar el impuesto territorial. Según su <a href=\"https://www.sii.cl/destacados/reavaluo/guiapasoapaso_avaluo.html\" target=\"_blank\" rel=\"noopener\">guía para calcular el avalúo</a>, suma el avalúo del terreno, que sale de un valor por metro cuadrado definido para cada área homogénea, y el de las construcciones. Entre un reavalúo y otro solo se reajusta cada semestre por IPC, el 1 de enero y el 1 de julio (<a href=\"https://www.sii.cl/ayudas/ayudas_por_servicios/2242-reajustes_exenciones-2468.html\" target=\"_blank\" rel=\"noopener\">SII, reajustes</a>), así que en ese lapso no recoge lo que pasó en el mercado. Y el lapso puede alargarse: en febrero de 2026 el SII informó que el reavalúo de bienes raíces no agrícolas se postergó hasta 2027 (<a href=\"https://www.sii.cl/noticias/2026/060226noti01pcr.htm\" target=\"_blank\" rel=\"noopener\">noticia del SII</a>).</p><p>Donde sí ayuda:</p><ul><li><strong>Para comparar dentro de un mismo edificio.</strong> Las unidades se avalúan con las mismas reglas, así que la diferencia de avalúo entre dos departamentos dice algo de su tamaño y características.</li><li><strong>Para detectar ventas raras.</strong> Una venta con un precio muy lejano a su avalúo es sospechosa, y es uno de los criterios con que Data Inmobiliaria marca las atípicas.</li><li><strong>Para saber cuánto pagas de contribuciones</strong>, que la ficha muestra junto al avalúo.</li></ul><p>Un detalle al usarlo en Data Inmobiliaria: el avalúo, las contribuciones y las superficies son los del catastro vigente, no los del momento en que se vendió cada propiedad.</p>"
+    },
+    {
+      "h2": "Los límites de una estimación con comparables",
+      "html": "<p>Una estimación con comparables es un rango de referencia hecho desde el escritorio. No reemplaza una tasación bancaria ni la visita de un tasador.</p><ul><li><strong>No es una tasación formal.</strong> Si pides un crédito hipotecario, el banco encarga su propia tasación, con un tasador que visita la propiedad. Esa es la que cuenta para el crédito.</li><li><strong>Los datos no ven la propiedad por dentro.</strong> Estado, terminaciones, luz y ruido mueven el precio y no están en ningún registro.</li><li><strong>Las ventas llegan con rezago.</strong> Una venta aparece cuando se inscribe, así que los últimos meses pueden venir incompletos. Si el mercado se movió hace poco, los comparables todavía no lo muestran entero.</li><li><strong>Con pocas ventas, el rango se abre.</strong> En zonas con pocas transacciones o en propiedades poco comunes, la estimación vale menos.</li></ul><p>Si necesitas un valor para un crédito, una herencia o un juicio, pide una tasación profesional. Para decidir si una oferta es razonable o a qué precio publicar, el rango con comparables te da una base que puedes revisar venta por venta.</p>"
+    }
+  ],
+  "pullquote": "El aviso dice cuánto pide el vendedor. La venta inscrita dice cuánto pagó el comprador. Para estimar valor se usa la segunda.",
+  "pullquote_after": 1,
+  "takeaways": [
+    "Estima con ventas inscritas en el Conservador; los precios de avisos muestran lo que pide el vendedor.",
+    "Elige la zona que miraría un comprador: una isócrona caminando respeta calles y barreras mejor que un círculo.",
+    "Filtra por destino, superficie y período, y deja fuera las ventas atípicas antes de mirar cualquier promedio.",
+    "Usa la mediana como centro y los cuartiles Q1 y Q3 como rango, y revisa cuántas ventas hay detrás.",
+    "El avalúo fiscal sirve para contribuciones y para comparar propiedades; entre reavalúos solo se reajusta por IPC.",
+    "El resultado es un rango de referencia: para un crédito o un trámite legal se necesita una tasación formal."
+  ],
+  "faqs": [
+    [
+      "¿Cómo saber cuánto vale mi departamento?",
+      "Busca ventas inscritas de departamentos parecidos al tuyo, cercanos y de los últimos dos o tres años. Calcula la mediana y los cuartiles de su UF/m² y multiplícalos por tu superficie. Eso te da un rango de referencia; para un valor formal necesitas una tasación."
+    ],
+    [
+      "¿Dónde veo el precio por metro cuadrado de una comuna en Chile?",
+      "En Data Inmobiliaria ves el UF/m² de las ventas inscritas en las 346 comunas, desde la ficha de una propiedad o dibujando una zona en el mapa. Conviene mirarlo por barrio y no por comuna completa, porque dentro de una comuna conviven mercados distintos."
+    ],
+    [
+      "¿Por qué no usar los precios de los portales de avisos?",
+      "Porque muestran el precio que pide el vendedor, que puede bajar antes de venderse. La compraventa inscrita en el Conservador registra el precio de cierre."
+    ],
+    [
+      "¿El avalúo fiscal es el valor comercial de mi propiedad?",
+      "No. El SII lo calcula con tablas de valores de terreno y construcción para cobrar contribuciones, y entre reavalúos solo lo reajusta por IPC. Sirve para comparar propiedades y para las contribuciones, no como precio de venta."
+    ],
+    [
+      "¿La estimación de Data Inmobiliaria sirve para un crédito hipotecario?",
+      "No. Es una referencia automática sin valor legal. Para un crédito, el banco encarga su propia tasación con visita a la propiedad."
+    ],
+    [
+      "¿Qué es una isócrona?",
+      "Es el área a la que se llega desde un punto en un tiempo dado. En el mapa de Data Inmobiliaria se calcula caminando o en auto y sirve para elegir comparables según el recorrido real por las calles."
+    ]
+  ],
+  "related": [
+    "como-leer-ficha-propiedad-avaluo-fiscal-rol",
+    "datos-compraventas-chile",
+    "datos-inmobiliarios-sii-conservador-un-solo-lugar"
+  ],
+  "dek": "Comparables inscritos en el Conservador, una zona bien elegida y una lectura correcta del UF/m²: así se estima el valor de una propiedad con datos, y esto es lo que no reemplaza.",
+  "tema": "datos",
+  "next": [
+    "datos",
+    "caso",
+    "cc"
+  ],
+  "modified": "2026-12-11"
+}

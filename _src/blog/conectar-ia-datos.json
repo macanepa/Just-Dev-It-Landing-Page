@@ -1,0 +1,84 @@
+{
+  "slug": "conectar-chatgpt-claude-datos-empresa",
+  "title": "Conectar ChatGPT o Claude a los datos de tu empresa | Just Dev It",
+  "h1": "Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control",
+  "description": "Tres formas de conectar ChatGPT o Claude con tus sistemas y documentos, qué riesgo tiene cada una y cómo hacerlo con permisos, trazabilidad y datos en tu entorno.",
+  "kicker": "IA · Context Core",
+  "cover": "rag",
+  "date": "2026-12-10",
+  "lead": "<p>Tu equipo ya usa ChatGPT o Claude. La pregunta que sigue es obvia: ¿cómo hago que responda con los datos de mi empresa y no solo con lo que sabe de internet?</p><p>Hay tres caminos, con costos y riesgos muy distintos. Esta guía los compara y explica cómo se hace bien: con los permisos de cada persona, cada respuesta trazable y los datos sin salir de tu entorno.</p>",
+  "sections": [
+    {
+      "h2": "Camino 1: subir archivos al chat",
+      "html": "<p>Es lo primero que todos prueban: adjuntar una planilla o un PDF y preguntar. Sirve para una consulta puntual, pero no escala:</p><ul><li><strong>La copia queda vieja</strong> apenas cambia el dato original.</li><li><strong>No hay permisos:</strong> quien sube el archivo decide qué ve el modelo, y esa copia queda en la cuenta de esa persona.</li><li><strong>No hay registro:</strong> nadie sabe qué información salió de la empresa ni para qué se usó.</li></ul><p>Para un análisis aislado está bien. Para que un equipo trabaje todos los días con la IA, no.</p>"
+    },
+    {
+      "h2": "Camino 2: un buscador sobre tus documentos (RAG)",
+      "html": "<p>Con <strong>RAG</strong> (generación aumentada por recuperación), los documentos se indexan y, ante cada pregunta, el sistema trae los fragmentos más relevantes y se los entrega al modelo junto con la pregunta. Funciona muy bien para manuales, políticas, contratos y normativa, y permite citar el documento de origen.</p><p>Sus límites aparecen con los datos que viven en sistemas: un saldo, una venta del mes o el estado de un contrato están en el ERP o en el CRM, no en un PDF. Además, el índice hay que mantenerlo al día y los permisos de cada documento hay que replicarlos. Lo explicamos en detalle en <a href=\"/blog/rag-documentos-internos-empresa/\">RAG sobre tus documentos internos</a>.</p>"
+    },
+    {
+      "h2": "Camino 3: un conector a tus sistemas (MCP)",
+      "html": "<p>Con un <strong>servidor MCP</strong> (Model Context Protocol), el modelo no recibe una copia de tus datos: recibe herramientas para consultarlos en vivo. El servidor define qué se puede preguntar, contra qué sistema y con qué permisos, y todo lo demás no existe para la IA. Es un estándar abierto, así que el mismo servidor sirve para Claude y para ChatGPT.</p><p>Bien diseñado, un conector es de solo lectura, deja cada consulta registrada y responde con la fuente. Lo vemos en <a href=\"/blog/que-es-mcp-conectar-datos-llm-seguro/\">qué es un servidor MCP</a> y en un caso real: <a href=\"/blog/como-construimos-conector-ia-data-inmobiliaria/\">cómo construimos el conector de Data Inmobiliaria</a>.</p>"
+    },
+    {
+      "h2": "Lo que les falta a los tres: el contexto de la empresa",
+      "html": "<p>Conectar los datos no basta. El modelo también necesita saber <strong>qué significan</strong>: qué fuente manda cuando dos sistemas no coinciden, cómo se calcula un margen en tu empresa, qué es un cliente activo, quién puede ver qué. Sin eso, la IA responde con seguridad cosas que tu equipo sabe que no son así.</p><p>Esa capa es la que llamamos <a href=\"/servicios/capa-de-contexto-ia/\">Context Core</a>: un catálogo de fuentes y conceptos, herramientas de solo lectura sobre tus sistemas y documentos, los permisos que tu empresa ya administra y un registro de cada consulta. Se monta en tu infraestructura y se usa desde la herramienta de IA que tu equipo ya tiene.</p>"
+    },
+    {
+      "h2": "Cuatro reglas para hacerlo bien",
+      "html": "<ul><li><strong>Solo lectura.</strong> La IA consulta, no escribe. Lo que se edita se sigue editando en la herramienta de siempre.</li><li><strong>Cada persona ve lo suyo.</strong> El permiso sale de la identidad corporativa que tu empresa ya administra y se aplica dentro de la consulta, antes de traer el resultado.</li><li><strong>Los originales no se mueven.</strong> Los documentos y los datos quedan donde están, con su versión. El índice solo apunta a ellos.</li><li><strong>Tu área de tecnología decide.</strong> Subir a producción lo gobierna tu equipo, y cada respuesta indica de qué fuente salió, lo que permite defender el diseño ante cumplimiento y ante la <a href=\"/blog/cumplir-ley-21719-ia-datos-empresa/\">Ley 21.719</a>.</li></ul>"
+    },
+    {
+      "h2": "Cómo se implementa, paso a paso",
+      "html": "<ol><li><strong>Diagnóstico.</strong> Entrevistas con las áreas, inventario de fuentes y de las preguntas que hoy cuestan, y una arquitectura propuesta.</li><li><strong>Incubación en un área.</strong> Se parte donde el problema es más agudo, no donde es más fácil: si funciona en el caso más exigente, funciona en los demás.</li><li><strong>Verificación.</strong> Se mide contra dos métricas acordadas al inicio, para saber si de verdad ahorra tiempo o mejora decisiones.</li><li><strong>Extensión.</strong> La capa es una sola para toda la empresa: sumar un área es sumar sus fuentes, su grupo de identidad y sus permisos.</li></ol>"
+    },
+    {
+      "h2": "Errores comunes",
+      "html": "<ul><li>Darle al modelo acceso amplio \"para probar\" y dejarlo así.</li><li>No registrar qué se consultó, quién y con qué resultado.</li><li>Esperar que el modelo adivine las reglas del negocio en vez de escribirlas en el catálogo.</li><li>Mezclar datos personales sin revisar la finalidad y la base legal.</li><li>No definir un dueño para cada fuente: cuando un dato está mal, alguien tiene que corregirlo en su origen.</li></ul>"
+    }
+  ],
+  "pullquote": "Conectar los datos no basta: el modelo tiene que saber qué significan, qué fuente manda y quién puede ver qué.",
+  "pullquote_after": 4,
+  "takeaways": [
+    "Subir archivos al chat sirve para consultas puntuales, pero deja copias viejas, sin permisos ni registro.",
+    "RAG funciona bien sobre documentos; los datos que viven en el ERP o el CRM se consultan mejor con un conector MCP.",
+    "Un conector MCP bien diseñado es de solo lectura, respeta los permisos de cada persona y cita la fuente.",
+    "La pieza que suele faltar es el contexto de la empresa: qué significa cada dato y qué fuente manda.",
+    "Un Context Core reúne catálogo, herramientas, permisos y registro, montado en tu infraestructura."
+  ],
+  "faqs": [
+    [
+      "¿Puedo conectar ChatGPT o Claude al ERP de mi empresa?",
+      "Sí, con un servidor MCP que exponga consultas de solo lectura sobre el ERP. El modelo pregunta a través de esas herramientas y el servidor controla qué se puede ver y con qué permisos."
+    ],
+    [
+      "¿Mis datos se usan para entrenar el modelo?",
+      "En sus planes empresariales, los principales proveedores declaran que no entrenan sus modelos con los datos de sus clientes. Conviene confirmarlo en el contrato del plan que uses. Con un conector, además, el modelo solo recibe lo que pidió en esa consulta."
+    ],
+    [
+      "¿Qué diferencia hay entre RAG y MCP?",
+      "RAG busca fragmentos de documentos y se los entrega al modelo. MCP le da al modelo herramientas para consultar sistemas en vivo. En una empresa suelen convivir: RAG para documentos y MCP para datos de sistemas."
+    ],
+    [
+      "¿Sirve el mismo conector para Claude y para ChatGPT?",
+      "Sí. MCP es un estándar abierto y un mismo servidor puede usarse desde ambos asistentes."
+    ],
+    [
+      "¿Qué es un Context Core?",
+      "Es la capa que conecta la IA con los datos de tu empresa: catálogo de fuentes y conceptos, herramientas de solo lectura, los permisos que tu empresa ya administra y un registro de cada consulta. Lo implementamos sobre tu infraestructura."
+    ]
+  ],
+  "related": [
+    "como-construimos-conector-ia-data-inmobiliaria",
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "cumplir-ley-21719-ia-datos-empresa"
+  ],
+  "dek": "Subir archivos, RAG o un conector MCP: qué riesgo tiene cada camino y cómo se hace con permisos, trazabilidad y los datos en tu entorno.",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "agentes",
+    "ia"
+  ],
+  "modified": "2026-12-10"
+}

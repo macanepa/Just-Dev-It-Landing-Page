@@ -1,0 +1,92 @@
+{
+  "slug": "extraer-datos-dga-derechos-aprovechamiento-aguas",
+  "title": "Derechos de aprovechamiento de aguas | Just Dev It",
+  "h1": "Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial",
+  "description": "Monitorea derechos de aprovechamiento de aguas a partir del Diario Oficial: solicitudes, restricciones y patentes, en una base consultable. Cotiza tu proyecto.",
+  "dek": "Solicitudes, restricciones y patentes publicadas en el Diario Oficial, en una base consultable.",
+  "kicker": "Datos · Minería y energía",
+  "cover": "energia",
+  "date": "2026-06-17",
+  "modified": "2026-12-11",
+  "tema": "datos",
+  "next": [
+    "mineria",
+    "energia",
+    "datos"
+  ],
+  "lead": "<p>Los <strong>derechos de aprovechamiento de aguas</strong> deciden negocios: pesan en la valorización de un activo minero, energético o agrícola, y un cambio de estado puede gatillar una decisión. Buena parte de esa información se publica en el <strong>Diario Oficial</strong>: solicitudes de nuevos derechos, regularizaciones judiciales, áreas de restricción y declaraciones de agotamiento, patentes por no uso y constitución de juntas de vigilancia. El problema es que está dispersa en miles de avisos y revisarla a mano no escala.</p><p>En esta guía explicamos qué información de aguas se publica en el Diario Oficial, cómo se extrae y estructura de forma automática, cómo se monitorea sin intervención humana y qué considerar en materia legal. Es contenido técnico-comercial; donde tocamos normativa, es <strong>orientación general y no asesoría legal</strong>.</p>",
+  "sections": [
+    {
+      "h2": "Qué información de aguas se publica en el Diario Oficial",
+      "html": "<p>La autoridad de aguas (DGA/MOP) publica sus actos en el <strong>Diario Oficial</strong>, la fuente oficial y pública del Estado de Chile. Entre los avisos relevantes para el sector privado están:</p><ul><li><strong>Solicitudes de derechos de aprovechamiento:</strong> nuevos derechos, regularizaciones, traslados y cambios de punto de captación, con caudal (l/s), volumen anual, naturaleza (superficial/subterránea), carácter (consuntivo/no consuntivo) y ubicación.</li><li><strong>Regularizaciones y constituciones judiciales</strong> de derechos ante los Juzgados de Letras.</li><li><strong>Normas generales sobre fuentes:</strong> áreas de restricción, declaraciones de agotamiento, zonas de prohibición y reservas de agua.</li><li><strong>Patentes por no uso</strong> y la constitución de <strong>juntas de vigilancia y cooperativas</strong> de agua.</li></ul><p>Quien necesita seguir esto rara vez es un curioso: son <strong>empresas de minería, energía, agro, fondos de inversión y estudios legales</strong> que lo usan para due diligence sobre activos hídricos, valorización, monitoreo regulatorio y cumplimiento.</p>"
+    },
+    {
+      "h2": "El problema: miles de avisos sin estructura",
+      "html": "<p>El Diario Oficial es una fuente oficial y abierta, pero está pensada para leerse aviso por aviso, no para consultarse como una base de datos. Cada día se publican cientos de avisos y los de aguas vienen como texto: hay que identificarlos, interpretarlos y normalizar caudales, coordenadas, titulares y comunas para poder cruzarlos. Eso significa que:</p><ul><li>Revisar manualmente miles de avisos para encontrar los pocos que importan es inviable de forma periódica.</li><li>No existe un punto único donde consultar el dato ya estructurado y cruzado con los registros internos de la empresa.</li><li>Detectar un cambio relevante (una nueva solicitud sobre una cuenca de interés, un área de restricción) depende de que alguien lo lea a tiempo.</li></ul><p>El cuello de botella no es el acceso al dato, sino la <strong>capacidad de capturarlo, estructurarlo y vigilarlo a escala</strong>.</p>"
+    },
+    {
+      "h2": "La solución: del Diario Oficial a una base consultable",
+      "html": "<p>En Just Dev It convertimos los avisos de aguas del Diario Oficial en una <strong>base estructurada y consultable</strong>. Procesamos las publicaciones oficiales, identificamos los actos sobre aguas y normalizamos los campos que importan (caudal en l/s, volumen anual, coordenadas UTM, naturaleza y carácter del derecho, titular, comuna y región) para dejarlos en un <strong>data warehouse en la nube</strong> (AWS, Azure o Google Cloud, con Python y SQL). El pipeline trabaja con:</p><ul><li><strong>Ingesta incremental:</strong> en cada corrida se capturan solo las publicaciones nuevas, no toda la historia.</li><li><strong>Deduplicación:</strong> el mismo aviso o derecho no se duplica entre ejecuciones.</li><li><strong>Datos consultables:</strong> el resultado se cruza con tus sistemas (ERP/CRM, planillas, dashboards de BI) para que el dato sea accionable.</li></ul><p>Es el mismo músculo de convertir <strong>fuentes públicas dispersas en una base única</strong> que sostiene nuestro producto propio Data Inmobiliaria, con 9,6 millones de roles del SII.</p>"
+    },
+    {
+      "h2": "Monitoreo, alertas y automatización de reportes",
+      "html": "<p>Una vez estructurado el dato, el siguiente paso es <strong>vigilarlo</strong>. Con el acceso acordado con el Diario Oficial (ver las consideraciones legales más abajo), el sistema corre de forma programada, compara el estado actual con el anterior y dispara <strong>alertas</strong> cuando algo cambia: una nueva solicitud sobre una cuenca de interés, un área de restricción declarada o una patente que afecta a un derecho propio o de un tercero.</p><p>Cuando aporta valor, sumamos una capa de <strong>IA aplicada</strong> (LLM, agentes o copilotos) para clasificar avisos, resumir resoluciones largas o permitir consultas en lenguaje natural sobre la base. Y si la operación lo requiere, el reporte regulatorio del lado del titular, por ejemplo el del MEE de la DGA en una generadora hidroeléctrica, se automatiza como un proceso aparte: por la API de la DGA cuando la transmisión es online, o sobre su software web cuando se reporta por formulario o planilla. Lo explicamos paso a paso en nuestra <a href=\"/blog/monitoreo-extracciones-efectivas-dga-api/\">guía del monitoreo de extracciones efectivas</a>, y el caso de una generadora en el artículo sobre <a href=\"/blog/automatizacion-generadoras-coordinador-electrico-dga/\">automatización para generadoras</a>.</p>"
+    },
+    {
+      "h2": "Casos de uso por sector",
+      "html": "<p>El mismo motor de extracción y monitoreo sirve a perfiles distintos:</p><ul><li><strong>Minería:</strong> seguimiento de derechos de agua propios y de terceros, clave en zonas de alta competencia por el recurso.</li><li><strong>Energía:</strong> vigilancia de solicitudes y restricciones en cuencas donde opera una central, y soporte al cumplimiento hídrico.</li><li><strong>Fondos de inversión y AGF:</strong> valorización y due diligence de activos donde el derecho de agua pesa en el precio.</li><li><strong>Estudios legales:</strong> vigilancia de solicitudes y resoluciones para asesorar con datos al día, sin revisar el Diario Oficial a mano.</li><li><strong>Agro y grupos multi-sociedad:</strong> consolidación de derechos repartidos entre varias razones sociales en una sola vista.</li></ul>"
+    },
+    {
+      "h2": "Consideraciones legales (orientación general)",
+      "html": "<p>El Diario Oficial es una <strong>fuente oficial y pública</strong> del Estado de Chile, por lo que procesar sus publicaciones y analizarlas es, en general, legítimo. Dicho esto, lo siguiente es <strong>orientación general y no constituye asesoría legal</strong>; cada empresa debe validar su caso con su área jurídica:</p><p>Que la fuente sea pública no autoriza cualquier forma de lectura automática. El Diario Oficial publica <a href=\"https://www.diariooficial.interior.gob.cl/condiciones/\">condiciones de reutilización</a> que permiten reutilizar su contenido con cuatro condiciones (no alterarlo, no desnaturalizar su sentido, citar que viene del Diario Oficial e indicar la fecha de la edición), y a la vez su <a href=\"https://www.diariooficial.interior.gob.cl/robots.txt\">robots.txt</a> excluye de los rastreadores la mayoría de las publicaciones: a diciembre de 2026 solo permite las Normas Generales. Por eso el acceso automatizado a las secciones donde se publican los avisos de aguas se acuerda con el Diario Oficial antes de construir el monitoreo, y mientras tanto se trabaja con las vías que sus reglas permiten.</p><ul><li>Mantener un acceso razonable a la fuente y respetar sus condiciones de uso.</li><li>Cuidar el tratamiento de <strong>datos personales</strong> conforme a la <strong>Ley 21.719</strong>, ya que los avisos incluyen nombres y RUT de titulares (personas naturales identificables).</li><li>Documentar el origen público de los datos y su finalidad.</li></ul><p>El objetivo es un proceso sostenible y trazable: extracción de una fuente pública oficial, ordenada y conforme a la normativa aplicable.</p>"
+    },
+    {
+      "h2": "Conversemos tu proyecto de datos de aguas",
+      "html": "<p>Si tu equipo de minería, energía, agro, finanzas o legal necesita seguir los <strong>derechos de aprovechamiento de aguas</strong> sin depender de revisión manual del Diario Oficial, lo construimos a medida: extracción que respeta las condiciones de cada fuente, base consultable, alertas y, cuando aplica, automatización de reportes regulatorios. Cada desarrollo se cotiza según su alcance e incluye <strong>garantía de 30 días post-entrega</strong>.</p><p>Cuéntanos qué cuencas, regiones o titulares necesitas vigilar y con qué frecuencia, y te proponemos el alcance. Conversemos tu proyecto.</p>"
+    }
+  ],
+  "pullquote": "Buena parte de la información de derechos de aprovechamiento de aguas se publica en el Diario Oficial (solicitudes, regularizaciones, áreas de restricción, patentes), una fuente oficial y pública.",
+  "pullquote_after": 2,
+  "takeaways": [
+    "Buena parte de la información de derechos de aprovechamiento de aguas se publica en el Diario Oficial (solicitudes, regularizaciones, áreas de restricción, patentes), una fuente oficial y pública.",
+    "Esos avisos vienen como texto disperso: se extraen y se normalizan (caudal, volumen, coordenadas, titular, comuna) en un data warehouse consultable, con ingesta incremental y deduplicación.",
+    "El monitoreo programado dispara alertas ante cambios relevantes (nuevas solicitudes, restricciones) sobre las cuencas o titulares de interés.",
+    "Sirve a minería, energía, agro, fondos/AGF y estudios legales para due diligence, valorización, monitoreo regulatorio y cumplimiento.",
+    "El Diario Oficial es público, pero los avisos incluyen datos personales (titulares, RUT): hay que cuidar la Ley 21.719. Orientación general, no asesoría legal. Proyectos a medida con 30 días de garantía."
+  ],
+  "faqs": [
+    [
+      "¿De dónde se obtienen los datos de derechos de aprovechamiento de aguas?",
+      "Del Diario Oficial, la fuente oficial y pública del Estado de Chile, donde la autoridad de aguas (DGA/MOP) publica sus actos: solicitudes de derechos, regularizaciones judiciales, áreas de restricción y agotamiento, patentes por no uso y juntas de vigilancia. Procesamos esas publicaciones y las estructuramos en una base consultable; no consultamos sistemas internos de la DGA."
+    ],
+    [
+      "¿Es legal usar estos datos?",
+      "Como orientación general (no asesoría legal): el Diario Oficial es una fuente oficial y pública, así que procesar sus publicaciones y analizarlas es en general legítimo. Hay que respetar sus condiciones de reutilización y su robots.txt, que hoy excluye de la lectura automática la mayoría de las publicaciones (por eso ese acceso se acuerda con el Diario Oficial), y cuidar el tratamiento de datos personales conforme a la Ley 21.719, porque los avisos incluyen nombres y RUT de titulares. Cada empresa debe validar su caso con su área jurídica."
+    ],
+    [
+      "¿Qué campos quedan disponibles por cada derecho?",
+      "Según el aviso: titular y RUT, caudal en litros por segundo, volumen anual, naturaleza (superficial o subterránea), carácter (consuntivo o no consuntivo), tipo de acto (solicitud, regularización, traslado), coordenadas UTM del punto de captación, cuenca o acuífero, y comuna y región. Todo normalizado para poder filtrar y cruzar a escala."
+    ],
+    [
+      "¿Para qué sirve monitorear derechos de agua en minería o energía?",
+      "Para due diligence y valorización de activos donde el derecho de agua pesa en el precio, para vigilancia regulatoria y cumplimiento. En minería permite seguir derechos propios y de terceros en zonas de alta competencia; en energía, vigilar solicitudes y restricciones en las cuencas donde opera una central."
+    ],
+    [
+      "¿Cada cuánto se actualizan los datos?",
+      "El Diario Oficial se publica a diario. Con el acceso acordado con el Diario Oficial, el pipeline puede correr de forma programada con ingesta incremental: captura solo las publicaciones nuevas, las estructura y dispara alertas cuando detecta un cambio relevante para tus cuencas o titulares de interés."
+    ],
+    [
+      "¿También se puede automatizar el reporte al MEE de la DGA?",
+      "Sí, pero es un proceso distinto: el MEE es la obligación del titular de transmitir sus extracciones a la DGA, y se automatiza del lado de quien debe reportar, por la API de la DGA cuando la transmisión es online o sobre su software web cuando va por formulario o planilla (lo vemos paso a paso en nuestra guía del monitoreo de extracciones efectivas). Es independiente de la extracción de avisos de aguas desde el Diario Oficial que describe esta guía."
+    ],
+    [
+      "¿Cuánto cuesta un proyecto de datos de aguas?",
+      "Los proyectos se cotizan a medida según las fuentes, la frecuencia de monitoreo y las automatizaciones requeridas. Cada desarrollo incluye garantía de 30 días post-entrega. Lo definimos según el alcance que necesites."
+    ]
+  ],
+  "related": [
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "web-scraping-a-escala-chile",
+    "automatizacion-poder-judicial-pjud"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "datos-compraventas-chile",
+  "title": "Cómo leer una compraventa inscrita en Chile | Just Dev It",
+  "h1": "Cómo leer una compraventa inscrita en Chile: fojas, precio en UF y ventas conjuntas",
+  "description": "Qué es una compraventa inscrita, qué significan fojas, número y año, cómo leer el precio en UF, separar ventas conjuntas y comparar precios con criterio.",
+  "kicker": "Datos · Compraventas",
+  "cover": "finanzas",
+  "date": "2026-12-11",
+  "lead": "<p>Una compraventa inscrita es el registro legal de una venta de propiedad en Chile: dice quién compró, cuándo y bajo qué título, y queda en el Conservador de Bienes Raíces con una ubicación exacta: sus fojas, su número y su año. Si analizas precios o armas una base de datos inmobiliaria, vas a trabajar con miles de ellas.</p><p>Leer una sola es fácil. Leer miles sin equivocarse no lo es: hay precios en pesos y en UF, operaciones con varias unidades y un solo precio, transferencias que no tienen precio y meses que todavía no terminan de llegar. Esta guía explica cada uno de esos puntos y cómo usarlos para comparar precios. Las fuentes son a diciembre de 2026.</p>",
+  "sections": [
+    {
+      "h2": "Qué es una compraventa inscrita",
+      "html": "<p>Una compraventa inscrita es una venta de un inmueble cuyo título ya quedó anotado en el Registro de Propiedad del Conservador de Bienes Raíces. La inscripción importa porque es la que transfiere el dominio. El <a href=\"https://www.bcn.cl/leychile/navegar?idNorma=172986\" target=\"_blank\" rel=\"noopener\">Código Civil</a> lo separa en dos pasos:</p><ul><li><strong>La escritura.</strong> El artículo 1801 dice que la venta de un bien raíz no se reputa perfecta mientras no se otorgue escritura pública. Ahí quedan las partes, el inmueble y el precio.</li><li><strong>La inscripción.</strong> El artículo 686 dice que la tradición del dominio de los bienes raíces se efectúa por la inscripción del título en el Registro del Conservador. El comprador pasa a ser dueño recién ese día.</li></ul><p>Para un equipo de datos, la consecuencia es práctica: una venta firmada pero sin inscribir todavía no cambió de dueño, y una promesa de compraventa no transfiere nada. Lo que cuentas como venta es lo que ya está inscrito, y cada venta tiene dos fechas que vas a usar para cosas distintas: la de la escritura y la de la inscripción.</p>"
+    },
+    {
+      "h2": "Qué dice una inscripción en el Conservador",
+      "html": "<p>La inscripción queda en el Registro de Propiedad, uno de los tres registros que lleva cada Conservador junto con el de Hipotecas y Gravámenes y el de Interdicciones y Prohibiciones de Enajenar (<a href=\"https://www.bcn.cl/leychile/navegar?idNorma=255400\" target=\"_blank\" rel=\"noopener\">Ley del Registro Conservatorio de Bienes Raíces</a>, artículos 31 y 32). Antes de inscribir, el Conservador anota cada título que le presentan en un libro llamado Repertorio, con una numeración correlativa por orden de llegada (artículos 21 y 27).</p><p>Según el artículo 78, la inscripción de un título de propiedad contiene, entre otras cosas:</p><ul><li>la fecha de la inscripción;</li><li>la identificación del inmueble, con su dirección, su comuna y su rol o roles de avalúo fiscal;</li><li>el título que se inscribe, su fecha y el notario que lo autorizó;</li><li>la persona a cuyo favor se inscribe y la persona de quien proceden los bienes;</li><li>la última inscripción que la precede.</li></ul><p>Ese último dato arma una cadena. El artículo 80 exige que cada transferencia cite la inscripción anterior con su registro, folio y número, así que desde una inscripción puedes recorrer la historia de dominio de la propiedad hacia atrás.</p><p>Los registros son públicos. El artículo 49 dice que cualquiera puede consultarlos en la oficina y, con el texto que dejó la <a href=\"https://www.bcn.cl/leychile/navegar?idNorma=1217156\" target=\"_blank\" rel=\"noopener\">Ley 21.772</a>, vigente desde el 2 de abril de 2026, también en el sitio web, con las copias electrónicas de las inscripciones. El artículo 5 bis agrega que cada Conservador debe permitir consultar gratis en su sitio los índices y las inscripciones, aunque esas obligaciones electrónicas rigen seis meses después de publicado su reglamento (artículo tercero transitorio de la ley). Además, el Conservador está obligado a dar copias y certificados a quien los pida (artículo 50).</p>"
+    },
+    {
+      "h2": "Qué significan fojas, número y año",
+      "html": "<p>Fojas, número y año son la dirección exacta de una inscripción dentro del archivo del Conservador. Cada pieza tiene su regla en la Ley del Registro Conservatorio:</p><ul><li><strong>Año.</strong> Todos los registros empiezan y terminan con el año (artículo 36). Cada año hay un Registro de Propiedad nuevo.</li><li><strong>Fojas.</strong> Son las hojas del registro, que se folian a medida que el registro avanza (artículo 35). Indican dónde está escrita la inscripción.</li><li><strong>Número.</strong> Las inscripciones de cada registro llevan una serie propia de números, independiente de la serie del Repertorio (artículo 37). El número de inscripción y el número de repertorio son dos cosas distintas.</li></ul><p>Una cita completa se lee así: fojas 1.234, número 567, del Registro de Propiedad del año 2024 del Conservador de una comuna determinada (el ejemplo es inventado). El artículo 47 manda rotular cada tomo con la clase de registro, el año, la foja de inicio y de término y la comuna o sede del Conservador, que son justamente las piezas de la cita.</p><p>Si guardas inscripciones en una base, la llave única es Conservador, registro, año y número. El número no se repite dentro del mismo registro y año, pero sí entre Conservadores y entre años. Las fojas no sirven solas como llave: las inscripciones se escriben una tras otra (artículo 75), así que en una misma hoja puede haber varias. Guárdalas igual, porque son parte de la cita. Y ojo con las correcciones: una rectificación se hace con una subinscripción al margen de la inscripción original (artículo 88), así que un registro que ya cargaste puede cambiar.</p>"
+    },
+    {
+      "h2": "Cómo leer el precio: UF y pesos",
+      "html": "<p>El precio de una compraventa es el que fijaron las partes en la escritura, y puede venir en pesos o en UF. La UF es una unidad de cuenta que se reajusta cada día según la inflación, y es la forma habitual de comparar precios de propiedades a lo largo del tiempo.</p><p>La regla para leerlo:</p><ol><li><strong>Si está en UF,</strong> úsalo tal cual. Ya es comparable entre años.</li><li><strong>Si está en pesos,</strong> divídelo por el valor de la UF del día de la escritura, que el SII publica <a href=\"https://www.sii.cl/valores_y_fechas/uf/uf2026.htm\" target=\"_blank\" rel=\"noopener\">año por año</a>. Usa la fecha de la escritura porque ese día se pactó el precio; la de la inscripción puede ser semanas después.</li><li><strong>Si vienen las dos,</strong> revisa que calcen con la UF de ese día. Si no calzan, alguna de las dos está mal digitada.</li></ol><p>Un error frecuente es convertir con la UF de hoy. Una casa vendida en 2010 en pesos, convertida a la UF actual, parece mucho más barata de lo que fue, y la serie de precios queda con una pendiente falsa.</p><p>Antes de dividir por metros cuadrados, revisa dos cosas: que el precio corresponda a una sola unidad y que la transferencia haya tenido precio. Son las dos secciones que siguen.</p>"
+    },
+    {
+      "h2": "Ventas conjuntas: varias unidades y un solo precio",
+      "html": "<p>Una venta conjunta es una sola operación que incluye varias unidades con un solo precio: un departamento con su estacionamiento y su bodega, varios lotes vendidos juntos o un edificio completo. La ley lo prevé: según el artículo 78, una inscripción identifica el inmueble con su rol o roles de avalúo fiscal.</p><p>El problema aparece cuando la venta llega a tu base como una fila por rol. Si cada fila trae el precio total, pasan tres cosas:</p><ul><li><strong>El UF/m² del departamento sale inflado,</strong> porque divides el precio de departamento, estacionamiento y bodega por los metros del departamento solo.</li><li><strong>La bodega queda con el precio del departamento,</strong> y su UF/m² se dispara.</li><li><strong>Cuentas una venta como si fueran tres,</strong> y el volumen de ventas de la comuna sube sin que haya pasado nada.</li></ul><p>Para separarlas, agrupa las filas que comparten escritura (misma fecha, mismo notario o mismo repertorio, según lo que tengas) y trata el grupo como una operación. Después decide qué hacer con el precio: asignarlo a la unidad principal y marcar las otras como incluidas, repartirlo en proporción al avalúo de cada rol, o dejar la operación fuera de los cálculos por unidad. Cualquiera sirve si queda escrita y la aplicas siempre igual.</p><p>Las bodegas merecen un trato aparte. El Banco Central, en su <a href=\"https://www.bcentral.cl/documents/33528/3662096/Nota-tecnica-VMV.pdf\" target=\"_blank\" rel=\"noopener\">nota técnica del Valor de Mercado de la Vivienda</a> (actualizada el 14 de septiembre de 2023), las saca de sus cálculos porque no son habitacionales y su precio por m² suele distar del de una casa o un departamento.</p>"
+    },
+    {
+      "h2": "Transferencias sin precio",
+      "html": "<p>No todo lo que se inscribe en el Registro de Propiedad es una compraventa. También se inscriben herencias, donaciones, aportes de inmuebles a sociedades y adjudicaciones, entre otros títulos. Cuando una base de transferencias trae filas sin precio o con precio cero, esas son las causas posibles. Por lo general no hay forma de saber cuál es sin ver el título.</p><p>Hay un segundo grupo más difícil: transferencias con precio que no reflejan el mercado, como ventas entre personas relacionadas o montos simbólicos. No se distinguen a simple vista, y solo aparecen como valores extremos.</p><p>La regla práctica es separar dos usos:</p><ul><li><strong>Para contar transferencias,</strong> todas cuentan.</li><li><strong>Para comparar precios,</strong> deja fuera las que no tienen precio y marca los valores extremos con su motivo.</li></ul><p>Como referencia, el Banco Central, en la misma nota técnica, descarta para sus cálculos las transacciones de más de UF 100.000 y de menos de UF 100, y aplica un rango intercuartil por segmento (nuevas y usadas, casas y departamentos, zona geográfica). No son reglas universales, pero muestran el tipo de criterio que conviene dejar escrito.</p>"
+    },
+    {
+      "h2": "El rezago entre escritura e inscripción",
+      "html": "<p>Una venta aparece en los datos con retraso, porque entre la escritura y la inscripción hay trámites. Hay que sacar la copia autorizada de la escritura, presentarla al Conservador, que la anota en el Repertorio, y esperar que la revise e inscriba. La ley le pide hacer la inscripción sin retardo una vez admitido el título (artículo 70), pero el proceso completo puede tomar días o semanas.</p><p>En vivienda nueva el retraso es mayor. El Banco Central lo explica en su <a href=\"https://www.bcentral.cl/documents/33528/133326/EEE_139.pdf\" target=\"_blank\" rel=\"noopener\">estudio del Índice de Precios de Vivienda de julio de 2023</a>: la escrituración de viviendas nuevas es más lenta porque pasa más tiempo entre la venta y la entrega. Por eso considera provisorios los dos últimos trimestres de su índice y los revisa a medida que llegan los registros que faltan.</p><p>De ahí sale una regla que conviene tener presente: el último mes siempre viene incompleto. Si ordenas las ventas por fecha de escritura, las firmadas en las últimas semanas todavía no están inscritas y el mes se ve más flojo de lo que fue. Si las ordenas por fecha de inscripción, el mes cierra antes, pero mezcla ventas pactadas en meses distintos. Elige una fecha según la pregunta, dilo en el gráfico y marca los períodos recientes como preliminares.</p>"
+    },
+    {
+      "h2": "Cómo comparar precios de compraventas",
+      "html": "<p>Para comparar precios entre propiedades, comunas o años, junta todo lo anterior en un procedimiento fijo:</p><ol><li><strong>Una fila por operación.</strong> Agrupa las ventas conjuntas y decide cómo tratas su precio.</li><li><strong>Solo transferencias con precio.</strong> Saca herencias, donaciones, aportes y precios cero del cálculo de precios.</li><li><strong>Todo en UF de la fecha de escritura.</strong></li><li><strong>Superficie de una fuente.</strong> El metro cuadrado sale del catastro de bienes raíces del SII, que se une por rol. Ten presente que el catastro es el vigente: si la propiedad se amplió después de venderse, la superficie actual no es la que se vendió.</li><li><strong>Segmentos comparables.</strong> Casas con casas y departamentos con departamentos, nuevas con nuevas, en la misma zona.</li><li><strong>Medianas.</strong> Una sola venta mal digitada mueve un promedio comunal. Si usas promedios, hazlo después de limpiar y dentro de cada segmento.</li><li><strong>Período reciente marcado como preliminar.</strong></li></ol><p>Cada uno de esos pasos cambia el resultado. Por eso tienen que quedar escritos y poder repetirse cada vez que llegan datos nuevos.</p>"
+    },
+    {
+      "h2": "Cómo lo muestra Data Inmobiliaria",
+      "html": "<p>En <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">Data Inmobiliaria</a>, nuestro producto con datos oficiales del SII y de los Conservadores (9,6 millones de roles del SII y compraventas inscritas desde 1998), la ficha de cada propiedad muestra sus ventas históricas y su precio por m², y el detalle de cada venta: fojas, número y año de la inscripción, la escritura y la forma de pago. Es la misma lectura de esta guía, aplicada a cada propiedad.</p><p>Lo contamos con más detalle en el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a> y en el <a href=\"/blog/pipeline-datos-sii-conservador-bienes-raices/\">pipeline que cruza el SII y el Conservador</a>. Si necesitas además la normativa de cada terreno, revisa cómo llevar la <a href=\"/blog/zonificacion-plan-regulador-gis/\">zonificación del plan regulador a un GIS</a>. Y si quieres montar algo así con tus propias fuentes, lo hacemos como <a href=\"/servicios/data-engineering/\">ingeniería de datos</a>.</p>"
+    }
+  ],
+  "pullquote": "Una venta conjunta tiene varias unidades y un solo precio. Si no la separas, el UF/m² sale inflado y cuentas una operación como si fueran varias.",
+  "pullquote_after": 5,
+  "takeaways": [
+    "La compraventa de un inmueble se perfecciona con la escritura, pero el comprador pasa a ser dueño recién con la inscripción en el Conservador (Código Civil, artículos 1801 y 686).",
+    "Fojas, número y año ubican una inscripción en el Registro de Propiedad de un Conservador; para una llave única basta Conservador, registro, año y número.",
+    "El precio se compara en UF de la fecha de la escritura; convertir pesos con la UF de hoy distorsiona la serie.",
+    "Una venta conjunta es una operación con varias unidades y un solo precio: hay que agruparla antes de calcular UF/m² o contar ventas.",
+    "Las transferencias sin precio (herencias, donaciones, aportes) sirven para contar, no para comparar precios.",
+    "El último mes siempre viene incompleto, y en vivienda nueva el rezago es mayor: marca los períodos recientes como preliminares."
+  ],
+  "faqs": [
+    [
+      "¿Qué significan fojas, número y año en una inscripción?",
+      "Son la ubicación de la inscripción en el registro del Conservador. El año identifica el registro, porque cada registro empieza y termina con el año; las fojas son las hojas donde está escrita; y el número es su correlativo dentro de ese registro, distinto del número de repertorio. Con el Conservador, el registro, el año y el número identificas una inscripción sin ambigüedad."
+    ],
+    [
+      "¿Desde cuándo es dueño el comprador de una propiedad?",
+      "Desde la inscripción del título en el Registro de Propiedad del Conservador. El artículo 686 del Código Civil dice que la tradición del dominio de los bienes raíces se efectúa por esa inscripción. La escritura perfecciona la venta, pero no transfiere el dominio por sí sola."
+    ],
+    [
+      "¿Con qué UF convierto el precio de una compraventa?",
+      "Con la UF del día de la escritura, que es cuando se pactó el precio. El SII publica el valor diario de la UF por año. Convertir con la UF de hoy hace que las ventas antiguas en pesos parezcan más baratas de lo que fueron."
+    ],
+    [
+      "¿Qué es una venta conjunta?",
+      "Es una sola operación que incluye varias unidades con un solo precio, como un departamento con su estacionamiento y su bodega. Si cada unidad aparece con el precio total, el UF/m² sale inflado y el número de ventas se multiplica, así que hay que agruparlas antes de calcular."
+    ],
+    [
+      "¿Por qué el último mes siempre muestra menos ventas?",
+      "Porque entre la escritura y la inscripción pasan días o semanas, y las ventas firmadas al final del período todavía no están inscritas. En vivienda nueva el retraso es mayor. Por eso el período reciente se marca como preliminar y se recalcula cuando llegan los datos que faltan."
+    ],
+    [
+      "¿Dónde veo las compraventas de una propiedad?",
+      "En el Conservador de Bienes Raíces, que debe dar copias y certificados a quien los pida. En Data Inmobiliaria, la ficha de cada propiedad muestra sus ventas históricas, el precio por m² y el detalle de cada venta con fojas, número y año."
+    ]
+  ],
+  "related": [
+    "cuanto-vale-mi-departamento-comparables-uf-m2",
+    "como-leer-ficha-propiedad-avaluo-fiscal-rol",
+    "pipeline-datos-sii-conservador-bienes-raices"
+  ],
+  "dek": "La inscripción en el Conservador, fojas, número y año, el precio en UF, las ventas conjuntas y el rezago, para comparar precios sin errores.",
+  "tema": "datos",
+  "next": [
+    "datos",
+    "caso",
+    "finanzas"
+  ],
+  "modified": "2026-12-11"
+}

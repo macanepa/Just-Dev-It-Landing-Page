@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Conciliar RCV del SII y cartola del banco | Just Dev It</title>
+    <meta name="description" content="Cómo cruzar el RCV del SII con la cartola: llaves de cruce, notas de crédito, pagos parciales, abonos agrupados y ventas con tarjeta tipo 48, con código Python." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/" />
+    <meta property="og:title" content="Conciliar RCV del SII y cartola del banco | Just Dev It" />
+    <meta property="og:description" content="Cómo cruzar el RCV del SII con la cartola: llaves de cruce, notas de crédito, pagos parciales, abonos agrupados y ventas con tarjeta tipo 48, con código Python." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="Finanzas · Conciliación" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Conciliar RCV del SII y cartola del banco | Just Dev It" />
+    <meta name="twitter:description" content="Cómo cruzar el RCV del SII con la cartola: llaves de cruce, notas de crédito, pagos parciales, abonos agrupados y ventas con tarjeta tipo 48, con código Python." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco",
+          "item": "https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco",
+      "description": "Cómo cruzar el RCV del SII con la cartola: llaves de cruce, notas de crédito, pagos parciales, abonos agrupados y ventas con tarjeta tipo 48, con código Python.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/finanzas.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/",
+      "mainEntityOfPage": "https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/",
+      "wordCount": 2168,
+      "timeRequired": "PT11M",
+      "articleSection": "Finanzas · Conciliación",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es el Registro de Compras y Ventas del SII?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es el registro electrónico que el SII arma con los documentos tributarios electrónicos que recibe: un Registro de Ventas con lo que emites y un Registro de Compras con lo que te emiten. Lo creó la Resolución Exenta SII N° 61 de 2017 y rige desde agosto de ese año, cuando reemplazó al libro de compras y ventas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo descargo el detalle del RCV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desde sii.cl, con el RUT y la clave de la empresa, en Servicios online, Factura electrónica, Registro de compras y ventas. Eliges el período y pides el detalle de ventas o de compras. Las descargas grandes quedan en la sección Descargas Diferidas hasta que están listas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué las ventas con tarjeta no calzan con los abonos del banco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque el SII registra los comprobantes de pago electrónico (tipo 48) a nivel de resumen, mientras el operador abona agrupando ventas y a veces con su comisión descontada. Se cruzan por totales del período contra el informe de liquidaciones del operador, no voucher por voucher."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa con una factura cedida a un factoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El cliente le paga al factoring y no a ti, así que ese pago no aparece en tu cartola. Lo que ves es el anticipo del factoring. Marca la factura como cedida y crúzala contra la liquidación del factoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo automatizar la descarga del RCV sin entregar la clave del SII?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La descarga puede correr con las credenciales de la propia empresa y dentro de su infraestructura, con un robot que entra a sii.cl como lo haría una persona. Así la clave tributaria no sale de la empresa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo empiezan a operar las Finanzas Abiertas en Chile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La CMF informó el 1 de junio de 2026 que posponía la entrada en vigor del Sistema de Finanzas Abiertas hasta julio de 2027. Hasta entonces, los movimientos se obtienen exportando la cartola del banco o con agregadores."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">Finanzas · Conciliación</span>
+            <h1 class="bp-title">Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco</h1>
+            <p class="bp-dek">Qué es el RCV, cómo se descarga, qué llaves sirven para calzarlo con los abonos del banco y qué hacer con lo que no calza solo.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/finanzas.svg" alt="Ilustración del artículo: Finanzas · Conciliación" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Qué es el RCV y para qué sirve cruzarlo con el banco</a></li><li><a href="#sec-2">Cómo descargar el detalle del RCV</a></li><li><a href="#sec-3">Cómo conseguir los movimientos del banco</a></li><li><a href="#sec-4">Las llaves del cruce: RUT, monto, folio y fecha</a></li><li><a href="#sec-5">Casos que no calzan solos</a></li><li><a href="#sec-6">Código: un cruce exacto y uno aproximado</a></li><li><a href="#sec-7">Qué revisar antes de cerrar el mes</a></li><li><a href="#sec-8">Excel, script o software contable</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Qué es el RCV y para qué sirve cruzarlo con el banco</a></li><li><a href="#sec-2">Cómo descargar el detalle del RCV</a></li><li><a href="#sec-3">Cómo conseguir los movimientos del banco</a></li><li><a href="#sec-4">Las llaves del cruce: RUT, monto, folio y fecha</a></li><li><a href="#sec-5">Casos que no calzan solos</a></li><li><a href="#sec-6">Código: un cruce exacto y uno aproximado</a></li><li><a href="#sec-7">Qué revisar antes de cerrar el mes</a></li><li><a href="#sec-8">Excel, script o software contable</a></li></ol></details>
+            <div class="bp-lead">
+              <p>Todos los meses alguien en finanzas abre dos archivos: lo que la empresa facturó según el SII y lo que llegó al banco. Después pasa horas marcando qué abono paga qué factura. Cuando el volumen crece, quedan abonos sin identificar y facturas que figuran impagas aunque el cliente ya pagó.</p><p>Esta guía explica cómo hacer ese cruce con el <strong>Registro de Compras y Ventas (RCV)</strong> del SII y la <strong>cartola</strong> del banco: de dónde sale cada archivo, qué datos sirven de llave, qué casos no calzan solos y un ejemplo en Python que puedes adaptar. Las referencias normativas están revisadas a diciembre de 2026.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>El RCV es el registro que arma el SII con los documentos electrónicos que recibe. Rige desde agosto de 2017 y es la lista de documentos que vale para conciliar.</li><li>La cartola se exporta desde el portal de cada banco. El Sistema de Finanzas Abiertas entra en vigor en julio de 2027, según la CMF.</li><li>Las llaves del cruce son RUT, monto, folio y fecha, y el monto que se compara es el saldo de la factura después de sus notas de crédito.</li><li>Los pagos parciales, los abonos agrupados, las ventas con tarjeta (tipo 48) y las facturas cedidas necesitan reglas propias.</li><li>Un cruce por reglas en orden, con una cola de revisión para lo que no calza, reemplaza el marcado a mano y deja trazado cada cruce.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Qué es el RCV y para qué sirve cruzarlo con el banco</h2>
+            <p>El <strong>Registro de Compras y Ventas (RCV)</strong> es el registro electrónico que el SII arma con los documentos tributarios electrónicos que recibe: un Registro de Ventas con lo que emitiste y un Registro de Compras con lo que te emitieron. Lo creó la <a href="https://www.sii.cl/normativa_legislacion/resoluciones/2017/reso61.pdf" target="_blank" rel="noopener">Resolución Exenta SII N° 61</a> del 12 de julio de 2017 y rige desde agosto de ese año, cuando reemplazó al libro de compras y ventas, según las <a href="https://www.sii.cl/ayudas/ayudas_por_servicios/rcv_faqs.pdf" target="_blank" rel="noopener">preguntas frecuentes del SII sobre el RCV</a>.</p><p>Para conciliar, el RCV tiene una ventaja sobre el listado de tu sistema de facturación: es la versión que vale ante el SII. Un documento electrónico que el SII no recibió no es válido, aunque tu sistema lo muestre como emitido (pregunta 14 de esas preguntas frecuentes). La <strong>cartola</strong> es el detalle de movimientos de tu cuenta corriente: fecha, glosa, cargo o abono y saldo.</p><p>El cruce entre los dos responde lo que el cierre necesita saber: qué facturas de venta ya se pagaron y cuáles siguen abiertas, y qué cargos del banco corresponden a facturas de proveedores. Lo que queda sin calzar es lo que hay que explicar, caso por caso.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Cómo descargar el detalle del RCV</h2>
+            <p>El detalle del RCV se descarga desde sii.cl con el RUT y la clave de la empresa, en Servicios online &gt; Factura electrónica &gt; Registro de compras y ventas. Eliges el período, entras a ventas o a compras y pides el detalle de los documentos. Las descargas grandes no son inmediatas: quedan en la sección <a href="https://www.sii.cl/preguntas_frecuentes/factura_electronica/001_003_7006.htm" target="_blank" rel="noopener">Descargas Diferidas</a> y se bajan cuando están listas.</p><p>Antes de cruzar, ten en cuenta cómo se comporta el registro:</p><ul><li><strong>El mes no está completo el día 1.</strong> Un documento del período puede quedar registrado hasta el día 10 del mes siguiente, según la pregunta 7 de las preguntas frecuentes. Si descargas antes, vuelve a bajar el archivo antes de cerrar.</li><li><strong>Compras por sección.</strong> El Registro de Compras separa Registro, Pendientes, Reclamados y No incluir. Lo que reclamaste dentro de los 8 días corridos desde que la factura llegó al SII queda en Reclamados y, en principio, no se paga.</li><li><strong>Ventas con tarjeta como resumen.</strong> Los comprobantes de pago electrónico no vienen documento por documento: el Registro de Ventas los informa a nivel de resumen (pregunta 3). Más abajo está cómo se cruzan.</li><li><strong>La clave se queda en la empresa.</strong> Si automatizas la descarga, que corra con las credenciales de la empresa y en su propia infraestructura. La clave tributaria abre mucho más que el RCV, así que no conviene entregársela a un tercero.</li></ul><p>Un robot de <a href="/servicios/automatizacion-rpa/">automatización RPA</a> puede hacer esa descarga todos los días, dentro del entorno de la empresa, y dejar el archivo listo para el cruce.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Cómo conseguir los movimientos del banco</h2>
+            <p>A diciembre de 2026, la forma más común de obtener los movimientos es exportar la cartola desde el portal de empresas de cada banco. Cada banco usa su propio formato, así que el primer paso de cualquier cruce es normalizar: una tabla con fecha, glosa y monto, con los cargos en negativo y los abonos en positivo, igual para todos los bancos.</p><ul><li><strong>Excel o CSV del portal.</strong> Es la mejor opción. En varios bancos la cartola del día es provisoria y cambia hasta que el banco la cierra, así que el cruce definitivo se hace con la cartola cerrada.</li><li><strong>PDF.</strong> Sirve como respaldo, pero leerlo mezcla columnas y descuadra montos. Úsalo solo si no hay otra salida.</li><li><strong>Agregadores.</strong> Hay servicios que se conectan a varios bancos y entregan los movimientos por API. Antes de contratar uno, pregunta cómo se conecta a cada banco y quién guarda las credenciales.</li></ul><p>Esto va a cambiar con el <strong>Sistema de Finanzas Abiertas</strong> que creó la <a href="https://www.bcn.cl/leychile/navegar?idNorma=1187323" target="_blank" rel="noopener">Ley 21.521</a> (Ley Fintec) y que regula la NCG 514 de la CMF: los bancos tendrán que compartir, con autorización del cliente, la información de sus cuentas por interfaces estandarizadas. El 1 de junio de 2026 la CMF modificó esa norma y <a href="https://www.cmfchile.cl/portal/prensa/625/articles-110881_doc_pdf.pdf" target="_blank" rel="noopener">pospuso su entrada en vigor hasta julio de 2027</a>. Mientras tanto, la exportación sigue siendo el camino.</p>
+          </section>
+          <section id="sec-4" class="bp-sec">
+            <h2>Las llaves del cruce: RUT, monto, folio y fecha</h2>
+            <p>Una llave de cruce es un dato que aparece en los dos archivos y permite decir que un abono y una factura son la misma operación. Entre el RCV y la cartola hay cuatro, y ninguna basta sola.</p><div class="bp-tabla"><table><thead><tr><th>Llave</th><th>En el RCV</th><th>En la cartola</th><th>Para qué sirve</th></tr></thead><tbody><tr><td>RUT</td><td>Siempre, el del cliente o proveedor</td><td>Solo en algunas transferencias, dentro de la glosa</td><td>Decide cuando viene</td></tr><tr><td>Monto</td><td>Total del documento</td><td>Monto del abono o del cargo</td><td>Decide, si antes descuentas las notas de crédito</td></tr><tr><td>Folio</td><td>Siempre</td><td>Rara vez, y solo si quien paga lo escribe en el comentario</td><td>Decide cuando viene, pero casi nunca viene</td></tr><tr><td>Fecha</td><td>Fecha del documento</td><td>Fecha del movimiento</td><td>Acota la búsqueda, no decide</td></tr></tbody></table></div><p>Dos detalles ahorran horas. El RUT se normaliza igual en los dos lados: sin puntos, con guion y con la K en mayúscula, porque la glosa del banco y el RCV no siempre lo escriben igual. Y el monto que se compara es el <strong>saldo</strong> de la factura: su total menos las notas de crédito que la rebajan.</p>
+          </section>
+          <blockquote class="bp-quote"><p>El monto que se cruza con el banco es el saldo de la factura, después de sus notas de crédito, y no su total original.</p></blockquote>
+          <section id="sec-5" class="bp-sec">
+            <h2>Casos que no calzan solos</h2>
+            <p>Los casos que no calzan solos son los que hacen lenta la conciliación manual, y casi todos se resuelven con una regla propia.</p><ul><li><strong>Notas de crédito.</strong> Una nota de crédito electrónica (tipo 61) anula o corrige una factura. En el RCV, cada nota de crédito trae el tipo y el folio del documento al que apunta: resta su monto de esa factura antes de cruzar. Si la nota es por el total, la factura queda cerrada sin pago.</li><li><strong>Pagos parciales.</strong> Si el cliente paga menos que el saldo, el abono no calza con ningún monto. Mismo RUT y monto menor que una factura abierta va a revisión como posible pago parcial. No lo apliques solo: puede ser el pago de otra factura o un descuento que el cliente se tomó.</li><li><strong>Abonos agrupados.</strong> Un cliente paga varias facturas en una sola transferencia. Se resuelve buscando combinaciones de facturas abiertas del mismo RUT que sumen el abono. Si paga la matriz de un grupo, su RUT no coincide con el de la factura: mantén una tabla de RUT relacionados.</li><li><strong>Ventas con tarjeta y comprobantes tipo 48.</strong> El comprobante de pago electrónico que emite el terminal de Transbank u otro operador vale como boleta, según la <a href="https://www.sii.cl/normativa_legislacion/resoluciones/2020/reso176.pdf" target="_blank" rel="noopener">Res. Ex. SII N° 176 de 2020</a>. Esa misma resolución obliga al operador a informar al SII cada día los pagos del día anterior, y el SII registra esas ventas en tu RCV de ventas como comprobantes de pago electrónico (tipo 48), a nivel de resumen. El operador, en cambio, te abona agrupando ventas, a veces con su comisión ya descontada, y esa comisión suele llegarte como factura en el Registro de Compras. Por eso las ventas con tarjeta se cruzan por totales del período contra el informe de liquidaciones del operador, no voucher por voucher.</li><li><strong>Facturas cedidas.</strong> Si cediste una factura a una empresa de factoring, el cliente le paga a ella y no a ti. En tu cartola vas a ver el anticipo del factoring, con su RUT y normalmente por un monto menor, y no el pago del cliente. La cesión la regula la <a href="https://www.bcn.cl/leychile/navegar?idNorma=233421" target="_blank" rel="noopener">Ley 19.983</a> y queda anotada en el Registro de Cesiones del SII, que en 2026 <a href="https://www.sii.cl/noticias/2026/121126noti02aav.htm" target="_blank" rel="noopener">habilitó una API de consulta</a>. Marca esas facturas como cedidas y crúzalas contra la liquidación del factoring.</li><li><strong>Anticipos y pagos de terceros.</strong> Un abono anterior a la factura es un anticipo y queda abierto hasta que se emite el documento. Un pago desde un RUT que no está en tu RCV se resuelve a mano una vez y se agrega a la tabla de RUT relacionados, para que la próxima vez calce solo.</li></ul>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Código: un cruce exacto y uno aproximado</h2>
+            <p>El cruce se programa como una lista de reglas que se aplican en orden, de la más segura a la menos segura, y lo que ninguna resuelve queda en una cola de revisión. El ejemplo usa pandas y supone que ya normalizaste los dos archivos con columnas propias: renombra las de tu descarga del RCV y de tu banco a estas.</p><pre><code>import re
+from itertools import combinations
+
+import pandas as pd
+
+# Columnas propias: renombra las de tu descarga del RCV y del banco.
+# rcv:     tipo, folio, rut, fecha, total, tipo_ref, folio_ref
+# cartola: fecha, glosa, monto (abonos en positivo)
+# RUT siempre sin puntos y con guion: 60803000-K
+rcv = pd.read_csv("rcv_ventas.csv", parse_dates=["fecha"])
+cartola = pd.read_csv("cartola.csv", parse_dates=["fecha"])
+
+# 1. Saldo de cada factura: total menos sus notas de crédito
+fact = rcv[rcv.tipo.isin([33, 34])].copy()
+nc = (rcv[rcv.tipo == 61]
+      .groupby(["tipo_ref", "folio_ref"]).total.sum())
+fact["saldo"] = [t - nc.get((tp, f), 0) for t, tp, f
+                 in zip(fact.total, fact.tipo, fact.folio)]
+fact = fact[fact.saldo &gt; 0]
+
+
+# 2. RUT del que paga, cuando el banco lo trae en la glosa
+def rut_en_glosa(glosa):
+    m = re.search(r"(\d{1,2}\.?\d{3}\.?\d{3})-([\dkK])", glosa)
+    if m:
+        return m[1].replace(".", "") + "-" + m[2].upper()
+
+
+cartola["rut"] = cartola.glosa.map(rut_en_glosa)
+
+
+# 3. Reglas en orden, de la más segura a la menos segura
+def calzar(abono, abiertas):
+    previas = abiertas[abiertas.fecha &lt;= abono.fecha]
+    del_rut = previas[previas.rut == abono.rut]
+    exactas = del_rut[del_rut.saldo == abono.monto]
+    if len(exactas):
+        return "rut y monto", [exactas.fecha.idxmin()]
+    if pd.isna(abono.rut):
+        cerca = previas[(previas.saldo == abono.monto) &amp; (
+            abono.fecha - previas.fecha &lt;= pd.Timedelta(days=60))]
+        if len(cerca) == 1:
+            return "monto único en 60 días", list(cerca.index)
+    for n in (2, 3, 4):
+        for grupo in combinations(del_rut.index, n):
+            if del_rut.saldo[list(grupo)].sum() == abono.monto:
+                return "pago agrupado", list(grupo)
+    if len(del_rut) and abono.monto &lt; del_rut.saldo.max():
+        return "posible pago parcial", []
+    return "revisar", []
+
+
+# 4. Cada factura se usa una sola vez
+abiertas, cruces = fact, []
+abonos = cartola[cartola.monto &gt; 0].sort_values("fecha")
+for abono in abonos.itertuples():
+    regla, docs = calzar(abono, abiertas)
+    cruces.append((abono.Index, regla, docs))
+    abiertas = abiertas.drop(docs)</code></pre><p>Las reglas, en palabras:</p><ol><li>Mismo RUT y mismo monto: se toma la factura abierta más antigua.</li><li>Si el banco no trae RUT, el monto tiene que ser único entre las facturas de los últimos 60 días. Si hay dos iguales, va a revisión.</li><li>Combinaciones de hasta cuatro facturas del mismo RUT que sumen el abono.</li><li>Monto menor que una factura abierta del mismo RUT: posible pago parcial, a revisión.</li></ol><p>Cada cruce guarda la regla que lo resolvió, para que quien revisa sepa cuánto confiar en él. Las ventas con tarjeta y las facturas cedidas conviene sacarlas antes de correr estas reglas y cruzarlas aparte. El mismo esquema sirve para compras: cargos del banco contra el Registro de Compras, con el RUT del proveedor y las secciones Registro y Pendientes. Un cambio: en compras el folio se repite entre proveedores, así que las notas de crédito se agrupan también por RUT del emisor.</p>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Qué revisar antes de cerrar el mes</h2>
+            <p>Antes de dar el mes por conciliado, revisa que el cruce esté completo y que cada número se pueda explicar.</p><ol><li>Vuelve a descargar el RCV después del día 10 del mes siguiente, para tener todos los documentos del período.</li><li>Cuadra totales: los abonos cruzados más los que están en revisión tienen que sumar el total de abonos de la cartola.</li><li>Revisa las facturas abiertas más antiguas. Son las que hay que cobrar o las que se pagaron por un camino que el cruce no ve, como un factoring, una compensación u otra cuenta.</li><li>Confirma a mano los cruces de las reglas aproximadas antes de darlos por buenos.</li><li>Guarda el resultado junto con la versión de los archivos que usaste, para poder explicar el cierre más adelante.</li></ol>
+          </section>
+          <section id="sec-8" class="bp-sec">
+            <h2>Excel, script o software contable</h2>
+            <p>La herramienta depende del volumen de movimientos y de cuántas fuentes tengas que juntar.</p><ul><li><strong>Excel</strong> alcanza con pocas decenas de movimientos al mes y un solo banco. Un BUSCARV por monto resuelve lo exacto y el resto se hace a mano.</li><li><strong>Un script</strong> como el de arriba conviene cuando hay varios bancos, cientos de movimientos o reglas propias de tu negocio (tarjetas, factoring, grupos de empresas). Puede correr todos los días y dejar la cola de revisión lista.</li><li><strong>El software contable o el ERP</strong> suele traer conciliación bancaria. Funciona bien con lo que está dentro del sistema y le cuesta con lo que vive fuera: otras sociedades, bancos que no integra o el detalle del RCV.</li></ul><p>Cuando el cruce tiene que juntar varias sociedades, bancos y sistemas, se vuelve un problema de datos: llevar todo a una base y cruzarlo ahí. Lo contamos en <a href="/blog/consolidacion-financiera-multisociedad/">consolidación financiera multi-sociedad</a>, y es el trabajo que hacemos en <a href="/servicios/data-engineering/">ingeniería de datos</a> para empresas de <a href="/industrias/finanzas/">finanzas</a>. Si además quieres revisar las facturas de proveedores antes de pagarlas, parte por <a href="/blog/extraer-datos-facturas-xml-dte-ia/">leer el XML del DTE</a>.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Qué es el Registro de Compras y Ventas del SII?</summary><p>Es el registro electrónico que el SII arma con los documentos tributarios electrónicos que recibe: un Registro de Ventas con lo que emites y un Registro de Compras con lo que te emiten. Lo creó la Resolución Exenta SII N° 61 de 2017 y rige desde agosto de ese año, cuando reemplazó al libro de compras y ventas.</p></details><details><summary>¿Cómo descargo el detalle del RCV?</summary><p>Desde sii.cl, con el RUT y la clave de la empresa, en Servicios online, Factura electrónica, Registro de compras y ventas. Eliges el período y pides el detalle de ventas o de compras. Las descargas grandes quedan en la sección Descargas Diferidas hasta que están listas.</p></details><details><summary>¿Por qué las ventas con tarjeta no calzan con los abonos del banco?</summary><p>Porque el SII registra los comprobantes de pago electrónico (tipo 48) a nivel de resumen, mientras el operador abona agrupando ventas y a veces con su comisión descontada. Se cruzan por totales del período contra el informe de liquidaciones del operador, no voucher por voucher.</p></details><details><summary>¿Qué pasa con una factura cedida a un factoring?</summary><p>El cliente le paga al factoring y no a ti, así que ese pago no aparece en tu cartola. Lo que ves es el anticipo del factoring. Marca la factura como cedida y crúzala contra la liquidación del factoring.</p></details><details><summary>¿Puedo automatizar la descarga del RCV sin entregar la clave del SII?</summary><p>Sí. La descarga puede correr con las credenciales de la propia empresa y dentro de su infraestructura, con un robot que entra a sii.cl como lo haría una persona. Así la clave tributaria no sale de la empresa.</p></details><details><summary>¿Cuándo empiezan a operar las Finanzas Abiertas en Chile?</summary><p>La CMF informó el 1 de junio de 2026 que posponía la entrada en vigor del Sistema de Finanzas Abiertas hasta julio de 2027. Hasta entonces, los movimientos se obtienen exportando la cartola del banco o con agregadores.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/industrias/finanzas/"><strong>Finanzas</strong><span>Consolidación, reporting y datos financieros trazables.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/automatizacion-rpa/"><strong>Automatización RPA</strong><span>Robots de software para reportería, portales y procesos documentales.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/consolidacion-financiera-multisociedad/"><span class="media"><img src="/assets/images/blog/finanzas.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Finanzas · Datos</span><span class="t">Consolidación financiera multi-sociedad: del Excel al dashboard</span></span></a><a class="card5 bp-relc rv" href="/blog/pipeline-datos-sii-conservador-bienes-raices/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Datos · Ingeniería</span><span class="t">Pipeline de datos a medida: integrar SII, Conservador de Bienes Raíces y oferta de mercado</span></span></a><a class="card5 bp-relc rv" href="/blog/web-scraping-a-escala-chile/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Web scraping · Datos</span><span class="t">Web scraping a escala en Chile: arquitectura, legalidad y costos</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

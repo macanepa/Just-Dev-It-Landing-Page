@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Información continua de fondos en la CMF | Just Dev It</title>
+    <meta name="description" content="Qué informan las AGF a la CMF por cada fondo de inversión según la NCG 532, con qué plazos, qué publica la ficha y cómo seguir tus fondos con un script." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/informacion-continua-fondos-inversion-cmf/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/informacion-continua-fondos-inversion-cmf/" />
+    <meta property="og:title" content="Información continua de fondos en la CMF | Just Dev It" />
+    <meta property="og:description" content="Qué informan las AGF a la CMF por cada fondo de inversión según la NCG 532, con qué plazos, qué publica la ficha y cómo seguir tus fondos con un script." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="Finanzas · Datos" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Información continua de fondos en la CMF | Just Dev It" />
+    <meta name="twitter:description" content="Qué informan las AGF a la CMF por cada fondo de inversión según la NCG 532, con qué plazos, qué publica la ficha y cómo seguir tus fondos con un script." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Información continua de fondos de inversión en la CMF: qué se informa, dónde se publica y cómo seguirla",
+          "item": "https://justdev.it/blog/informacion-continua-fondos-inversion-cmf/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Información continua de fondos de inversión en la CMF: qué se informa, dónde se publica y cómo seguirla",
+      "description": "Qué informan las AGF a la CMF por cada fondo de inversión según la NCG 532, con qué plazos, qué publica la ficha y cómo seguir tus fondos con un script.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/finanzas.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/informacion-continua-fondos-inversion-cmf/",
+      "mainEntityOfPage": "https://justdev.it/blog/informacion-continua-fondos-inversion-cmf/",
+      "wordCount": 2196,
+      "timeRequired": "PT11M",
+      "articleSection": "Finanzas · Datos",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es el MSI de Fondos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es el Manual de Sistema de Información de Fondos, creado por la NCG 532 de 2025. Reúne los archivos que las administradoras generales de fondos envían a la CMF sobre cada fondo: cartera, derivados, gastos, patrimonio, partícipes y disminuciones de capital. Se envía por CMF Supervisa desde el 1 de junio de 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hasta cuándo se envían las circulares antiguas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hasta el 30 de abril de 2027, según la NCG 582 del 17 de noviembre de 2026. Las circulares 1.333, 1.581, 1.603, 1.693, 1.782 y 1.850 y el Oficio Circular 481 quedan derogados desde el 1 de mayo de 2027, junto con los anexos de carteras de la Circular 1.998."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La CMF tiene una API para fondos de inversión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A diciembre de 2026 no encontramos una. La API que publica la CMF, la API CMF Bancos, entrega reportes de bancos e indicadores como la UF, el dólar y la UTM, con API key. Los datos de fondos se descargan desde la ficha de cada fondo en cmfchile.cl."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo descargo los estados financieros de un fondo de inversión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la ficha del fondo, pestaña Información Financiera, eliges el trimestre y el año. La página muestra los estados, un enlace a un XML con todas las cuentas y PDF con notas y análisis razonado. El XML se puede bajar y leer con un script."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden automatizar los valores cuota de un fondo de inversión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A diciembre de 2026, la pestaña Valores Cuota de la ficha pide un reCAPTCHA, así que no conviene automatizarla. El valor cuota diario sí llega a la CMF en el archivo FONDOS05 del MSI, pero no encontramos una descarga pública de ese archivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto se actualiza la cartera de un fondo de inversión en la CMF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La cartera pública es trimestral, a marzo, junio, septiembre y diciembre, y aparece junto con los estados financieros. Sus seis tablas calzan con los anexos de carteras de la Circular 1.998, que la NCG 532 elimina desde el 1 de mayo de 2027, así que conviene revisar si cambia después de esa fecha."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">Finanzas · Datos</span>
+            <h1 class="bp-title">Información continua de fondos de inversión en la CMF: qué se informa, dónde se publica y cómo seguirla</h1>
+            <p class="bp-dek">El MSI de Fondos, la transición hasta abril de 2027 y lo que sí puedes descargar hoy de cada fondo: estados financieros, cartera y hechos esenciales.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/finanzas.svg" alt="Ilustración del artículo: Finanzas · Datos" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Qué normas rigen la información de un fondo a diciembre de 2026</a></li><li><a href="#sec-2">Los siete archivos del MSI de Fondos y sus plazos</a></li><li><a href="#sec-3">Qué publica la CMF de cada fondo</a></li><li><a href="#sec-4">Cómo se descarga cada cosa</a></li><li><a href="#sec-5">Script: seguimiento de tus fondos en Python</a></li><li><a href="#sec-6">Del script a un seguimiento que corre solo</a></li><li><a href="#sec-7">Si eres AGF: cómo llegar al 1 de mayo de 2027</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Qué normas rigen la información de un fondo a diciembre de 2026</a></li><li><a href="#sec-2">Los siete archivos del MSI de Fondos y sus plazos</a></li><li><a href="#sec-3">Qué publica la CMF de cada fondo</a></li><li><a href="#sec-4">Cómo se descarga cada cosa</a></li><li><a href="#sec-5">Script: seguimiento de tus fondos en Python</a></li><li><a href="#sec-6">Del script a un seguimiento que corre solo</a></li><li><a href="#sec-7">Si eres AGF: cómo llegar al 1 de mayo de 2027</a></li></ol></details>
+            <div class="bp-lead">
+              <p>La información continua de un fondo de inversión es lo que su administradora general de fondos (AGF) le reporta a la CMF en forma periódica: cartera, gastos, patrimonio, partícipes, estados financieros y hechos esenciales. Una parte se queda en la CMF para fiscalizar. Otra aparece en la ficha pública de cada fondo en cmfchile.cl, y esa la puedes descargar y seguir con un script.</p><p>A diciembre de 2026 el tema está en transición: desde el 1 de junio de 2026 rige el Manual de Sistema de Información de Fondos (MSI de Fondos), y las AGF siguen enviando en paralelo lo de las circulares antiguas hasta el 30 de abril de 2027. Esta guía ordena qué pide cada norma y qué puedes descargar para seguir tus fondos. Lo que describimos del sitio de la CMF lo probamos el 11 de diciembre de 2026.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>La NCG 532 crea el MSI de Fondos: siete archivos por fondo que las AGF envían por CMF Supervisa desde el 1 de junio de 2026.</li><li>La NCG 582 alargó el envío en paralelo de las circulares antiguas hasta el 30 de abril de 2027; desde el 1 de mayo de 2027 quedan derogadas.</li><li>Los archivos del MSI son para fiscalizar. Lo público está en la ficha de cada fondo en cmfchile.cl.</li><li>Estados financieros con XML, cartera trimestral y hechos esenciales se descargan sin captcha; los valores cuota piden reCAPTCHA.</li><li>No encontramos una API de la CMF para fondos: la API CMF Bancos cubre bancos e indicadores.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Qué normas rigen la información de un fondo a diciembre de 2026</h2>
+            <p>La norma central es la <a href="https://www.cmfchile.cl/normativa/ncg_532_2025.pdf">Norma de Carácter General N°532</a>, del 28 de febrero de 2025, que crea el MSI de Fondos para los fondos y administradoras regulados por la Ley N°20.712. Otras normas la modificaron, y hay que leerlas juntas:</p><div class="bp-tabla"><table><thead><tr><th>Norma</th><th>Fecha</th><th>Qué hace</th></tr></thead><tbody><tr><td><a href="https://www.cmfchile.cl/normativa/ncg_532_2025.pdf">NCG 532</a></td><td>28-02-2025</td><td>Crea siete archivos por fondo (FONDOS01 a FONDOS07) y un formulario de garantías. Deroga las circulares 1.333, 1.581, 1.603, 1.693, 1.782 y 1.850 y el Oficio Circular 481 de 2005, y saca de la Circular 1.998 el resumen y los anexos de carteras.</td></tr><tr><td><a href="https://www.cmfchile.cl/normativa/ncg_551_2025.pdf">NCG 551</a></td><td>05-11-2025</td><td>Suma cuatro archivos sobre la propia AGF (AGFADC01 a 04), desde el 1 de julio de 2026.</td></tr><tr><td><a href="https://www.cmfchile.cl/normativa/ncg_554_2025.pdf">NCG 554</a></td><td>21-11-2025</td><td>Reescribe los siete archivos, cambia plazos, elimina el archivo de variables del reglamento interno y fija el inicio en el 1 de junio de 2026.</td></tr><tr><td><a href="https://www.cmfchile.cl/normativa/ncg_582_2026.pdf">NCG 582</a></td><td>17-11-2026</td><td>Alarga el envío en paralelo de 6 a 11 meses: hasta el 30 de abril de 2027.</td></tr></tbody></table></div><p>Hoy una AGF envía los archivos del MSI y además lo que pedían las circulares derogadas y los anexos de carteras de la Circular 1.998. El 1 de mayo de 2027 termina ese paralelo, como resume el <a href="https://www.cmfchile.cl/portal/prensa/625/w4-article-115009.html">comunicado de la CMF del 17 de noviembre de 2026</a>.</p><p>Siguen vigentes dos piezas más. La <a href="https://www.cmfchile.cl/normativa/cir_1998_2010.pdf">Circular 1.998</a> de 2010 pide estados financieros IFRS trimestrales, al 31 de marzo, 30 de junio, 30 de septiembre y 31 de diciembre, en miles de la moneda funcional del fondo, con el anual auditado. La NCG 365 de 2014 fija los contenidos mínimos de los reglamentos internos y cómo se depositan.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Los siete archivos del MSI de Fondos y sus plazos</h2>
+            <p>Los siete archivos del MSI se envían por CMF Supervisa, el canal oficial entre la CMF y sus fiscalizados. Estos son los plazos vigentes, con los cambios de la <a href="https://www.cmfchile.cl/normativa/ncg_554_2025.pdf">NCG 554</a>:</p><div class="bp-tabla"><table><thead><tr><th>Archivo</th><th>Qué contiene</th><th>Fondos mutuos y FI rescatables</th><th>FI no rescatables</th></tr></thead><tbody><tr><td>FONDOS01</td><td>Cartera sin derivados</td><td>Semanal, al miércoles, hasta el 2° día hábil; y mensual, hasta el 5° día hábil</td><td>Mensual, dentro de 5 días hábiles</td></tr><tr><td>FONDOS02</td><td>Identificación de los derivados que el fondo reporta al Banco Central por el SIID-TR</td><td>Mensual, hasta el 5° día hábil</td><td>Igual</td></tr><tr><td>FONDOS03</td><td>Gastos y remuneraciones cargados al fondo</td><td>Diario, al día hábil siguiente</td><td>Mensual con datos diarios, dentro de 10 días hábiles</td></tr><tr><td>FONDOS04</td><td>Gastos desagregados</td><td>Mensual con datos diarios, dentro de 5 días hábiles</td><td>No aplica</td></tr><tr><td>FONDOS05</td><td>Activos, pasivos, patrimonio, cuotas y valor cuota</td><td>Diario, antes de las 11:00 del día hábil siguiente</td><td>Igual</td></tr><tr><td>FONDOS06</td><td>Caracterización de los partícipes</td><td>Mensual, dentro de 5 días hábiles</td><td>Igual</td></tr><tr><td>FONDOS07</td><td>Disminuciones de capital</td><td>No aplica</td><td>Mensual, dentro de 10 días hábiles</td></tr></tbody></table></div><p>Son archivos de texto de largo fijo, en UTF-8, con un encabezado y una carátula de cuadratura que trae los totales por registro. Pasan por una validación física (largos, tipos, estructura) y una lógica (consistencia entre registros, archivos y carátula), según el <a href="https://www.cmfchile.cl/sitio/seil/software-manual/fomsi/MSIFondos_ManualdeUsuarios.pdf">manual de usuario del MSI de Fondos</a> de mayo de 2026. Las fichas técnicas de cada archivo están en la <a href="https://www.cmfchile.cl/portal/normativa/624/w4-propertyvalue-49345.html">página del MSI de Fondos</a>.</p><p>Estos archivos son para fiscalizar. Ni la NCG 532 ni sus modificaciones dicen que la CMF los vaya a publicar, y a diciembre de 2026 no encontramos una descarga pública de ellos.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Qué publica la CMF de cada fondo</h2>
+            <p>Lo público está en la ficha de cada fondo. Los fondos de inversión aparecen en dos listas: rescatables (código FIRES) y <a href="https://www.cmfchile.cl/institucional/mercados/consulta.php?mercado=V&amp;Estado=VI&amp;entidad=FINRE">no rescatables</a> (FINRE). Al 11 de diciembre de 2026 había 167 rescatables y 846 no rescatables vigentes. Estas pestañas de la ficha sirven para un seguimiento:</p><div class="bp-tabla"><table><thead><tr><th>Pestaña</th><th>Qué trae</th><th>Cómo se consulta</th></tr></thead><tbody><tr><td>Información Financiera</td><td>Estados financieros IFRS, un XML con todas las cuentas y PDF con notas y análisis razonado</td><td>Año y trimestre, sin captcha</td></tr><tr><td>Cartera de Inversiones</td><td>Seis tablas: emisores nacionales, extranjeros, método de la participación, bienes raíces, opciones, futuros y forwards</td><td>Año y trimestre, sin captcha</td></tr><tr><td>Hechos Esenciales</td><td>Fecha, número, materia y enlace a cada documento</td><td>Últimos N días o rango de fechas, sin captcha</td></tr><tr><td>Fechas de Divulgación de EEFF</td><td>Fecha de divulgación informada de cada trimestre</td><td>Por año</td></tr><tr><td>Reglamento Interno</td><td>Texto vigente y modificaciones</td><td>Lista de documentos</td></tr><tr><td>Valores Cuota</td><td>Valor cuota por serie</td><td>Rango de fechas, con reCAPTCHA</td></tr></tbody></table></div><p>Para calendarizar, no uses los plazos del texto original de la Circular 1.998 (30, 45 y 30 días). En los fondos que revisamos, la pestaña Fechas de Divulgación muestra el trimestre de marzo a fines de mayo, el de junio en septiembre, el de septiembre a fines de noviembre y el anual a fines de marzo.</p><p>Ojo con la cartera: sus seis tablas calzan con los anexos de carteras de la Circular 1.998, los que la NCG 532 elimina desde el 1 de mayo de 2027. Es probable que esa pestaña cambie de fuente o de frecuencia después de esa fecha; a diciembre de 2026, la CMF no lo ha anunciado.</p>
+          </section>
+          <blockquote class="bp-quote"><p>El 1 de mayo de 2027 termina el envío en paralelo de las circulares antiguas, y la cartera que hoy muestra la ficha pública calza con unos anexos que la NCG 532 elimina.</p></blockquote>
+          <section id="sec-4" class="bp-sec">
+            <h2>Cómo se descarga cada cosa</h2>
+            <p>No encontramos una API de la CMF para fondos. La que publica, la <a href="https://api.cmfchile.cl/documentacion/index.html">API CMF Bancos</a>, entrega reportes de bancos e indicadores como la UF y el dólar, con API key. Lo de los fondos se baja del sitio, con estas rutas que probamos:</p><ul><li><strong>Lista de fondos.</strong> <code>/institucional/mercados/descargar_consulta?mercado=V&amp;Estado=VI&amp;entidad=FINRE</code> entrega un CSV con RUN, nombre y administradora (con <code>FIRES</code>, los rescatables). Viene con BOM: léelo como <code>utf-8-sig</code>.</li><li><strong>Estados financieros.</strong> La ficha (<code>/institucional/mercados/entidad.php</code>, pestaña 29) recibe por POST el mes (<code>mm</code>), el año (<code>aa</code>) y el RUN. La respuesta trae el enlace al XML, cuyo nombre lleva fecha y hora, así que hay que sacarlo de la página. El XML usa un formato propio de la CMF: cada elemento <code>Cuenta</code> trae su código (<code>TotalActivo</code>), su contexto (<code>PeriodoActual</code>) y el monto.</li><li><strong>Cartera.</strong> <code>/institucional/inc/inf_financiera/ifrs_xml/ifrs_cartera_nac.php?rut=RUN&amp;periodo=AAAAMM</code> por GET, y lo mismo con <code>ext</code>, <code>met_part</code>, <code>bie_rai</code>, <code>op</code> y <code>fut_fw</code>. Cada una devuelve una tabla HTML con sus propias columnas; la de emisores nacionales trae nemotécnico, RUT del emisor, cantidad y Valolización al Cierre, con ese error de tipeo.</li><li><strong>Hechos esenciales.</strong> La pestaña 25 recibe por POST <code>dias</code> (los últimos N días) y devuelve la lista con el enlace a cada documento.</li></ul><p>No necesitas el parámetro <code>row</code> de los enlaces del sitio: basta con el RUN, el tipo de entidad, <code>vig=VI</code> y <code>control=svs</code>. Una tabla de cartera vacía puede significar que el fondo no tiene ese tipo de instrumento o que el trimestre no se publica aún; para distinguirlo, revisa si existe el XML de ese trimestre.</p><p>Los valores cuota son otra cosa: la pestaña pide un reCAPTCHA, y una consulta con captcha no se automatiza. Si necesitas la serie, pídesela a la administradora.</p>
+          </section>
+          <section id="sec-5" class="bp-sec">
+            <h2>Script: seguimiento de tus fondos en Python</h2>
+            <p>El script recibe los RUN de tus fondos, busca el último trimestre con estados financieros publicados, guarda sus cuentas y su cartera en SQLite y avisa de cada hecho esencial nuevo de los últimos 30 días. Lo corrimos el 11 de diciembre de 2026 contra el sitio público con un fondo rescatable y uno no rescatable: bajó el trimestre a septiembre de 2026 de ambos, y la segunda corrida no repitió nada. Necesita <code>requests</code>.</p><pre><code># Uso: python seguimiento_fondos.py 1234 5678  (RUN de cada fondo, sin dígito verificador)
+import csv, html, io, json, re, sqlite3, sys, time
+from datetime import date, datetime
+from urllib.parse import urljoin
+import xml.etree.ElementTree as ET
+import requests
+
+CMF = "https://www.cmfchile.cl/institucional/"
+sesion = requests.Session()
+sesion.headers["User-Agent"] = "seguimiento-fondos/1.0"
+
+
+def pedir(metodo, url, **kw):
+    time.sleep(1)  # una consulta por segundo
+    r = sesion.request(metodo, url, timeout=90, **kw)
+    r.raise_for_status()
+    return r
+
+
+def tablas(pagina):
+    """Cada fila de las tablas HTML como (textos de las celdas, enlaces)."""
+    filas = []
+    for tr in re.findall(r"(?s)&lt;tr.*?&lt;/tr&gt;", pagina):
+        celdas = re.findall(r"(?s)&lt;t[dh][^&gt;]*&gt;(.*?)&lt;/t[dh]&gt;", tr)
+        textos = [html.unescape(re.sub(r"&lt;[^&gt;]+&gt;", "", c)).strip() for c in celdas]
+        filas.append((textos, re.findall(r'href="([^"]+)"', tr)))
+    return filas
+
+
+def catalogo():
+    """RUN -&gt; (tipo, nombre) de los fondos de inversión vigentes."""
+    fondos = {}
+    for tipo in ("FIRES", "FINRE"):
+        r = pedir("GET", CMF + "mercados/descargar_consulta",
+                  params={"mercado": "V", "Estado": "VI", "entidad": tipo})
+        for fila in csv.reader(io.StringIO(r.content.decode("utf-8-sig"))):
+            if fila and fila[0][:1].isdigit():
+                fondos[fila[0].split("-")[0]] = (tipo, fila[1])
+    return fondos
+
+
+def ficha(run, tipo, pestania, datos):
+    params = {"mercado": "V", "rut": run, "tipoentidad": tipo, "vig": "VI",
+              "control": "svs", "pestania": pestania}
+    return pedir("POST", CMF + "mercados/entidad.php", params=params, data=datos)
+
+
+def estados_financieros(run, tipo, periodo):
+    """Cuentas del XML del trimestre AAAAMM, o [] si no está publicado."""
+    r = ficha(run, tipo, 29, {"mm": periodo[4:], "aa": periodo[:4], "rut": run})
+    xml = re.search(r'href="([^"]*ifrs_xml_verarchivo\.php\?archivo=FIEF[^"]+)"', r.text)
+    if not xml:
+        return []
+    raiz = ET.fromstring(pedir("GET", urljoin(r.url, html.unescape(xml.group(1)))).content)
+    return [(c.get("CodigoCuenta"), c.get("Context"), c.text) for c in raiz.iter("Cuenta")]
+
+
+def cartera(run, periodo):
+    filas = []
+    for tipo in ("nac", "ext", "met_part", "bie_rai", "op", "fut_fw"):
+        r = pedir("GET", f"{CMF}inc/inf_financiera/ifrs_xml/ifrs_cartera_{tipo}.php",
+                  params={"rut": run, "periodo": periodo})
+        t = tablas(r.text)
+        if len(t) &gt; 2:  # título, cabecera y filas; la de TOTAL parte vacía
+            filas += [(tipo, dict(zip(t[1][0], f))) for f, _ in t[2:] if f and f[0]]
+    return filas
+
+
+def hechos_esenciales(run, tipo, dias=30):
+    r = ficha(run, tipo, 25, {"dias": dias, "formulario": "1", "rut": run})
+    return [(f[1], f[0], f[3], urljoin(r.url, html.unescape(e[0])))
+            for f, e in tablas(r.text) if len(f) == 4 and e]
+
+
+def trimestres(hoy, n=4):
+    """Los n últimos cierres trimestrales (AAAAMM), del más reciente hacia atrás."""
+    a, m = hoy.year, (hoy.month - 1) // 3 * 3
+    for _ in range(n):
+        if m == 0:
+            a, m = a - 1, 12
+        yield f"{a}{m:02d}"
+        m -= 3
+
+
+def main(runs):
+    db = sqlite3.connect("fondos_cmf.db")
+    db.executescript("""
+        CREATE TABLE IF NOT EXISTS cuenta (run, periodo, codigo, contexto, valor, cosecha);
+        CREATE TABLE IF NOT EXISTS instrumento (run, periodo, cartera, fila, cosecha);
+        CREATE TABLE IF NOT EXISTS hecho (run, numero PRIMARY KEY, fecha, materia, url);""")
+    cosecha = datetime.now().isoformat(timespec="seconds")
+    fondos = catalogo()
+    for run in runs:
+        if run not in fondos:
+            print(run, "no está entre los fondos de inversión vigentes")
+            continue
+        tipo, nombre = fondos[run]
+        for periodo in trimestres(date.today()):
+            if db.execute("SELECT 1 FROM cuenta WHERE run=? AND periodo=?", (run, periodo)).fetchone():
+                break  # el último trimestre publicado ya está en la base
+            cuentas = estados_financieros(run, tipo, periodo)
+            if cuentas:
+                db.executemany("INSERT INTO cuenta VALUES (?,?,?,?,?,?)",
+                               [(run, periodo, *c, cosecha) for c in cuentas])
+                db.executemany("INSERT INTO instrumento VALUES (?,?,?,?,?)",  # cada tipo trae sus columnas
+                               [(run, periodo, t, json.dumps(i, ensure_ascii=False), cosecha)
+                                for t, i in cartera(run, periodo)])
+                print(run, nombre, "trimestre nuevo:", periodo)
+                break
+        for h in hechos_esenciales(run, tipo):
+            if db.execute("INSERT OR IGNORE INTO hecho VALUES (?,?,?,?,?)", (run, *h)).rowcount:
+                print(run, "hecho esencial nuevo:", h[1], h[2], h[3])
+        db.commit()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])</code></pre><p>Si lo adaptas: cada trimestre se guarda una vez, así que para detectar un reenvío de la AGF guarda también el nombre del XML. Cada fila de cartera se guarda completa, en JSON, porque las columnas cambian según el tipo, y los montos vienen como texto en formato chileno (<code>21.300</code>).</p>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Del script a un seguimiento que corre solo</h2>
+            <p>Lo que le falta al script para correr solo:</p><ul><li><strong>Una hora fija.</strong> Córrelo cada día hábil con cron o el programador de tu nube. Los estados financieros y la cartera entran solos cuando aparece el trimestre nuevo.</li><li><strong>Una alerta por atraso,</strong> con las fechas de divulgación de años anteriores.</li><li><strong>La fecha de descarga en cada dato,</strong> para saber qué versión usaste en cada informe si la AGF corrige algo.</li><li><strong>Una revisión antes del 1 de mayo de 2027.</strong> Si la pestaña de cartera cambia, es lo primero que se rompe.</li></ul><p>Si el seguimiento alimenta un comité de inversiones o un informe a clientes, lo normal es llevarlo a un pipeline con data warehouse, controles y alertas. Es el trabajo que hacemos en <a href="/servicios/data-engineering/">ingeniería de datos</a>, y en <a href="/industrias/finanzas/">software para finanzas</a> contamos cómo lo aplicamos en el sector.</p>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Si eres AGF: cómo llegar al 1 de mayo de 2027</h2>
+            <p>Para una administradora el problema es el inverso: generar siete archivos de largo fijo con su carátula, a tiempo y sin errores, desde la cartera, la contabilidad y el registro de partícipes. Lo que recomendamos:</p><ul><li><strong>Una sola fuente por dato.</strong> La cartera del FONDOS01 y la de los estados financieros tienen que salir del mismo origen, o las diferencias aparecen en la validación lógica o en una revisión posterior.</li><li><strong>Archivos generados con código.</strong> Un generador que arma el encabezado, rellena según el tipo de dato y calcula la carátula desde los mismos registros ataca la causa típica de rechazo: largos y formatos.</li><li><strong>Validar antes de subir,</strong> con las reglas físicas del manual replicadas en tu lado.</li><li><strong>Usar el paralelo como prueba.</strong> Hasta el 30 de abril de 2027 envías por las dos vías: compara ambas salidas cada mes.</li></ul><p>Ese flujo se puede automatizar sobre los sistemas que la AGF ya tiene, con <a href="/servicios/automatizacion-rpa/">automatización</a> donde no hay integración y un pipeline de datos donde sí la hay.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Qué es el MSI de Fondos?</summary><p>Es el Manual de Sistema de Información de Fondos, creado por la NCG 532 de 2025. Reúne los archivos que las administradoras generales de fondos envían a la CMF sobre cada fondo: cartera, derivados, gastos, patrimonio, partícipes y disminuciones de capital. Se envía por CMF Supervisa desde el 1 de junio de 2026.</p></details><details><summary>¿Hasta cuándo se envían las circulares antiguas?</summary><p>Hasta el 30 de abril de 2027, según la NCG 582 del 17 de noviembre de 2026. Las circulares 1.333, 1.581, 1.603, 1.693, 1.782 y 1.850 y el Oficio Circular 481 quedan derogados desde el 1 de mayo de 2027, junto con los anexos de carteras de la Circular 1.998.</p></details><details><summary>¿La CMF tiene una API para fondos de inversión?</summary><p>A diciembre de 2026 no encontramos una. La API que publica la CMF, la API CMF Bancos, entrega reportes de bancos e indicadores como la UF, el dólar y la UTM, con API key. Los datos de fondos se descargan desde la ficha de cada fondo en cmfchile.cl.</p></details><details><summary>¿Cómo descargo los estados financieros de un fondo de inversión?</summary><p>En la ficha del fondo, pestaña Información Financiera, eliges el trimestre y el año. La página muestra los estados, un enlace a un XML con todas las cuentas y PDF con notas y análisis razonado. El XML se puede bajar y leer con un script.</p></details><details><summary>¿Se pueden automatizar los valores cuota de un fondo de inversión?</summary><p>A diciembre de 2026, la pestaña Valores Cuota de la ficha pide un reCAPTCHA, así que no conviene automatizarla. El valor cuota diario sí llega a la CMF en el archivo FONDOS05 del MSI, pero no encontramos una descarga pública de ese archivo.</p></details><details><summary>¿Cada cuánto se actualiza la cartera de un fondo de inversión en la CMF?</summary><p>La cartera pública es trimestral, a marzo, junio, septiembre y diciembre, y aparece junto con los estados financieros. Sus seis tablas calzan con los anexos de carteras de la Circular 1.998, que la NCG 532 elimina desde el 1 de mayo de 2027, así que conviene revisar si cambia después de esa fecha.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/industrias/finanzas/"><strong>Finanzas</strong><span>Consolidación, reporting y datos financieros trazables.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/automatizacion-rpa/"><strong>Automatización RPA</strong><span>Robots de software para reportería, portales y procesos documentales.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/consolidacion-financiera-multisociedad/"><span class="media"><img src="/assets/images/blog/finanzas.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Finanzas · Datos</span><span class="t">Consolidación financiera multi-sociedad: del Excel al dashboard</span></span></a><a class="card5 bp-relc rv" href="/blog/conciliar-rcv-sii-cartola-banco/"><span class="media"><img src="/assets/images/blog/finanzas.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Finanzas · Conciliación</span><span class="t">Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco</span></span></a><a class="card5 bp-relc rv" href="/blog/web-scraping-a-escala-chile/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Web scraping · Datos</span><span class="t">Web scraping a escala en Chile: arquitectura, legalidad y costos</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>
