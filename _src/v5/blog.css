@@ -264,3 +264,8 @@ main:has(#t-todos:not(:checked)) .bi-card--wide .t { font-size: 1.08rem; }
 .bp-sec :not(pre) > code { font: 400 .88em var(--mono); padding: .1em .4em; border-radius: 6px; background: rgba(255, 255, 255, .06); border: 1px solid var(--line); color: var(--ink); }
 .bp-sec .bp-tabla { overflow-x: auto; margin: 0 0 1.5rem; }
 .bp-sec .bp-tabla table { margin: 0; }
+
+/* Celular: portadas más bajas en el índice y en relacionados, para que la lista no sea eterna (v6) */
+@media (max-width: 640px) {
+  main .bi-card .media, main .bi-card.bi-card--wide .media, main:has(#t-todos:not(:checked)) .bi-card--wide .media, .bp-relc .media { aspect-ratio: 2.4 / 1; }
+}

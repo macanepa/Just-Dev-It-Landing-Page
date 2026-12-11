@@ -24,8 +24,8 @@ Datos verificables:
   urbana a nivel nacional. Se usa gratis con registro; los planes pagados suman escala y el uso
   de la IA (chat, conector MCP para Claude o ChatGPT y API). Citada por prensa nacional: CNN
   Chile, La Tercera y T13 (abril 2026).
-- Clientes que se pueden citar: Pacific Hydro Chile, Macal, Contego y ESE Business School
-  (Universidad de los Andes).
+- Clientes que se pueden citar: Copec, Pacific Hydro Chile, Ameris, Contego, Macal, Grupo DLC y
+  ESE Business School (Universidad de los Andes).
 - Experiencia por sector: multinacional de energía renovable
   (reportería operativa y consolidación de datos de planta), grupo empresarial multi-sociedad
   (integración ERP-CRM y consolidación financiera), empresa de validación documental y

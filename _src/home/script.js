@@ -192,7 +192,7 @@
   // Data Inmobiliaria: recorrido guiado por capturas reales (la página baja y se acerca a cada capacidad)
   (function(){
   var r=document.querySelector("[data-dvc]");if(!r)return;
-  var modo=r.getAttribute("data-modo"),visor=r.querySelector(".dvc-visor"),foco=r.querySelector(".dvc-foco"),url=r.querySelector(".dvc-url");
+  var modo=r.getAttribute("data-modo"),visor=r.querySelector(".dvc-visor"),foco=r.querySelector(".dvc-foco"),url=r.querySelector(".dvc-url"),desc=r.querySelector(".dvc-desc");
   var tabs=[].slice.call(r.querySelectorAll(".dvc-tab")),grupos=[].slice.call(r.querySelectorAll(".dvc-grupo")),capas={};
   [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
   var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600,cerca=false;
@@ -222,6 +222,9 @@
     tabs.forEach(function(t,i){t.setAttribute("aria-selected",i===s?"true":"false")});
     grupos.forEach(function(g,i){g.hidden=i!==s});
     caps().forEach(function(c,i){c.classList.remove("activo");void c.offsetWidth;c.classList.toggle("activo",i===v)});
+    var act=caps()[v];if(desc)desc.textContent=act.querySelector(".d").textContent;
+    // En el celular las opciones van en una fila que se desliza: la activa queda a la vista sin mover la página
+    var fila=act.closest("ol");if(fila&&fila.scrollWidth>fila.clientWidth+4){var x=act.getBoundingClientRect().left-fila.getBoundingClientRect().left+fila.scrollLeft-20;fila.scrollTo({left:Math.max(0,x),behavior:quieto?"auto":"smooth"})}
     if(cerca)caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])});
     encuadrar();
     clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}

@@ -18,8 +18,9 @@ autorizados, rutas locales, credenciales).
   isócronas y estadísticas, chat y conector de IA para Claude, ChatGPT y Gemini. Su cifra pública
   es la del mensaje de marca vigente de DI (al 07-12-2026: 9,6 millones de roles del SII,
   compraventas desde 1998).
-- Clientes que se pueden nombrar en público: Pacific Hydro Chile, Macal, Contego y ESE Business
-  School (UANDES). Ningún otro sin autorización escrita de Joaquín.
+- Clientes que se pueden nombrar en público: Copec, Pacific Hydro Chile, Ameris, Contego, Macal,
+  Grupo DLC y ESE Business School (UANDES); Copec, Ameris y Grupo DLC, autorizados por Joaquín el
+  11-12-2026. Ningún otro sin autorización escrita de Joaquín.
 
 ## Cómo se arma el sitio (v5, desde el 10-12-2026)
 
