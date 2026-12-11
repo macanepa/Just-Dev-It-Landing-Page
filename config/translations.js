@@ -210,6 +210,27 @@ const translations = {
         "title": "Hablas con <span class=\"grad\">quienes lo construyen</span>",
         "sub": "Just Dev It SpA nació en 2023 en Santiago. Sin capas de ventas ni intermediarios: cada proyecto lo llevamos nosotros."
       },
+      "faq": {
+        "kicker": "Preguntas frecuentes",
+        "title": "Lo que nos preguntan <span class=\"grad\">antes de partir</span>",
+        "sub": "Si la tuya no está, escríbenos y te responde quien lo va a construir.",
+        "q1": "¿Qué hace Just Dev It?",
+        "a1": "Somos una consultora chilena de software, datos e inteligencia artificial, fundada en 2023 en Santiago. Construimos software a medida, pipelines de datos, automatizaciones y Context Core, la capa que conecta la IA con los datos de tu empresa.",
+        "q2": "¿Qué es Context Core?",
+        "a2": "Es una capa de contexto, servida como servidor MCP, que conecta Claude, ChatGPT u otra IA compatible con los documentos, datos y procesos de tu empresa. Es de solo lectura, respeta los permisos que cada persona ya tiene y cada respuesta cita su fuente.",
+        "q3": "¿La IA puede modificar mis sistemas o ver más de lo que corresponde?",
+        "a3": "No. Context Core consulta tus sistemas, pero no escribe en ellos. Y cada persona ve solo lo que ya puede ver según los permisos de tu empresa.",
+        "q4": "¿Con qué sistemas se conecta?",
+        "a4": "Con los que ya usa tu empresa: ERP, CRM, planillas, bases de datos, Google Drive o correo, entre otros. En el diagnóstico definimos por cuáles partir.",
+        "q5": "¿Cómo se cotiza un proyecto?",
+        "a5": "Partimos con un diagnóstico del proceso y de los datos. Después te enviamos una propuesta con alcance, precio y plazo cerrados, y trabajamos por etapas, con entregas que tu equipo puede usar desde la primera.",
+        "q6": "¿Qué es Data Inmobiliaria?",
+        "a6": "Es nuestro producto propio: una plataforma con datos del mercado inmobiliario chileno (roles del SII, compraventas inscritas desde 1998, oferta publicada y normativa), con ficha por propiedad, mapa con isócronas y estadísticas, chat y conector para Claude, ChatGPT y Gemini.",
+        "q7": "¿Con quién trabajo durante el proyecto?",
+        "a7": "Directo con quienes lo programan. Los socios fundadores llevan cada proyecto, sin capas de ventas ni intermediarios.",
+        "q8": "¿Dónde están y con qué industrias trabajan?",
+        "a8": "Estamos en Las Condes, Santiago de Chile. Trabajamos con empresas de energía renovable, minería, finanzas, legal y cobranza, e inmobiliario."
+      },
       "ct": {
         "who": "Hablas directo con los socios fundadores, <strong>Joaquín y Matías</strong>."
       }
@@ -935,6 +956,27 @@ const translations = {
       },
       "ct": {
         "who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
+      },
+      "faq": {
+        "q1": "What does Just Dev It do?",
+        "a1": "We are a Chilean software, data and AI consultancy founded in 2023 in Santiago. We build custom software, data pipelines, automations and Context Core, the layer that connects AI to your company's data.",
+        "q2": "What is Context Core?",
+        "a2": "It is a context layer, served as an MCP server, that connects Claude, ChatGPT or another compatible AI to your company's documents, data and processes. It is read-only, respects the permissions each person already has, and every answer cites its source.",
+        "q3": "Can the AI change my systems or see more than it should?",
+        "a3": "No. Context Core queries your systems but never writes to them. And each person only sees what they can already see under your company's permissions.",
+        "q4": "Which systems does it connect to?",
+        "a4": "The ones your company already uses: ERP, CRM, spreadsheets, databases, Google Drive or email, among others. The assessment defines where to start.",
+        "q5": "How is a project quoted?",
+        "a5": "We start with an assessment of the process and the data. Then we send a proposal with fixed scope, price and timeline, and we work in stages, with deliveries your team can use from the first one.",
+        "q6": "What is Data Inmobiliaria?",
+        "a6": "It is our own product: a platform with Chilean real estate market data (SII tax rolls, registered sales since 1998, listings and zoning), with a sheet per property, a map with isochrones and statistics, a chat and a connector for Claude, ChatGPT and Gemini.",
+        "q7": "Who do I work with during the project?",
+        "a7": "Directly with the people who write the code. The founding partners run every project, with no sales layers or intermediaries.",
+        "q8": "Where are you and which industries do you work with?",
+        "a8": "We are in Las Condes, Santiago, Chile. We work with companies in renewable energy, mining, finance, legal and collections, and real estate.",
+        "kicker": "Frequently asked questions",
+        "title": "What people ask us <span class=\"grad\">before starting</span>",
+        "sub": "If yours isn't here, write to us and the people who will build it will answer."
       }
     },
     // home5:fin

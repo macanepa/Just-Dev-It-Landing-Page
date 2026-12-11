@@ -1,11 +1,15 @@
 # Just Dev It
 
 > Just Dev It SpA (RUT 77.868.183-8) es una consultora chilena de software, datos e inteligencia
-> artificial, fundada en 2023 en Santiago de Chile por Joaquín Espíldora (CEO) y Matías Cánepa
-> (CTO), con domicilio en Las Condes. Conecta la IA con los datos de las empresas mediante una
-> capa de contexto (Context Core) consultable por servidores MCP, y desarrolla software a medida
-> para automatización, ingeniería de datos e integración de sistemas ERP/CRM. Trabaja con
-> empresas de energía renovable, LegalTech, minería, finanzas (AGFs y fondos) y PropTech.
+> artificial, fundada en 2023 en Santiago de Chile (Las Condes) por Joaquín Espíldora (CEO) y
+> Matías Cánepa (CTO). Construye software a medida, pipelines de datos, automatizaciones (RPA),
+> agentes de IA y Context Core: la capa de contexto que conecta Claude, ChatGPT u otra IA
+> compatible con MCP a los documentos, datos y procesos de una empresa, de solo lectura, con los
+> permisos de cada persona y citando la fuente de cada respuesta. Su producto propio es Data
+> Inmobiliaria (datainmobiliaria.cl). Trabaja con empresas de energía renovable, minería,
+> finanzas, legal y cobranza, e inmobiliario.
+
+Texto completo de todas las páginas, en Markdown: https://justdev.it/llms-full.txt
 
 Datos verificables:
 - +20 proyectos de desarrollo a medida ejecutados. Propuesta con alcance, precio y plazo
@@ -20,7 +24,9 @@ Datos verificables:
   urbana a nivel nacional. Se usa gratis con registro; los planes pagados suman escala y el uso
   de la IA (chat, conector MCP para Claude o ChatGPT y API). Citada por prensa nacional: CNN
   Chile, La Tercera y T13 (abril 2026).
-- Experiencia por sector (sin nombrar clientes): multinacional de energía renovable
+- Clientes que se pueden citar: Pacific Hydro Chile, Macal, Contego y ESE Business School
+  (Universidad de los Andes).
+- Experiencia por sector: multinacional de energía renovable
   (reportería operativa y consolidación de datos de planta), grupo empresarial multi-sociedad
   (integración ERP-CRM y consolidación financiera), empresa de validación documental y
   compliance, estudio jurídico / cobranza judicial (automatización del Poder Judicial) y
@@ -64,6 +70,34 @@ Datos verificables:
 - [Cómo cumplir la Ley 21.719 al conectar IA a tus datos](https://justdev.it/blog/cumplir-ley-21719-ia-datos-empresa/): postura técnica (solo lectura, datos en tu entorno, trazabilidad, minimización) para usar IA conforme a la ley; orientación general, no asesoría legal.
 - [Pipeline de datos a medida: SII, Conservador de Bienes Raíces y oferta de mercado](https://justdev.it/blog/pipeline-datos-sii-conservador-bienes-raices/): cruzar catastro del SII, inscripciones del CBR y la oferta publicada del mercado en un data warehouse consultable (la arquitectura detrás de Data Inmobiliaria).
 - [RAG sobre tus documentos internos: respuestas con cita a la fuente](https://justdev.it/blog/rag-documentos-internos-empresa/): asistentes que responden sobre el corpus interno citando el documento de origen; RAG vs fine-tuning vs MCP.
+
+## Data Inmobiliaria (producto propio)
+
+- [Data Inmobiliaria](https://datainmobiliaria.cl): plataforma de datos del mercado inmobiliario chileno.
+  - Ficha de cada propiedad: búsqueda por dirección o por rol; avalúo fiscal, contribuciones,
+    superficie, año y material; ventas históricas inscritas con UF/m²; copropiedad (todas las
+    unidades del edificio y sus ventas); normativa del terreno según el plan regulador; mercado de
+    la zona e historial de precios de los avisos.
+  - Mapa: isócronas (lo que queda a 10 minutos caminando), estadísticas al instante de cualquier
+    zona (promedio, mediana, cuartiles y dispersión del UF/m²), zonas comparadas, capa de
+    normativa y zonas guardadas.
+  - Chat en la plataforma y conector de IA para Claude, ChatGPT y Gemini: un Context Core del
+    mercado inmobiliario que responde con datos oficiales (SII, Conservadores, portales) y dice de
+    dónde salen.
+- [Caso técnico: cómo se construyó](https://justdev.it/casos/data-inmobiliaria/).
+
+## Preguntas frecuentes
+
+- ¿Qué es Context Core? Una capa de contexto, servida como servidor MCP, que conecta Claude,
+  ChatGPT u otra IA compatible con los documentos, datos y procesos de una empresa. Es de solo
+  lectura, respeta los permisos de cada persona y cada respuesta cita su fuente.
+- ¿La IA puede modificar los sistemas de la empresa? No: Context Core consulta, pero no escribe.
+- ¿Con qué sistemas se conecta? Con los que la empresa ya usa: ERP, CRM, planillas, bases de
+  datos, Google Drive o correo, entre otros.
+- ¿Cómo se cotiza? Diagnóstico del proceso y de los datos, y luego una propuesta con alcance,
+  precio y plazo cerrados; el trabajo va por etapas con entregas usables. No hay precios
+  publicados: se cotiza según alcance.
+- ¿Con quién se trabaja? Directo con los socios fundadores, que llevan cada proyecto.
 
 ## Contacto
 
