@@ -48,7 +48,7 @@ const translations = {
         "e3c1": "[1] Oportunidades · CRM",
         "e3c2": "[2] Correo de ventas"
       },
-      "trust": "Han confiado en nosotros",
+      "trust": "Clientes que usan nuestras soluciones",
       "man": {
         "kicker": "Por qué Context Core",
         "t1": "La IA no conoce tu empresa.",
@@ -810,7 +810,7 @@ const translations = {
         "e3c1": "[1] Opportunities · CRM",
         "e3c2": "[2] Sales inbox"
       },
-      "trust": "Trusted by",
+      "trust": "Clients using our solutions",
       "services": {
         "kicker": "What we do",
         "title": "Software, data and AI <span class=\"grad\">used every single day</span>",

@@ -70,9 +70,23 @@
 .h8-trust { position: relative; display: flex; align-items: center; gap: 18px 48px; flex-wrap: wrap; margin-top: clamp(28px, 5vh, 56px); padding-top: 20px; border-top: 1px solid rgba(11, 11, 20, .1); animation: sube 1s var(--ease) .45s both; }
 .h8-trust p { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #5C6270; }
 .h8-trust ul { display: flex; align-items: center; gap: 18px 44px; flex-wrap: wrap; margin-left: auto; }
-.h8-trust img { width: auto; filter: brightness(0); opacity: .55; transition: opacity .25s; }
+.h8-trust img { width: auto; filter: brightness(0); opacity: .62; transition: opacity .25s; }
 .h8-trust li:hover img { opacity: .9; }
-.h8-trust .l-phc { height: 32px; } .h8-trust .l-contego { height: 19px; } .h8-trust .l-macal { height: 17px; } .h8-trust .l-copec { height: 19px; } .h8-trust .l-ameris { height: 21px; } .h8-trust .l-dlc { height: 32px; } .h8-trust .l-ese { height: 30px; filter: grayscale(1) contrast(1.2); opacity: .75; border-radius: 4px; }
+.h8-trust .l-phc { height: 38px; } .h8-trust .l-contego { height: 19px; } .h8-trust .l-macal { height: 17px; } .h8-trust .l-copec { height: 19px; } .h8-trust .l-ameris { height: 21px; } .h8-trust .l-dlc { height: 32px; } .h8-trust .l-ese { height: 36px; }
+
+/* Clientes: un título, los siete logos y dos cintas de marcas que avanzan en sentidos opuestos
+   (cada una se detiene al pasar el mouse y queda quieta con movimiento reducido) */
+.h8-trust { flex-direction: column; align-items: stretch; gap: 22px; }
+.h8-trust ul { margin-left: 0; justify-content: space-between; }
+.h8-di { display: grid; gap: 16px; width: 100%; }
+.h8-di-pista { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.h8-di-cinta { display: flex; width: max-content; animation: cinta-di 150s linear infinite; }
+.h8-di-cinta--rev { animation-direction: reverse; }
+.h8-di-cinta img { height: 34px; width: auto; max-width: none; opacity: .5; }
+.h8-di-pista:hover .h8-di-cinta { animation-play-state: paused; }
+@keyframes cinta-di { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .h8-di-cinta { animation: none; } .h8-di-pista { overflow-x: auto; } }
+@media (max-width: 640px) { .h8-di { gap: 12px; } .h8-di-cinta img { height: 28px; } }
 
 /* ===== Por qué Context Core (oscuro): una idea corta y tres apoyos ===== */
 .ctx8-head { max-width: 46rem; margin-bottom: clamp(36px, 4.5vw, 56px); }
@@ -415,6 +429,6 @@
   /* Siete logos: grilla de cuatro columnas, sin uno suelto en la última línea */
   .h8-trust ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 14px; width: 100%; align-items: center; }
   .h8-trust img { max-width: 100%; }
-  .h8-trust .l-phc { height: 27px; } .h8-trust .l-contego { height: 15px; } .h8-trust .l-macal { height: 14px; } .h8-trust .l-copec { height: 15px; }
-  .h8-trust .l-ameris { height: 17px; } .h8-trust .l-dlc { height: 28px; } .h8-trust .l-ese { height: 26px; }
+  .h8-trust .l-phc { height: 31px; } .h8-trust .l-contego { height: 15px; } .h8-trust .l-macal { height: 14px; } .h8-trust .l-copec { height: 15px; }
+  .h8-trust .l-ameris { height: 17px; } .h8-trust .l-dlc { height: 28px; } .h8-trust .l-ese { height: 30px; }
 }
