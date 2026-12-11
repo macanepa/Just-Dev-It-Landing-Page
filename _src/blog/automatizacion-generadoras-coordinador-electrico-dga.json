@@ -22,7 +22,7 @@
     },
     {
       "h2": "Cómo se resuelve: integración con la API del Coordinador",
-      "html": "<p>El reporte operativo diario se automatiza obteniendo los datos directamente del Coordinador Eléctrico Nacional a través de su <strong>API oficial</strong>, el Sistema de Información Pública (SIP), que expone costos marginales, operación programada, generación y otros conjuntos sin necesidad de revisar portales a mano. Un flujo programado descarga los datos, los <strong>consolida</strong> con la información interna de las centrales, los <strong>valida</strong> en estructura y completitud y los deja en un repositorio central listo para alimentar dashboards de BI.</p><p>Si el proceso detecta datos faltantes o inconsistentes, emite <strong>alertas automáticas</strong> para que el equipo intervenga antes de que el problema escale. Como la fuente es la API oficial y pública del propio Coordinador, la integración es estable y no depende de trucos frágiles: se apoya en la vía que la institución dispone para entregar su información.</p>"
+      "html": "<p>El reporte operativo diario se automatiza obteniendo los datos directamente del Coordinador Eléctrico Nacional a través de su <strong>API oficial</strong>, el Sistema de Información Pública (SIP), que expone costos marginales, operación programada, generación y otros conjuntos sin necesidad de revisar portales a mano. Un flujo programado descarga los datos, los <strong>consolida</strong> con la información interna de las centrales, los <strong>valida</strong> en estructura y completitud y los deja en un repositorio central listo para alimentar dashboards de BI.</p><p>Si el proceso detecta datos faltantes o inconsistentes, emite <strong>alertas automáticas</strong> para que el equipo intervenga antes de que el problema escale. Como la fuente es la API oficial y pública del propio Coordinador, la integración es estable y no depende de trucos frágiles: se apoya en la vía que la institución dispone para entregar su información.</p><p>Los datos son públicos, pero cada consulta lleva la credencial del plan SIP, que se obtiene registrándose en el portal de desarrolladores del Coordinador. El paso a paso, con un script en Python que baja los costos marginales con paginación y reintentos, está en nuestra guía de <a href=\"/blog/api-coordinador-electrico-nacional-python/\">cómo bajar los costos marginales del Coordinador Eléctrico Nacional con Python</a>.</p>"
     },
     {
       "h2": "La arquitectura: cómo funciona por dentro",
@@ -75,6 +75,6 @@
   "related": [
     "que-es-mcp-conectar-datos-llm-seguro",
     "web-scraping-a-escala-chile",
-    "automatizacion-poder-judicial-pjud"
+    "api-coordinador-electrico-nacional-python"
   ]
 }

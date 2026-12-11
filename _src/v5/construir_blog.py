@@ -29,6 +29,18 @@ MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", 
 DESTACADO = "como-construimos-conector-ia-data-inmobiliaria"
 # orden de la grilla: evita dos portadas iguales seguidas
 ORDEN = [
+    "crear-conector-mcp-claude-python",
+    "datos-vertimiento-energia-renovable-chile",
+    "politica-uso-ia-empresa-chile-plantilla",
+    "api-mercado-publico-python",
+    "conectar-claude-power-bi",
+    "permisos-edificacion-ine-datos",
+    "informacion-continua-fondos-inversion-cmf",
+    "chatgpt-claude-sharepoint-permisos",
+    "rpa-vs-api-como-decidir",
+    "conectar-claude-bigquery-mcp",
+    "eliminaciones-intercompania-consolidacion",
+    "api-erp-chile-defontana-softland-ia",
     "como-leer-ficha-propiedad-avaluo-fiscal-rol",
     "api-coordinador-electrico-nacional-python",
     "extraer-datos-facturas-xml-dte-ia",

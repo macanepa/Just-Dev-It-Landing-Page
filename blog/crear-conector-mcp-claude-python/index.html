@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Crear tu conector MCP para Claude en Python | Just Dev It</title>
+    <meta name="description" content="Guía con código probado para crear un conector MCP propio para Claude en Python: solo lectura, herramientas acotadas, permisos por persona y registro." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/crear-conector-mcp-claude-python/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/crear-conector-mcp-claude-python/" />
+    <meta property="og:title" content="Crear tu conector MCP para Claude en Python | Just Dev It" />
+    <meta property="og:description" content="Guía con código probado para crear un conector MCP propio para Claude en Python: solo lectura, herramientas acotadas, permisos por persona y registro." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="IA · Context Core" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Crear tu conector MCP para Claude en Python | Just Dev It" />
+    <meta name="twitter:description" content="Guía con código probado para crear un conector MCP propio para Claude en Python: solo lectura, herramientas acotadas, permisos por persona y registro." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo crear tu propio conector MCP para Claude sobre los datos de tu empresa",
+          "item": "https://justdev.it/blog/crear-conector-mcp-claude-python/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Cómo crear tu propio conector MCP para Claude sobre los datos de tu empresa",
+      "description": "Guía con código probado para crear un conector MCP propio para Claude en Python: solo lectura, herramientas acotadas, permisos por persona y registro.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/mcp.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/crear-conector-mcp-claude-python/",
+      "mainEntityOfPage": "https://justdev.it/blog/crear-conector-mcp-claude-python/",
+      "wordCount": 2183,
+      "timeRequired": "PT11M",
+      "articleSection": "IA · Context Core",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué necesito para crear un conector propio para Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un servidor MCP. Con el SDK oficial de Python (paquete mcp, versión 2.3.0 a diciembre de 2026) cada herramienta es una función con tipos, y el servidor corre en tu computador por stdio o en un servidor remoto por HTTP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué planes de Claude puedo agregar un conector personalizado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según la documentación de Claude, en Free, Pro, Max, Ultra, Team y Enterprise. En Free se puede agregar uno. En Team y Enterprise lo agrega un Owner para la organización y cada persona se conecta con su cuenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo dar permisos distintos a cada persona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con OAuth: cada persona inicia sesión en tu proveedor de identidad, el servidor valida su token y filtra los datos según quién es. Con una llave fija en un header no se puede en Team y Enterprise, porque todos mandan la misma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no dejar que Claude escriba SQL directamente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque el modelo ve todo el esquema, los permisos por fila se vuelven difíciles y la consulta depende de lo que el modelo escriba. Las herramientas acotadas cubren las preguntas frecuentes con SQL tuyo, parametrizado y filtrado por permisos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo pruebo el servidor sin conectarlo a Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El SDK trae un cliente que se conecta en memoria, por stdio o por HTTP. Para probar permisos usa el modo HTTP con un token, porque los otros dos se saltan la autenticación. El MCP Inspector sirve si prefieres una interfaz."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,d09GMgABAAAAABSUAAwAAAAAJ+gAABRBAAQBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcMAZgAIFUCrpgrWIBNgIkA4NYC4FuAAQgBYlSByAbqR8zozac1MIi+y8PbDJ0Pli9oxV37M29WzROHnFujMXN27meewwYBHCYZYuHCJ/hgFT5ouNm2wuNv3LePkKS2R/4bfYIa5VO3cZsEBH6K0J/Ii1QEUUMwgAFBDNvYCx0kW66rJNdZHuR7rIlaiw2t/eoB49It3wSsSSLNdiKxVLMwaoQ3x+03X2fb/w0yw8swNKgySiQZoIm8MYTzyLp+X26yipJQ7+6d+eYDAAZUNog8K7MfEBSqnm5CSLCIEWQTodshqO5HRVCxbOnPIuURmqwjqjWF5/FfyT8/3N+2Zd2oH8QJOWcygHhhiUKx0K+d1+Sye1t+VOST5QOtX8oHU6G2g7Brlq/CtyeVfkLBGrZI9oVflno9XrU7jLU5fR9pFFpOWaRY03NWItGJHggXOAYWvvtOwYMACtIYAeYh4emCKLBAwDLAAAQLSBDAVe+6bXWT6cdnlmD5BQYCT9VKREBYN9kBoB6GOYZXc16chRX4ti9IuWjTA+PIPDvEvebVXPc8Zp2AXufB5kIplJYEG7yhBkivsYBIIvezVVY6OKkc+542KOe9aJXve5t7/nAJ77xnZ/84m//Yr5LCFgl/1ndv/14H7xz4fSpIwen9++ZnNg92Ne9XRtYPxh25O8r37JgLPquaeU7mznRJ+x+ezgiwIIp7NV4T2GP3Tiwe+iMARuNCRxKURA/eH3yuQYjeSYwaVRibMnugA3sa7LeswqPT1iS91HijVkVTTrg152mjuIMX7eLuwmOcFZR8esq/3iReHxk7JpzjMatV4/BYKHYpmCpCpeuxnCo+9OH44OTMbSn1QD9qN+Lpg3ZnNeWzO5NXTyc8VGcUhItmw5F3frEaTOw2Mfp0enc1uFwvn8Ds1U0M8pjpDsIl1RGTyoeWGvgdLfUA0YIBn48y3gxWVKZOPlB1YbKNhknjXN7N3EZeBZqXt14/HWM/IYbOvi88TsP2vK2fJ1DuwIZaSoUKsP33Io7dkORGa25TB8oTLQFosmPu1epMPfazkP5Is1iPPNC9XhR24vtI/4sL+aVit1ruRoKLVbHNTGXiQ+tQyoiS7DcJklc7FiaaCg0d1hzxjsLb5xf1DoxD4DATO6LxMfIGj+Yq0afxa37zFd3gtVkfpkJky3nLBE6vj2O5fKHSi1GK7lPbTQphsHYPos+vIAC28lzg2FcGoCdNMnwyth8eL5FAiEQOItlpaKXYZp87CkcCbIVslmh/mbuUOb1cp0keLUtamy6ZMXKW3GHYr2tbKyuOu9D6fzVrTO8kfb4QNTWVv2CVgPgLJUWOVWSI93gvBi7ksb4LrdvLtbAf2NzzABmUvm94vmgle1+Tf9htUMWvrKU6CqayyR+FIrpvzRHdXuaPMcK0JCkRCPKP81TblAGuUzApfEv2tpURztZvMLJiFKbw5abiT6SbQE96bfUwrc2nSm+SH2Dpxcd2VF3EYHkFJDDNamOpjtAMWagXfXAa5UP8WBNNZ1SvbsyQqhMJRLoMI+kcEcQRcbsu/PNoU5LPJnceJMXUr+49uNCDE5xIh/HzbfBm0LZo07DRa1XTjKMv6SARrqbrWUZvrH1LvfOn/5KjrE/23lSxSadVpFlheTmfGQi0US38BT3m/P66LI2rRMWe5ociKh4fnhpg+RhVhIidMB5kDQdoQR55Q1XXoNJmcjX3nYam7kYH187gywV6yVOVsYEDnaS+WZi3jK+EE1rAV0hDK5bI6uvA0vPkQ9tIs0sLXKJkxscccJAa/QFgWPNruaQP4X8W29PefU2R/TM0oNvKF/RcPCXWPXc5yf7N+96MpWLb0GAECylIyy994DkG2s56204okGxUbFOo1wmYFuAsHFBAuyi1wPZ1WoY7kKwUaZ6VysyJwbZiWTnbCto973gW0i42n/U+PUBYjzdn+8bQ+dv8k0nqnYbuZsM0BOSMdqYLkK2LUP1yXSLPYbZnTfLeo9deMPejSwpZkExlWpNqbC7voJWBqo5lBy0b8gk9eSEIZdkl7/fswrZ5EiRhgzDsjPl0q1X6u6Bwuk4aF9C717ap9dQq1CzXuAqyDkWPTmELDDSybdLtwu2L+f3LjjLIgsFo9304rNpV7ioCt2xRhLselm+g1g9etZ+06U7rdSTk1rvSWyfx6OXrpOTdZ0j5Z25Yf9NmlCljbaX7O/FolJLOvmsPNe34Qb3B8j7vLGZAu1m+HDFizIqyPz1jI55CVUWt5Div54c39se7k3/ZM2yZWPHrPjfP/j/KTT4Oi9ft9TXZXUOA2PgwiOEgz1dh5LODQ3sNhtsnem6HpdMd11LnBtEdpsNdfV2EW7Pn8zbwN7HNNlyUHy+sKA6us2GKZ6OkEvWPCxfX5wk0KPFnY1VUfnCfEuUpzqyeIZMeuZB1QZjokCHuje0mi8xD6fc2H0lcddMwxVIbi4xyGQlBo32+vq0fftH746O3J2S6/Sc+LfSddmxEyVFMpmxSKs1qjF5cbZGm/8cZSN6HQIValWlMaj1MQWVQlTbqN51ojOJStOYM/iC0qwMPWEUNmxPEMZte2XjlUvrN2KQij1oO7vq7Py4/ZsL5ypJ+kxJLuKD1wdv2uqSzlxwk+ssodWNDk/KkQMNcTX2NSEgPLGGecgeOJLyUnZ1SON69sIZm7eyHMYv0Ur7KOe7wTDXl2wZc2weqzOxLX2UXjK9zFW85T7n1vtAn/rgY4OPPdh+/jHw4R5frEkYC+bIKJTHP35j3eeOsSUemImdj09NdV+63PmkhDx5eUq5oWYCQSZ4EZVmve0Yghz7T6aBpOK+n96dLIHKoxZ9c53aizD+otNZ4phRXGC4w+Fpa63WFYbqHUZlmu97B3A7+xvqlXY608gRCI0v4aeEZYpcdnkdU90casa5RtctcRiOzFw1I2+7d/u4JSOLmpXIHgNKyCV7/dQzJe0l48Hx6Asv0F6EHRbpBaWWQM6rRTMb+N7+3W2ekebostGRH2hcrpLHzxVySW3Xhy8+Aac1MRRU6ILOQBmZLarmcOrUcsTVyNM4/GWU0213usKjTm9zdFH/oVtyHpcrlvDYfBGSkyvhAt4V4xpfWWFs/RRUtxrZ7BIXMy+POH0h2RxWwVN2XplAKq0JsNRqP0taIxXwzLblB+cY9Dl65pNU6luZ88/Kstl0KZ/LlQhoLDQnGz46MU7lc2zt7oIkqtDG5DrU7oF+z7jv1p1+8lyDoUJlR9hmTv/RGw+zuXwhm80Xc1i5Yh6kD7y7uCSuzheD3tj2Xe2EH3qgRHLt5+/k2nuL4H61u6m6qsvmwGk68Ocyi8szeeQkMmUXeXAVy+JgyW3vxPgL9eLEOYPpsK0AmaovVTH/HnmqjMzQGEx6Na+vUYca/xlooaxOXBfLiU2mSmJrGW17B0e8Cy7HQy2de4ZGrMrEjWUVab6mM0Vlh+17R3/4eWxGR1lIRNNJrxNTOnfI04k96fDj4JbMwb1/h09dQ/sKf61Jam7XsNKktvARdpE9S54ZJshtmcx8Jk+Yn7fMKOhmEqmc3vvwWxPkzOuM+x4IQeIT5tkTppqWK4FE58lmIy2bV4Ew7TKU6ahAeNlGevPJxLrLfn/NCZP5pB3mF+YNpmNOp+nIvMH1a/hXhzgQaGwMtLuqX6yGVxRX7rnvLcR49t/d74FfFpqTbiy6F9OCYSB91VGYifAtHJZdKmPbrRxRXm3RWvWP9e3tqxVlHZMqU+2s7la7eVYer8Z/yUOww8hCOEjMIAY7d2fGTnjl9QbC8P7Ckq2lqbqm3esIrupLS+0hLcHL/7E5HzxO9n/IuZ2laRZ4xfWl27N2AePTMJc+FX6y7u6TT2mtxz+MPD1wKJj70WLwLoUufhyE1MhTZZZZu63j4qmqni2rmLXZUYTH5XdaEJZTJmM5LByBoJJDAv+wnZWIAETnmNYmrrFlVTCMyW/mIFb+0zU+qs3jft4NmnZnd5hSpe/Ict0BSdbxG/K91esL1P5fgUsH14rXBcOR+c0IUpmL6l26TfNxXa0t2X4a1ZfdAt9G+miS8rXTJCuV1p26s3h4u2RjUWquTsznlbmpioZhR2T5oY3jWcSY9ASpbYdkoyGNpxch2RY3ooWdC81hZVAZboaXFq7KlSqJVKmSXw1dKdW09/L0um6esr30CtxZWL6eX75OP0x6iAT82fBjC3P9P47+eAruhqfbt4e2HxmK64iDr6aXRpeOvW/5qPTk9Dcj3xx7r+IjE7gX7j31S/CXb586tp+/jw+vt+T4P2jgvI34NwCxSUc8gY6A7x8rPHtz/RuO0fWfO8DxxD++jNfzD7w+P/HDpuHrI5o86YJbaUPqISDUifs8qJxvpt3Sh0ih/PkKOl/mkYv7DTeoaQpJalqaKCVdQaenq8RpDzF6FQy4BxU0nryiQtxrMIj7PfJKL/W2Pvh5cGXyhC0rThm6xanpSrupFI68htO7xwBCHdrbIcuzD9u2mGdujJJyUWOeHjXmGrapZ7aUjjhteR0ytNeIhXlD2VbKU1Hjn48XHCinwUp4vxlyLGe/Wilh6wjima36EVt1XrdM1mcwon1daIG+UyLtzJ9Mi1ALOUwZPwDi29Y743cEXkGCzWvxYf0Eb9ZWK5TRy6nz+hBFy2vtkJX4pxtjKnbPKchMnlqhMs5XMHgWUBFRN3R7yY43eZdmZbPr1GiQLhbJsnPEMjE9+HlwuV+azgFb/a9UISXlfL9SESlIgtr6buuFSJ8ym/IM/EA64UDCcBBCd+99Wxc2t7B0+5fNv22EVz57vKzPgXWd3tnZhAbpIpE0O1ssFdEn0ZyXQgpKZovSGKJa9vUrtuxceI/W9qFhCQhfKHrDmM6EpegemaLPYFD19cny8vpkqvA8NX39svyUNnFympKlLyjKzc0r0ut1cne4tzxJD/YvjWemPVkcpAfzkid7r98h7W2Ry7km8nVFiB4qulGexZX5FJK+whs0olKckpriSogKBoOoIv4QQdhL7i07GrI3+1GJedpNQVLQCG9E11P5hYkhgZOY/vK2+LqHP9LtREQIhamuypBUt1RFFA4TIompu7cldF5+SNtPFUdS30WSGL66vSrhLEHkL7l2caXYKx4LjXV6QU8khWSnjOkMUTUbqVOhQRolTHQbpEFG7+6z+18gnn+eOA3MAtJJ4kxNf03/gVniuHXOObfPftp6GgLNF2ouTN/cfHvjsabzteenb228sxmMxM1e6v7Axg/jj473T/bDE54/vNPNP6E/efc0Q+PJX1amkKJ1MeUZOrNRi/pJfG5CVGFMlDmZxUCVWBVDyk6MMq+MKozf+T6BFEC1ZqOOHFMerSOmrPyFdreGToagnLoyhQiPkksCJML7O+NbtjIskc2QqrBKBspKBhazM4HLJ/n7kQyF1HsXvIVkFqVmWTjvG//aT33IqjckJBgvZrtzbcLRpxe+f/yYqWTW4XBcrrDZB157KX1IJb+v3ExzhjSmUo4xc3n4oMok0FVzEJtUitj5NyrQuovWoR0XQokUplgoZIoohBd3d6yTuwp0GQs/fL5w1Hzhh9Zbvl89eeePncVrj5G3cFh8Tk1NTppMk1PBoMfggWVYnNoDb10bz9Ot+xIK6TP+5YpNKak6WvTy+P/NKXeo4PuX/6wfAEsLNDWRtZGobsynNDlim4dgWX3lCIf/6NFE18pnpkIqdRodHU2KRkezpvu4GaVOtxo5ir0m76YsUoqI4ebyGhiNTr0Oq3h7sFgvXNKtpvs4Plo/9TFRKQOcPbODcSzMApti2X0MWT8fA8gl1Q91Ann/4p1wEXcNf4aDwa8W64A4APvdD0IBzK+wDVzT2BLsR3sl1eT6HlEiYwNL99u1f1TVZEfRFIP4PwHEfcqnEkuuuRmEiHkor+9yfoIBAG+kdDMfWdbmfqNxuK8BwDvvc08CAHx1J+xc/uz/h1nqB50tYgEAgP4/gBmvxABY+3dvxO+vAL4HmBdlNkiZgLjGsYYXRloBSTwuxS/Uu3+jDUWCtFkF/G9tcnLxQPZLKQ1jWSc5PnLFMtsvq0H6eqElS2pATh4io4CsFDEFfZ+qjKO0OIknnrwXxDUAHYCkXoS2CdoGtsEtbo7kZog9j2PLtSi4XsNKVDayvo8tK0YihBZIetqaA7Cly1LrtDIhuj8Zya8u1Y9cnbVrtqhv3i5no5n6Apmz11Kbn7TfrMmmvv++FBh6TiyU11u3RIiw5Nwn5bukOWhb+Y0JK7ZiNKJKEF25CD+T6r9cshQh5VP9UgqsmPVI/G2Fa4BRnAwKaJOJzAbXnGOqXIGjga0jUax5MAVDkVpqu8hhk0f5gflREEEmuJgTlrXXEuY2nBg2qz9VDARmVSxreEzFweeVaryYInBrfTUSgrFqNKkiagxmK9SV5BhWV5tYv6prYM8WdR1rRqOuZ92Y3tpGLnedaSTcmrTxcLJz8CGgox4tgqJEqaU8CWxix8XLooexrkzV0pZIi6AjJY+I0rWgz+x65cg6bTunUFjcKhTVPTYWYGLZuNFyqanDNgowU59o1ipUy7xDcYcNHRa8LbuW8Guy8lAqIqPHRQBJcTkTBRVV7lQFYYJgy84kJVrLycpAEbYRrGtljpAOynWlBtVCDX0rnRQdPyuf7JhdJyIyuipurpPasANQIzTqmqphBU59IrnVTjQp38RPq0G5jCg6SSIFSaBF/Cg2CiABhJoQG8SpVksA1bqg6cLangjRpFqgpaRh0husdWmt1YAVMhmB6CVyyzk0lKPMtVObNJCQlTByxjlVRWQqkFUgAJO2SP5TMOZwEEFCqJpoq4kvOBReTUShF+3aPaEnowH48yVw8oIHyRQiDCVdNBztZKkHm5ibRXTlWzVDZa3mJhLkRsxFUEZ+wZAhORT5LkV/kpw7LyFdiwk9Ji+IvBxW8gqTF4Wa4WslBJ5KfyeSiPhXgB2RrZgaOLtN3UIHAAAA) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">IA · Context Core</span>
+            <h1 class="bp-title">Cómo crear tu propio conector MCP para Claude sobre los datos de tu empresa</h1>
+            <p class="bp-dek">Un servidor MCP en Python, de solo lectura y probado: herramientas acotadas, permisos por persona, registro de cada consulta y cómo conectarlo a Claude en tu computador o por internet.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/mcp.svg" alt="Ilustración del artículo: IA · Context Core" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Cuándo conviene construir tu propio conector</a></li><li><a href="#sec-2">Herramientas acotadas en vez de SQL libre</a></li><li><a href="#sec-3">Paso 1: solo lectura, permisos por persona y registro</a></li><li><a href="#sec-4">Paso 2: las herramientas que ve Claude</a></li><li><a href="#sec-5">Conectarlo a Claude en tu computador</a></li><li><a href="#sec-6">Conectarlo por internet, con los permisos de cada persona</a></li><li><a href="#sec-7">Cómo lo probamos</a></li><li><a href="#sec-8">Lo que queda por cuidar</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Cuándo conviene construir tu propio conector</a></li><li><a href="#sec-2">Herramientas acotadas en vez de SQL libre</a></li><li><a href="#sec-3">Paso 1: solo lectura, permisos por persona y registro</a></li><li><a href="#sec-4">Paso 2: las herramientas que ve Claude</a></li><li><a href="#sec-5">Conectarlo a Claude en tu computador</a></li><li><a href="#sec-6">Conectarlo por internet, con los permisos de cada persona</a></li><li><a href="#sec-7">Cómo lo probamos</a></li><li><a href="#sec-8">Lo que queda por cuidar</a></li></ol></details>
+            <div class="bp-lead">
+              <p>Agregar a Claude un conector que ya existe es fácil y la ayuda de Claude lo explica. Lo que cuesta encontrar en español es cómo construir uno propio sobre tu base de datos, para que Claude consulte ventas o contratos sin que nadie le abra la base completa.</p><p>Esta guía arma ese servidor con el SDK oficial de MCP para Python: solo lectura, herramientas acotadas, permisos por persona y registro de cada consulta. El código se probó el 11 de diciembre de 2026 con el paquete <code>mcp</code> 2.3.0 y Python 3.12, sobre una base SQLite con datos inventados. Si todavía no tienes claro qué es MCP, parte por <a href="/blog/que-es-mcp-conectar-datos-llm-seguro/">qué es un servidor MCP</a>.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>Construye tu propio conector cuando los datos viven en un sistema tuyo que ningún conector del directorio alcanza.</li><li>Herramientas acotadas con SQL parametrizado dan menos flexibilidad que el SQL libre, pero permiten permisos por fila y un registro que se puede revisar.</li><li>La solo lectura se asegura en la base, con mode=ro en SQLite o un usuario con solo SELECT; la marca read_only_hint es una pista para Claude.</li><li>Por stdio no hay token y sirve para uso personal; para un equipo se necesita HTTP con OAuth y un proveedor de identidad.</li><li>En Team y Enterprise una llave fija en un header es la misma para toda la organización, así que no permite permisos por persona.</li><li>El cliente del SDK prueba el servidor en memoria, por stdio y por HTTP, pero solo el modo HTTP pasa por la autenticación.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Cuándo conviene construir tu propio conector</h2>
+            <p>Conviene cuando los datos viven en un sistema tuyo que ningún conector del directorio de Claude alcanza, como una base Postgres con la operación o un ERP con base propia. Si el sistema ya tiene conector oficial, úsalo.</p><p>Un conector es un servidor MCP. Corre en tu computador, lanzado por Claude Desktop o Claude Code por stdio, o por internet, agregado por URL como <a href="https://claude.com/docs/connectors/custom/add-unlisted">conector personalizado</a>. Las herramientas se escriben igual; cambia cómo sabe el servidor quién pregunta.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Herramientas acotadas en vez de SQL libre</h2>
+            <p>La decisión más importante es qué le entregas al modelo. Una herramienta que ejecuta cualquier SQL se construye en una tarde, pero le muestra el esquema entero, complica los permisos por fila y deja la consulta en manos de lo que el modelo escriba, incluido lo que le sople un texto malicioso guardado en tus datos.</p><p>Una herramienta acotada responde una pregunta que el negocio ya hace, con parámetros validados: ventas por mes entre dos fechas, los mejores clientes de un mes. El SQL lo escribes tú y el filtro de permisos va dentro de la consulta. Pierdes flexibilidad: si nadie anticipó la pregunta, Claude lo dice y tú decides si vale una herramienta nueva. Si necesitas consultas abiertas, se pueden acotar con estimación previa y topes, como en <a href="/blog/como-construimos-conector-ia-data-inmobiliaria/">el conector de Data Inmobiliaria</a>.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Paso 1: solo lectura, permisos por persona y registro</h2>
+            <p>El SDK se instala con <code>uv add "mcp[cli]"</code> o <code>pip install "mcp[cli]"</code>. Ojo con las guías anteriores: en la versión 2 la clase <code>FastMCP</code> pasó a llamarse <code>MCPServer</code> y las opciones de transporte se pasan a <code>run()</code>, según la <a href="https://py.sdk.modelcontextprotocol.io/whats-new/">guía de cambios del SDK</a>.</p><p>Las garantías no pueden depender de que el modelo se porte bien, así que van en el servidor. La primera parte de <code>servidor.py</code> hace tres cosas:</p><ul><li><strong>Solo lectura en la base.</strong> SQLite se abre con <code>mode=ro</code> y toda escritura falla. En Postgres, el equivalente es un usuario con <code>SELECT</code> solo sobre las vistas que expones.</li><li><strong>Permiso por persona dentro de la consulta.</strong> <code>usuario_actual()</code> toma la identidad del token validado o, por stdio, de la variable que fija quien lanza el proceso, y las regiones permitidas entran como parámetro al SQL. Sin identidad o sin permisos, se niega. <code>PERMISOS</code> es de ejemplo: en una empresa sale de los grupos del proveedor de identidad.</li><li><strong>Registro de cada llamada</strong>, incluidas las negadas. Va a un archivo y nunca a la salida estándar, porque por stdio esa salida es el canal del protocolo.</li></ul><pre><code>import json
+import os
+import sqlite3
+import time
+from datetime import datetime, timezone
+from typing import Annotated
+
+from pydantic import Field
+from mcp.server import MCPServer
+from mcp.server.auth.middleware.auth_context import get_access_token
+from mcp.server.mcpserver.exceptions import ToolError
+from mcp.types import ToolAnnotations
+
+from remoto import config_auth, opciones_http
+
+BASE = os.environ.get("CONECTOR_BASE", "ventas.db")
+REGISTRO = os.environ.get("CONECTOR_REGISTRO", "registro.jsonl")
+MAX_FILAS = 200
+
+# Quién ve qué. En producción sale de los grupos de tu proveedor de identidad.
+PERMISOS = {
+    "ana@empresa.cl": ["Metropolitana"],
+    "gerencia@empresa.cl": ["Metropolitana", "Valparaíso", "Biobío"],
+}
+
+
+def abrir_base() -&gt; sqlite3.Connection:
+    # mode=ro: la base se abre en solo lectura y cualquier escritura falla.
+    con = sqlite3.connect(f"file:{BASE}?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
+    return con
+
+
+def usuario_actual() -&gt; str | None:
+    token = get_access_token()  # por HTTP: el token que validó el servidor
+    if token is not None:
+        return (token.claims or {}).get("email") or token.subject
+    return os.environ.get("CONECTOR_USUARIO")  # por stdio: lo fija quien lanza el proceso
+
+
+def registrar(usuario, herramienta, argumentos, estado, filas, inicio) -&gt; None:
+    linea = {
+        "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "usuario": usuario,
+        "herramienta": herramienta,
+        "argumentos": argumentos,
+        "estado": estado,
+        "filas": filas,
+        "ms": round((time.perf_counter() - inicio) * 1000),
+    }
+    with open(REGISTRO, "a", encoding="utf-8") as f:
+        f.write(json.dumps(linea, ensure_ascii=False) + "\n")
+
+
+def consultar(herramienta: str, argumentos: dict, sql: str) -&gt; list[dict]:
+    inicio = time.perf_counter()
+    usuario = usuario_actual()
+    regiones = PERMISOS.get(usuario or "")
+    if not regiones:
+        registrar(usuario, herramienta, argumentos, "denegado", 0, inicio)
+        raise ToolError("No tienes permiso para consultar ventas.")
+    parametros = {**argumentos, "regiones": json.dumps(regiones)}
+    con = abrir_base()
+    try:
+        filas = [dict(f) for f in con.execute(sql, parametros).fetchmany(MAX_FILAS)]
+    except sqlite3.Error:
+        registrar(usuario, herramienta, argumentos, "error", 0, inicio)
+        raise  # el modelo ve un error genérico; el detalle queda en el servidor
+    finally:
+        con.close()
+    registrar(usuario, herramienta, argumentos, "ok", len(filas), inicio)
+    return filas</code></pre><p>Si una herramienta lanza <code>ToolError</code>, Claude recibe tu mensaje. Cualquier otra excepción le llega como error genérico y el detalle queda en el servidor, sin mostrarle al modelo tablas ni rutas.</p>
+          </section>
+          <blockquote class="bp-quote"><p>Las garantías no pueden depender de que el modelo se porte bien: la solo lectura, el permiso y el registro van en el servidor.</p></blockquote>
+          <section id="sec-4" class="bp-sec">
+            <h2>Paso 2: las herramientas que ve Claude</h2>
+            <p>Cada herramienta es una función con tipos, y esos tipos son el esquema que ve Claude: el mes viene como <code>AAAA-MM</code> y el límite entre 1 y 20, y el SDK rechaza lo demás sin llegar a la base. Claude elige herramienta leyendo la descripción, así que escríbela bien.</p><pre><code>mcp = MCPServer(
+    "ventas",
+    instructions="Ventas por mes, región y cliente. Solo lectura. Montos en pesos chilenos.",
+    **config_auth(),  # vacío por stdio; por HTTP, el verificador de tokens
+)
+SOLO_LECTURA = ToolAnnotations(read_only_hint=True)
+Mes = Annotated[str, Field(pattern=r"^\d{4}-(0[1-9]|1[0-2])$", description="Mes en formato AAAA-MM")]
+
+
+@mcp.tool(annotations=SOLO_LECTURA)
+def ventas_por_mes(desde: Mes, hasta: Mes) -&gt; list[dict]:
+    """Total vendido y número de ventas por mes y región, entre dos meses (incluidos)."""
+    sql = """
+        SELECT substr(fecha, 1, 7) AS mes, region, SUM(monto) AS total, COUNT(*) AS ventas
+        FROM ventas
+        WHERE substr(fecha, 1, 7) BETWEEN :desde AND :hasta
+          AND region IN (SELECT value FROM json_each(:regiones))
+        GROUP BY mes, region
+        ORDER BY mes, region
+    """
+    return consultar("ventas_por_mes", {"desde": desde, "hasta": hasta}, sql)
+
+
+@mcp.tool(annotations=SOLO_LECTURA)
+def mejores_clientes(mes: Mes, limite: Annotated[int, Field(ge=1, le=20)] = 5) -&gt; list[dict]:
+    """Clientes que más compraron en un mes, de mayor a menor monto."""
+    sql = """
+        SELECT cliente, region, SUM(monto) AS total
+        FROM ventas
+        WHERE substr(fecha, 1, 7) = :mes
+          AND region IN (SELECT value FROM json_each(:regiones))
+        GROUP BY cliente, region
+        ORDER BY total DESC
+        LIMIT :limite
+    """
+    return consultar("mejores_clientes", {"mes": mes, "limite": limite}, sql)
+
+
+if __name__ == "__main__":
+    if os.environ.get("CONECTOR_URL"):
+        mcp.run("streamable-http", **opciones_http())  # remoto, detrás de HTTPS
+    else:
+        mcp.run()  # stdio, para Claude Desktop o Claude Code en tu equipo</code></pre><p><code>read_only_hint</code> avisa que la herramienta no cambia nada, y Claude lo toma en cuenta al pedir aprobaciones: <a href="https://claude.com/docs/cowork/team-enterprise-legacy">en Cowork</a>, las herramientas sin esa marca cuentan como si pudieran cambiar datos. Es solo una pista: lo que impide escribir es la base en solo lectura.</p>
+          </section>
+          <section id="sec-5" class="bp-sec">
+            <h2>Conectarlo a Claude en tu computador</h2>
+            <p>Por stdio, Claude lanza el servidor como un proceso. No hay token: la frontera de seguridad es tu computador y la identidad la fija quien configura el proceso, como advierte la <a href="https://py.sdk.modelcontextprotocol.io/run/authorization/">documentación del SDK</a>. Sirve para uso personal o para probar. Para un equipo, la vía es la remota.</p><p>En Claude Desktop se agrega en Settings, pestaña Developer, botón Edit Config, y después se reinicia la app. Esta entrada supone que el servidor vive en <code>C:/conector</code>, una carpeta creada con <code>uv init</code> y <code>uv add "mcp[cli]"</code>:</p><pre><code>{
+  "mcpServers": {
+    "ventas": {
+      "command": "uv",
+      "args": ["run", "--directory", "C:/conector", "servidor.py"],
+      "env": { "CONECTOR_USUARIO": "ana@empresa.cl" }
+    }
+  }
+}</code></pre><p>En Claude Code, el equivalente según su <a href="https://code.claude.com/docs/en/mcp">documentación</a> es:</p><pre><code>claude mcp add --env CONECTOR_USUARIO=ana@empresa.cl --transport stdio ventas -- uv run --directory C:/conector servidor.py</code></pre><p>La entrada de Claude Desktop la probamos lanzando ese comando con el cliente del SDK. El de Claude Code sigue la sintaxis de su documentación y no lo corrimos.</p>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Conectarlo por internet, con los permisos de cada persona</h2>
+            <p>Para que lo use tu equipo desde claude.ai, la app de escritorio o el celular, el servidor corre por Streamable HTTP y se agrega por URL como conector personalizado, en los planes Free (uno solo), Pro, Max, Ultra, Team y Enterprise. En Team y Enterprise lo agrega un Owner en Organization settings, Connectors, y cada persona se conecta con su cuenta. Lo que piden las guías de conectores de Claude, en especial la de <a href="https://claude.com/docs/connectors/building/authentication">autenticación</a>:</p><ul><li><strong>Dirección pública.</strong> Claude llega desde la infraestructura de Anthropic: necesitas HTTPS en el puerto 443 y un registro A, porque los conectores usan solo IPv4. Si filtras por IP, permite los <a href="https://platform.claude.com/docs/en/api/ip-addresses">rangos de salida de Anthropic</a>.</li><li><strong>OAuth para permisos por persona.</strong> Con una llave fija en un header, en Team y Enterprise todos mandan la misma y el servidor no sabe quién pregunta.</li><li><strong>Un proveedor de identidad.</strong> Tu servidor solo valida tokens. Los emite tu proveedor (Entra ID, Okta, Keycloak u otro), que tiene que aceptar que Claude se registre como cliente (DCR o CIMD) o un cliente OAuth que registras tú, con la dirección de retorno <code>https://claude.ai/api/mcp/auth_callback</code>.</li></ul><p><code>remoto.py</code> revisa firma, emisor, audiencia y vencimiento del token contra las llaves públicas del proveedor. Se activa al definir <code>CONECTOR_ISSUER</code>, <code>CONECTOR_JWKS</code> y <code>CONECTOR_URL</code>.</p><pre><code>import os
+from urllib.parse import urlparse
+
+import jwt  # PyJWT, ya viene como dependencia del SDK
+from mcp.server.auth.provider import AccessToken, TokenVerifier
+from mcp.server.auth.settings import AuthSettings
+from mcp.server.transport_security import TransportSecuritySettings
+
+ISSUER = os.environ.get("CONECTOR_ISSUER")  # tu proveedor de identidad
+JWKS = os.environ.get("CONECTOR_JWKS")  # sus llaves públicas
+URL = os.environ.get("CONECTOR_URL")  # la dirección pública del conector, termina en /mcp
+
+
+class VerificadorJWT(TokenVerifier):
+    def __init__(self) -&gt; None:
+        self.llaves = jwt.PyJWKClient(JWKS)
+
+    async def verify_token(self, token: str) -&gt; AccessToken | None:
+        try:
+            llave = self.llaves.get_signing_key_from_jwt(token).key
+            datos = jwt.decode(token, llave, algorithms=["RS256"], audience=URL, issuer=ISSUER)
+        except jwt.PyJWTError:
+            return None  # firma, emisor, audiencia o vencimiento malos: 401
+        return AccessToken(
+            token=token,
+            client_id=datos.get("azp", ""),
+            scopes=datos.get("scope", "").split(),
+            expires_at=datos["exp"],
+            subject=datos["sub"],
+            claims=datos,
+        )
+
+
+def config_auth() -&gt; dict:
+    if not ISSUER:
+        return {}
+    return {
+        "token_verifier": VerificadorJWT(),
+        "auth": AuthSettings(
+            issuer_url=ISSUER,  # como texto: así no se le agrega una "/" al final
+            resource_server_url=URL,
+            validate_token_resource=False,  # la audiencia ya se revisa en jwt.decode
+        ),
+    }
+
+
+def opciones_http() -&gt; dict:
+    if not ISSUER:
+        raise SystemExit("Por HTTP hace falta CONECTOR_ISSUER: sin él no hay autenticación.")
+    # El SDK escucha en 127.0.0.1 y rechaza un Host que no conoce (421).
+    # Detrás de un proxy o un túnel, agrega el nombre público.
+    publico = urlparse(URL).netloc
+    return {
+        "host": "127.0.0.1",
+        "port": int(os.environ.get("PORT", "8000")),
+        "transport_security": TransportSecuritySettings(allowed_hosts=[publico, "127.0.0.1:*"]),
+    }</code></pre><p>Así el servidor responde 401 sin token y publica en <code>/.well-known/oauth-protected-resource/mcp</code> dónde está tu proveedor, que es lo que Claude lee para iniciar la sesión. Con tokens opacos en vez de JWT, el verificador consulta el servicio de introspección del proveedor.</p><p>Una trampa del SDK de Python: escuchando en 127.0.0.1, rechaza con 421 todo <code>Host</code> que no sea local, y detrás de un proxy o un túnel eso corta la conexión. Por eso <code>opciones_http()</code> agrega el nombre público. El mismo chequeo responde 403 a un header <code>Origin</code> que no esté en <code>allowed_origins</code>: si lo ves en tus registros, agrega ese origen. Con la red privada y plan Enterprise, revisa los <a href="https://claude.com/docs/connectors/mcp-tunnels/overview">túneles MCP</a>.</p>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Cómo lo probamos</h2>
+            <p>Lo probamos con el cliente que trae el SDK, en 26 verificaciones y tres modos. No lo conectamos a Claude ni a un proveedor de identidad real.</p><ul><li><strong>En memoria</strong>, con <code>Client(mcp)</code>: sin identidad se niega, un mes mal escrito o un límite de 500 se rechazan antes de tocar la base y un <code>DELETE</code> falla. Este modo y stdio se saltan la autenticación.</li><li><strong>Por stdio</strong>, como lo lanza Claude Desktop: Ana ve solo la Región Metropolitana y gerencia, las tres.</li><li><strong>Por HTTP</strong>, con tokens de un proveedor simulado: sin token, con otra audiencia o vencido, 401; <code>Host</code> desconocido, 421; <code>Origin</code> fuera de la lista, 403. Cada persona ve lo suyo, alguien sin permisos queda negado y registrado, y sin <code>CONECTOR_ISSUER</code> el servidor no arranca.</li></ul><p>Para probar tu servidor remoto con un token real, basta este cliente:</p><pre><code>import asyncio
+import sys
+
+import httpx2
+from mcp import Client
+from mcp.client.streamable_http import streamable_http_client
+
+
+async def main(url: str, token: str) -&gt; None:
+    http = httpx2.AsyncClient(headers={"Authorization": f"Bearer {token}"})
+    async with http, Client(streamable_http_client(url, http_client=http)) as c:
+        print([t.name for t in (await c.list_tools()).tools])
+        r = await c.call_tool("ventas_por_mes", {"desde": "2026-01", "hasta": "2026-02"})
+        print(r.structured_content)
+
+
+asyncio.run(main(sys.argv[1], sys.argv[2]))</code></pre><p>El <a href="https://modelcontextprotocol.io/docs/tools/inspector">MCP Inspector</a> hace lo mismo con interfaz (no lo usamos); la <a href="https://claude.com/docs/connectors/building/testing">guía de pruebas de Claude</a> lo usa por línea de comandos.</p>
+          </section>
+          <section id="sec-8" class="bp-sec">
+            <h2>Lo que queda por cuidar</h2>
+            <ul><li><strong>Inyección de instrucciones.</strong> Un texto en tus datos puede intentar darle órdenes al modelo. Con solo lectura y permisos en el servidor, alcanza lo que esa persona ya podía leer, pero ese dato puede terminar en otro conector activo, como el correo. Piensa dos veces antes de sumar herramientas que escriban.</li><li><strong>Tamaño y tiempo.</strong> En claude.ai y Claude Desktop, una respuesta de herramienta llega a unos 150.000 caracteres y cada llamada tiene 240 segundos (<a href="https://claude.com/docs/connectors/building">límites de Claude</a>). De ahí el tope de 200 filas.</li><li><strong>El registro también es sensible.</strong> Dale acceso restringido y un plazo de retención.</li><li><strong>Descripciones al día.</strong> Si cambia el significado de un dato y la descripción no, Claude elige mal.</li></ul><p>Un servidor como este resuelve una base. Con varias fuentes, reglas de negocio y permisos de la identidad corporativa, pasa a ser una capa completa: lo que armamos como <a href="/servicios/capa-de-contexto-ia/">Context Core</a>. Las otras vías las comparamos en <a href="/blog/conectar-chatgpt-claude-datos-empresa/">cómo conectar Claude a los datos de tu empresa</a>.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Qué necesito para crear un conector propio para Claude?</summary><p>Un servidor MCP. Con el SDK oficial de Python (paquete mcp, versión 2.3.0 a diciembre de 2026) cada herramienta es una función con tipos, y el servidor corre en tu computador por stdio o en un servidor remoto por HTTP.</p></details><details><summary>¿En qué planes de Claude puedo agregar un conector personalizado?</summary><p>Según la documentación de Claude, en Free, Pro, Max, Ultra, Team y Enterprise. En Free se puede agregar uno. En Team y Enterprise lo agrega un Owner para la organización y cada persona se conecta con su cuenta.</p></details><details><summary>¿Puedo dar permisos distintos a cada persona?</summary><p>Sí, con OAuth: cada persona inicia sesión en tu proveedor de identidad, el servidor valida su token y filtra los datos según quién es. Con una llave fija en un header no se puede en Team y Enterprise, porque todos mandan la misma.</p></details><details><summary>¿Por qué no dejar que Claude escriba SQL directamente?</summary><p>Porque el modelo ve todo el esquema, los permisos por fila se vuelven difíciles y la consulta depende de lo que el modelo escriba. Las herramientas acotadas cubren las preguntas frecuentes con SQL tuyo, parametrizado y filtrado por permisos.</p></details><details><summary>¿Cómo pruebo el servidor sin conectarlo a Claude?</summary><p>El SDK trae un cliente que se conecta en memoria, por stdio o por HTTP. Para probar permisos usa el modo HTTP con un token, porque los otros dos se saltan la autenticación. El MCP Inspector sirve si prefieres una interfaz.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/servicios/capa-de-contexto-ia/"><strong>Context Core</strong><span>La capa de contexto que conecta la IA con los datos de tu empresa.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/agentes-ia/"><strong>Agentes de IA</strong><span>Asistentes que consultan tus sistemas con permisos y cada respuesta trazable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/que-es-mcp-conectar-datos-llm-seguro/"><span class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">IA · MCP</span><span class="t">Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura</span></span></a><a class="card5 bp-relc rv" href="/blog/como-construimos-conector-ia-data-inmobiliaria/"><span class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Caso técnico · MCP</span><span class="t">Cómo construimos el conector de IA de Data Inmobiliaria</span></span></a><a class="card5 bp-relc rv" href="/blog/conectar-claude-bigquery-mcp/"><span class="media"><img src="/assets/images/blog/mcp.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Datos · BigQuery</span><span class="t">Cómo conectar Claude con BigQuery por MCP sin perder el control del acceso ni del costo</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            <a class="lnk" href="/servicios/capa-de-contexto-ia/"><span>Conoce Context Core</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

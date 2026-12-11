@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>API de Mercado Público con Python | Just Dev It</title>
+    <meta name="description" content="Cómo usar la API de Mercado Público con Python: pedir el ticket, endpoints de licitaciones, órdenes de compra y Compra Ágil, límites y un script probado." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/api-mercado-publico-python/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/api-mercado-publico-python/" />
+    <meta property="og:title" content="API de Mercado Público con Python | Just Dev It" />
+    <meta property="og:description" content="Cómo usar la API de Mercado Público con Python: pedir el ticket, endpoints de licitaciones, órdenes de compra y Compra Ágil, límites y un script probado." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="Datos · Compras públicas" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="API de Mercado Público con Python | Just Dev It" />
+    <meta name="twitter:description" content="Cómo usar la API de Mercado Público con Python: pedir el ticket, endpoints de licitaciones, órdenes de compra y Compra Ágil, límites y un script probado." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "API de Mercado Público con Python: licitaciones, órdenes de compra y Compra Ágil",
+          "item": "https://justdev.it/blog/api-mercado-publico-python/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "API de Mercado Público con Python: licitaciones, órdenes de compra y Compra Ágil",
+      "description": "Cómo usar la API de Mercado Público con Python: pedir el ticket, endpoints de licitaciones, órdenes de compra y Compra Ágil, límites y un script probado.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/finanzas.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/api-mercado-publico-python/",
+      "mainEntityOfPage": "https://justdev.it/blog/api-mercado-publico-python/",
+      "wordCount": 2148,
+      "timeRequired": "PT11M",
+      "articleSection": "Datos · Compras públicas",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿La API de Mercado Público es gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. ChileCompra la ofrece gratis a todo tipo de usuarios. Necesitas un ticket, que se pide con Clave Única en chilecompra.gob.cl/api y llega por correo. Cada ticket tiene un límite de 10.000 solicitudes diarias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo obtengo el ticket de la API de Mercado Público?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En chilecompra.gob.cl/api presiona Pide tu ticket, acepta los términos de uso, inicia sesión con Clave Única y completa el formulario con tu nombre, RUT y correo. El ticket llega por correo y hay uno por persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La API de licitaciones tiene paginación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La v1 no: el listado por fecha llega completo y trae datos básicos, y el detalle se pide por código. La API de Compra Ágil sí pagina, con numero_pagina desde 1 y tamano_pagina de hasta 50 resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la API responde Ticket no válido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque el ticket falta, está mal copiado o no está activo. En nuestra prueba del 11 de diciembre de 2026 la v1 respondió HTTP 203 con Codigo 203 y ese mensaje. Revisa que vaya en el parámetro ticket y que sea el que te llegó por correo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde descargo todas las licitaciones de un mes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la sección de descargas de Datos Abiertos de ChileCompra, que entrega un ZIP mensual de licitaciones y otro de órdenes de compra en CSV. En los archivos que revisamos en diciembre de 2026 no venían las licitaciones abiertas, así que para esas conviene la API."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">Datos · Compras públicas</span>
+            <h1 class="bp-title">API de Mercado Público con Python: licitaciones, órdenes de compra y Compra Ágil</h1>
+            <p class="bp-dek">Cómo pedir el ticket, qué endpoints tienen la v1 y la API de Compra Ágil, sus límites y un script en Python con reintentos, paginación y guardado, probado en diciembre de 2026.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/finanzas.svg" alt="Ilustración del artículo: Datos · Compras públicas" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Qué trae la API de Mercado Público</a></li><li><a href="#sec-2">Cómo pedir el ticket</a></li><li><a href="#sec-3">Endpoints de licitaciones, órdenes de compra, proveedores y organismos</a></li><li><a href="#sec-4">Límites de uso y errores que no parecen errores</a></li><li><a href="#sec-5">Script: las licitaciones de un día, con reintentos y guardado</a></li><li><a href="#sec-6">Compra Ágil: la única que pagina</a></li><li><a href="#sec-7">Cómo probamos el script</a></li><li><a href="#sec-8">API o descarga masiva: cuándo conviene cada una</a></li><li><a href="#sec-9">Del script a un proceso diario, y lo que viene</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Qué trae la API de Mercado Público</a></li><li><a href="#sec-2">Cómo pedir el ticket</a></li><li><a href="#sec-3">Endpoints de licitaciones, órdenes de compra, proveedores y organismos</a></li><li><a href="#sec-4">Límites de uso y errores que no parecen errores</a></li><li><a href="#sec-5">Script: las licitaciones de un día, con reintentos y guardado</a></li><li><a href="#sec-6">Compra Ágil: la única que pagina</a></li><li><a href="#sec-7">Cómo probamos el script</a></li><li><a href="#sec-8">API o descarga masiva: cuándo conviene cada una</a></li><li><a href="#sec-9">Del script a un proceso diario, y lo que viene</a></li></ol></details>
+            <div class="bp-lead">
+              <p>La API de Mercado Público entrega en JSON las licitaciones, órdenes de compra, proveedores y organismos de las compras del Estado. Con un ticket gratuito y un script corto en Python puedes bajar cada día lo que se publicó, sin entrar al portal.</p><p>La información está repartida entre la página de la API, dos diccionarios en PDF y una guía aparte para Compra Ágil. Esta guía la junta según lo que publica <a href="https://www.chilecompra.gob.cl/api/">ChileCompra</a> a diciembre de 2026 y trae un script probado.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>La API de Mercado Público es gratuita y pide un ticket que se solicita con Clave Única en chilecompra.gob.cl/api; hay uno por persona.</li><li>La v1 cubre licitaciones, órdenes de compra, proveedores y organismos; Compra Ágil es otra API, en api2.mercadopublico.cl, con el ticket en un header.</li><li>El listado por fecha de la v1 trae datos básicos y no pagina: el detalle se pide por código, una solicitud por licitación, con un límite de 10.000 diarias por ticket.</li><li>Un ticket inválido en la v1 responde HTTP 203, así que el script tiene que revisar el cuerpo de la respuesta y no solo el status.</li><li>Para lo abierto y lo del día conviene la API; para el histórico, la descarga mensual de Datos Abiertos de ChileCompra.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Qué trae la API de Mercado Público</h2>
+            <p>La API de Mercado Público es un servicio gratuito y de solo lectura de la Dirección ChileCompra que entrega los datos de las compras que publican los organismos del Estado en mercadopublico.cl. A diciembre de 2026 son dos servicios con reglas distintas:</p><div class="bp-tabla"><table><thead><tr><th>Servicio</th><th>URL base</th><th>Qué trae</th><th>Dónde va el ticket</th></tr></thead><tbody><tr><td>API v1</td><td><code>api.mercadopublico.cl/servicios/v1/publico</code></td><td>Licitaciones, órdenes de compra, proveedores y organismos compradores, en JSON, JSONP o XML</td><td>Parámetro <code>ticket</code> en la URL</td></tr><tr><td>Compra Ágil v2</td><td><code>api2.mercadopublico.cl</code></td><td>Compras Ágiles, con filtros por fecha, estado, región y palabra clave, por páginas</td><td>Header HTTP <code>ticket</code></td></tr></tbody></table></div><p>Compra Ágil está en versión beta desde el 22 de mayo de 2026, según el <a href="https://www.chilecompra.gob.cl/2026/05/chilecompra-presenta-nueva-api-compra-agil-en-feria-de-estado-abierto-2026/">anuncio de ChileCompra</a>, y su <a href="https://www.chilecompra.gob.cl/wp-content/uploads/2026/05/Documentacion_API_Compra_Agil.pdf">guía de uso</a> va en la versión 3.0.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Cómo pedir el ticket</h2>
+            <p>El ticket se pide en la <a href="https://www.chilecompra.gob.cl/api/">página de la API</a> con Clave Única y llega por correo. Los pasos:</p><ol><li>Presiona Pide tu ticket.</li><li>Acepta los términos de uso e inicia sesión con tu Clave Única.</li><li>Completa el formulario con tu nombre, RUT y correo, y elige la solicitud de ticket.</li><li>Revisa tu correo. Si no aparece, búscalo en spam.</li></ol><p>Hay un ticket por persona y los datos tienen que ser reales: si ChileCompra detecta inconsistencias, puede suspender el acceso. Trátalo como una contraseña. En la v1 viaja en la URL, así que un log que imprima la URL lo deja a la vista: léelo de una variable de entorno y no lo subas a un repositorio.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Endpoints de licitaciones, órdenes de compra, proveedores y organismos</h2>
+            <p>Todos los endpoints de la v1 son GET, cuelgan de <code>https://api.mercadopublico.cl/servicios/v1/publico/</code> y aceptan <code>.json</code>, <code>.jsonp</code> o <code>.xml</code>. Las fechas van como <code>ddmmaaaa</code>: <code>10122026</code> es el 10 de diciembre de 2026.</p><div class="bp-tabla"><table><thead><tr><th>Para</th><th>Endpoint y parámetros</th><th>Qué devuelve</th></tr></thead><tbody><tr><td>Licitaciones publicadas un día</td><td><code>licitaciones.json?fecha=</code>, opcional <code>estado=</code></td><td>Listado básico: código, nombre, estado y fecha de cierre</td></tr><tr><td>Una licitación</td><td><code>licitaciones.json?codigo=1509-5-L114</code></td><td>Detalle: comprador, fechas, montos, ítems y adjudicación</td></tr><tr><td>Licitaciones abiertas</td><td><code>licitaciones.json?estado=activas</code></td><td>Todas las publicadas al día de la consulta</td></tr><tr><td>De un organismo o proveedor</td><td><code>fecha</code> más <code>CodigoOrganismo</code> o <code>CodigoProveedor</code></td><td>Lo de ese día para ese código</td></tr><tr><td>Órdenes de compra</td><td><code>ordenesdecompra.json</code> con <code>fecha</code>, <code>codigo</code>, <code>estado</code>, <code>CodigoOrganismo</code> o <code>CodigoProveedor</code></td><td>Igual que licitaciones: básico por día, detalle por código</td></tr><tr><td>Código de un proveedor</td><td><code>Empresas/BuscarProveedor?rutempresaproveedor=70.017.820-k</code></td><td>Código y nombre de la empresa</td></tr><tr><td>Organismos compradores</td><td><code>Empresas/BuscarComprador</code></td><td>Todos los organismos con su código</td></tr></tbody></table></div><p>Tres reglas que salen de la documentación:</p><ul><li><strong>El listado del día es básico.</strong> Para tener comprador, montos e ítems hay que pedir cada licitación por su código. Un día con 300 licitaciones cuesta 301 solicitudes.</li><li><strong>El estado viene como número.</strong> En licitaciones: 5 publicada, 6 cerrada, 7 desierta, 8 adjudicada, 18 revocada y 19 suspendida. Los de órdenes de compra están en la página de la API.</li><li><strong>El RUT del proveedor va con puntos, guion y dígito verificador.</strong> Ese endpoint entrega el código que después usas como <code>CodigoProveedor</code>. Las rutas de empresas van con P mayúscula: <code>/servicios/v1/Publico/Empresas/</code>.</li></ul><p>El significado de cada campo está en los diccionarios de datos de <a href="https://www.chilecompra.gob.cl/wp-content/uploads/2026/03/Documentacion-API-Mercado-Publico-Licitaciones.pdf">licitaciones</a> y de <a href="https://www.chilecompra.gob.cl/wp-content/uploads/2026/03/Documentacion-API-Mercado-Publico-oc.pdf">órdenes de compra</a> (marzo de 2026).</p>
+          </section>
+          <section id="sec-4" class="bp-sec">
+            <h2>Límites de uso y errores que no parecen errores</h2>
+            <p>Cada ticket tiene un límite de 10.000 solicitudes diarias, según las condiciones de uso de la API. Además:</p><ul><li><strong>Hay control por IP.</strong> ChileCompra puede restringir el acceso según las solicitudes de una misma IP, y el uso excesivo puede terminar en el bloqueo del ticket. Para descargas grandes recomienda consultar entre las 22:00 y las 07:00.</li><li><strong>La cuota de Compra Ágil es por día calendario.</strong> Al agotarse responde 429, y la guía pide esperar al día siguiente o lo que indique el header <code>Retry-After</code>.</li><li><strong>Más cuota, sin respuesta clara.</strong> Las condiciones de uso dicen que el límite no se puede modificar; la guía de Compra Ágil, que se puede pedir un ticket con más cuota. Pregúntalo en el <a href="https://ayuda.mercadopublico.cl/">centro de ayuda de Mercado Público</a>, el único canal de soporte de la API.</li><li><strong>Atribución.</strong> Si publicas datos de la API sin modificarlos, tienes que indicar que la fuente es la Dirección ChileCompra.</li></ul><p>El error que más confunde es el de la v1. En nuestras pruebas del 11 de diciembre de 2026, una consulta sin ticket o con uno inválido respondió <strong>HTTP 203</strong> con el cuerpo <code>{"Codigo":203,"Mensaje":"Ticket no válido."}</code>. Como 203 es un código de éxito, <code>raise_for_status()</code> lo deja pasar: hay que revisar si la respuesta trae <code>Listado</code>. En Compra Ágil la misma prueba devolvió 401, aunque la guía documenta 403 para un ticket inválido. No dependas del número exacto.</p>
+          </section>
+          <blockquote class="bp-quote"><p>La v1 avisa un ticket inválido con HTTP 203, un código de éxito. Si tu script solo mira el status, sigue de largo sin datos.</p></blockquote>
+          <section id="sec-5" class="bp-sec">
+            <h2>Script: las licitaciones de un día, con reintentos y guardado</h2>
+            <p>El script baja el listado de un día, pide el detalle de cada licitación y guarda un archivo JSON por código. Si se corta, al volver a correrlo baja solo lo que falta. Antes de leerlo:</p><ul><li><strong>La v1 no pagina.</strong> Ni la página de la API ni los diccionarios mencionan parámetros de página: el listado del día llega completo. Lo que se recorre es el detalle, código por código.</li><li><strong>Reintenta</strong> cortes de red y respuestas 500, 502, 503 y 504, con esperas de 1 a 16 segundos. Un 4xx o un cuerpo de error de la v1 lo detienen.</li><li><strong>Consulta de a una</strong>, con medio segundo entre solicitudes, y nunca imprime la URL.</li></ul><p>Necesita Python 3.9 o superior, <code>requests</code> y, en Windows, <code>tzdata</code> (<code>pip install requests tzdata</code>). El ticket va en la variable de entorno <code>MP_TICKET</code>.</p><pre><code>import json
+import os
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+TICKET = os.environ["MP_TICKET"]  # el tuyo, fuera del código y del repositorio
+V1 = os.environ.get("MP_V1", "https://api.mercadopublico.cl/servicios/v1/publico")
+V2 = os.environ.get("MP_V2", "https://api2.mercadopublico.cl")
+SANTIAGO = ZoneInfo("America/Santiago")
+REINTENTAR = {500, 502, 503, 504}
+
+
+class ErrorAPI(Exception):
+    pass
+
+
+def pedir(url, params=None, headers=None, intentos=5):
+    """GET con reintentos. Nunca imprime la URL: en la v1 lleva el ticket."""
+    motivo = ""
+    for intento in range(intentos):
+        try:
+            r = requests.get(url, params=params, headers=headers, timeout=60)
+        except requests.RequestException as e:
+            motivo = type(e).__name__  # el mensaje completo trae la URL
+        else:
+            if r.status_code == 429:
+                espera = r.headers.get("Retry-After", "")
+                if not espera.isdigit() or int(espera) &gt; 300:
+                    raise ErrorAPI("cuota diaria agotada, sigue mañana")
+                time.sleep(int(espera))
+                continue
+            if r.status_code &lt; 400:
+                return r.json()
+            if r.status_code not in REINTENTAR:
+                raise ErrorAPI(f"HTTP {r.status_code}")
+            motivo = f"HTTP {r.status_code}"
+        time.sleep(2 ** intento)  # 1, 2, 4, 8 y 16 segundos
+    raise ErrorAPI(f"{intentos} intentos fallidos, último: {motivo}")
+
+
+def v1(**params):
+    """La v1 avisa sus errores con HTTP 2xx y un cuerpo {Codigo, Mensaje}."""
+    datos = pedir(f"{V1}/licitaciones.json", {**params, "ticket": TICKET})
+    if "Listado" not in datos:
+        raise ErrorAPI(f"Codigo {datos.get('Codigo')}: {datos.get('Mensaje')}")
+    return datos
+
+
+def licitaciones_del_dia(dia, carpeta=Path("datos"), pausa=0.5):
+    """Listado del día y detalle de cada licitación, un archivo por código."""
+    destino = carpeta / f"{dia:%Y-%m-%d}"
+    destino.mkdir(parents=True, exist_ok=True)
+    listado = v1(fecha=f"{dia:%d%m%Y}")
+    (destino / "_listado.json").write_text(
+        json.dumps(listado, ensure_ascii=False), encoding="utf-8")
+    codigos = [x["CodigoExterno"] for x in listado["Listado"]]
+    pendientes = [c for c in codigos if not (destino / f"{c}.json").exists()]
+    print(f"{len(codigos)} licitaciones, {len(pendientes)} por bajar")
+    for codigo in pendientes:
+        detalle = v1(codigo=codigo)
+        temporal = destino / f"{codigo}.tmp"
+        temporal.write_text(json.dumps(detalle, ensure_ascii=False), encoding="utf-8")
+        temporal.replace(destino / f"{codigo}.json")  # nunca queda a medias
+        time.sleep(pausa)  # de a una, sin consultas en paralelo
+    return destino
+</code></pre><p>Guarda la respuesta cruda: no pierdes campos y reprocesas sin gastar cuota. Para la tabla, <code>pandas.json_normalize</code> sobre el <code>Listado</code> de cada archivo deja columnas como <code>Comprador.NombreOrganismo</code>. Para una alerta de un rubro, filtra los ítems por <code>CodigoProducto</code>, que usa la clasificación UNSPSC de Naciones Unidas.</p>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Compra Ágil: la única que pagina</h2>
+            <p>La API de Compra Ágil sí pagina: <code>numero_pagina</code> parte en 1, <code>tamano_pagina</code> trae 15 resultados por defecto y acepta hasta 50, y cada respuesta informa <code>total_paginas</code> y <code>total_resultados</code>. Se avanza hasta que la página actual llega al total. Agrega estas funciones al mismo archivo:</p><pre><code>def utc(momento):
+    return momento.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def compra_agil_del_dia(dia, carpeta=Path("datos"), pausa=0.5):
+    """Compras Ágiles publicadas en el día (hora de Chile), página por página."""
+    inicio = datetime.combine(dia, datetime.min.time(), tzinfo=SANTIAGO)
+    fin = inicio + timedelta(days=1, seconds=-1)
+    params = {"publicado_desde": utc(inicio), "publicado_hasta": utc(fin),
+              "ordenar_por": "FechaPublicacion", "tamano_pagina": 50,
+              "numero_pagina": 1}
+    items = {}
+    while True:
+        datos = pedir(f"{V2}/v2/compra-agil", params, headers={"ticket": TICKET})
+        if datos.get("success") != "OK":
+            raise ErrorAPI(str(datos.get("errors")))
+        for item in datos["payload"]["items"]:
+            items[item["codigo"]] = item  # si algo cambia entre páginas, no se duplica
+        paginacion = datos["payload"]["paginacion"]
+        if paginacion["numero_pagina"] &gt;= paginacion["total_paginas"]:
+            break
+        params["numero_pagina"] += 1
+        time.sleep(pausa)
+    carpeta.mkdir(parents=True, exist_ok=True)
+    salida = carpeta / f"compra_agil_{dia:%Y-%m-%d}.json"
+    salida.write_text(json.dumps(list(items.values()), ensure_ascii=False),
+                      encoding="utf-8")
+    print(f"{len(items)} Compras Ágiles en {paginacion['total_paginas']} páginas")
+    return salida
+
+
+if __name__ == "__main__":
+    ayer = datetime.now(SANTIAGO).date() - timedelta(days=1)
+    licitaciones_del_dia(ayer)
+    compra_agil_del_dia(ayer)
+</code></pre><p>Cuatro detalles que el código resuelve:</p><ul><li><strong>Fechas en ISO 8601 y UTC.</strong> Chile continental está en UTC-3 en verano y en UTC-4 en invierno: el 10 de diciembre de 2026 va de las 03:00 a las 02:59:59 del día siguiente, en UTC. El código usa la zona <code>America/Santiago</code>.</li><li><strong>Orden fijo.</strong> Por defecto la API ordena por último cambio, y un registro que cambia mientras recorres puede saltar de página. Ordenar por <code>FechaPublicacion</code> y guardar por código evita duplicados.</li><li><strong>El estado oc_emitida no aparece en la práctica,</strong> según la propia guía. Para saber si una Compra Ágil ya tiene orden de compra, pide su detalle en <code>/v2/compra-agil/{codigo}</code> y revisa que <code>orden_compra.id_orden_compra</code> no sea nulo.</li><li><strong>No hay filtro por organismo.</strong> La guía lo declara como limitación: filtra por <code>region</code> y después por <code>institucion.rut</code> en tu sistema.</li></ul>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Cómo probamos el script</h2>
+            <p>Lo probamos el 11 de diciembre de 2026 sin ningún ticket real, contra un servidor local que responde con la estructura de la documentación y simula un 500, un corte de conexión, dos 503, un 404 a mitad de camino, el 203, tres páginas con un 429 y un registro repetido. Reintentó, se detuvo o retomó según lo descrito, sin mostrar el ticket.</p><p>Contra la API real lo corrimos con un ticket inventado: detectó el 203 de la v1 y el 401 de la v2 sin reintentar. La forma del JSON con datos sale de la documentación, así que en tu primera corrida abre un archivo guardado antes de construir encima, como hicimos con la <a href="/blog/api-coordinador-electrico-nacional-python/">API del Coordinador Eléctrico</a>.</p>
+          </section>
+          <section id="sec-8" class="bp-sec">
+            <h2>API o descarga masiva: cuándo conviene cada una</h2>
+            <p>Usa la API para lo abierto y lo del día, y la descarga masiva de <a href="https://datos-abiertos.chilecompra.cl/descargas/ordenes-y-licitaciones">Datos Abiertos de ChileCompra</a> para el histórico. Esa sección entrega un ZIP por mes con las licitaciones y otro con las órdenes de compra, y tiene secciones aparte para Compra Ágil, Convenio Marco y procesos en formato OCDS.</p><p>Lo que vimos al revisar los archivos el 11 de diciembre de 2026:</p><ul><li><strong>Una URL por mes.</strong> Licitaciones en <code>https://transparenciachc.blob.core.windows.net/lic-da/2026-11.zip</code> y órdenes de compra en <code>.../oc-da/2026-11.zip</code>. El mes va sin cero: <code>2026-7.zip</code> existe y <code>2026-07.zip</code> no. Compra Ágil usa el cero: <code>.../trnspchc/COT_2026-07.zip</code>.</li><li><strong>Formato.</strong> CSV separado por punto y coma, que no viene en UTF-8 (lo leímos como latin-1), con una fila por línea de producto y oferta. Una licitación ocupa varias filas.</li><li><strong>Volumen.</strong> El archivo de licitaciones de noviembre de 2026 trae 7.496 licitaciones distintas. Bajar el detalle de un mes así por la API son unas 7.500 solicitudes, tres cuartos de la cuota diaria.</li><li><strong>No trae lo abierto.</strong> En ese archivo no había ninguna licitación en estado Publicada: todas estaban cerradas, adjudicadas, desiertas, revocadas o suspendidas. El de diciembre, modificado el 10-12, llegaba solo a lo publicado hasta el 4 de diciembre.</li></ul><div class="bp-tabla"><table><thead><tr><th>Criterio</th><th>API</th><th>Descarga masiva</th></tr></thead><tbody><tr><td>Licitaciones abiertas hoy</td><td>Sí, con <code>estado=activas</code></td><td>No, en los archivos que revisamos</td></tr><tr><td>Histórico de varios años</td><td>Lento: una solicitud por licitación</td><td>Un ZIP por mes</td></tr><tr><td>Ofertas</td><td>Adjudicación por ítem</td><td>Cada oferta por línea, adjudicada o no</td></tr><tr><td>Uso típico</td><td>Alertas diarias y seguimiento de estados</td><td>Análisis de mercado y data warehouse</td></tr></tbody></table></div>
+          </section>
+          <section id="sec-9" class="bp-sec">
+            <h2>Del script a un proceso diario, y lo que viene</h2>
+            <p>Para que el script alimente un proceso confiable hay que programarlo y controlar lo que baja:</p><ul><li><strong>Hora fija</strong> con cron, Airflow o el programador de tu nube.</li><li><strong>Contar antes de cargar.</strong> Compara la <code>Cantidad</code> del listado con los archivos guardados y avisa si faltan.</li><li><strong>Volver a pedir lo que cambia.</strong> Una licitación se cierra y se adjudica semanas después: consulta de nuevo los códigos abiertos o crúzalos con la descarga mensual.</li><li><strong>El ticket en un gestor de secretos</strong> y los logs sin URL.</li></ul><p>La API va a cambiar. El 14 de agosto de 2026 ChileCompra anunció la <a href="https://www.chilecompra.gob.cl/2026/08/participa-de-la-licitacion-para-el-servicio-de-diseno-y-desarrollo-del-nuevo-portal-api-de-mercado-publico/">licitación de un nuevo portal API</a> (ID 869591-10-LP26): una API única de consulta para los mecanismos de compra, que reemplace de a poco las actuales. Deja el acceso a la API en funciones aparte, como <code>pedir</code> y <code>v1</code>, para cambiar solo eso cuando llegue.</p><p>Llevar compras públicas a un data warehouse, cruzarlas con tus clientes o montar alertas por rubro es el tipo de pipeline que armamos en <a href="/servicios/data-engineering/">ingeniería de datos</a>. Si tu fuente no tiene API, cómo decidir entre integrar y automatizar está en <a href="/blog/rpa-vs-api-como-decidir/">RPA o API</a>, y lo que implica extraer a escala, en <a href="/blog/web-scraping-a-escala-chile/">web scraping a escala en Chile</a>.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿La API de Mercado Público es gratis?</summary><p>Sí. ChileCompra la ofrece gratis a todo tipo de usuarios. Necesitas un ticket, que se pide con Clave Única en chilecompra.gob.cl/api y llega por correo. Cada ticket tiene un límite de 10.000 solicitudes diarias.</p></details><details><summary>¿Cómo obtengo el ticket de la API de Mercado Público?</summary><p>En chilecompra.gob.cl/api presiona Pide tu ticket, acepta los términos de uso, inicia sesión con Clave Única y completa el formulario con tu nombre, RUT y correo. El ticket llega por correo y hay uno por persona.</p></details><details><summary>¿La API de licitaciones tiene paginación?</summary><p>La v1 no: el listado por fecha llega completo y trae datos básicos, y el detalle se pide por código. La API de Compra Ágil sí pagina, con numero_pagina desde 1 y tamano_pagina de hasta 50 resultados.</p></details><details><summary>¿Por qué la API responde Ticket no válido?</summary><p>Porque el ticket falta, está mal copiado o no está activo. En nuestra prueba del 11 de diciembre de 2026 la v1 respondió HTTP 203 con Codigo 203 y ese mensaje. Revisa que vaya en el parámetro ticket y que sea el que te llegó por correo.</p></details><details><summary>¿Dónde descargo todas las licitaciones de un mes?</summary><p>En la sección de descargas de Datos Abiertos de ChileCompra, que entrega un ZIP mensual de licitaciones y otro de órdenes de compra en CSV. En los archivos que revisamos en diciembre de 2026 no venían las licitaciones abiertas, así que para esas conviene la API.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/automatizacion-rpa/"><strong>Automatización RPA</strong><span>Robots de software para reportería, portales y procesos documentales.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/rpa-vs-api-como-decidir/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Automatización · RPA</span><span class="t">RPA o API: cómo decidir entre un robot y una integración</span></span></a><a class="card5 bp-relc rv" href="/blog/web-scraping-a-escala-chile/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Web scraping · Datos</span><span class="t">Web scraping a escala en Chile: arquitectura, legalidad y costos</span></span></a><a class="card5 bp-relc rv" href="/blog/registro-empresas-sociedades-diario-oficial/"><span class="media"><img src="/assets/images/blog/scraping.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Datos · Registros públicos</span><span class="t">Cómo seguir las empresas nuevas de Chile con los datos abiertos del Registro de Empresas y Sociedades y el Diario Oficial</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

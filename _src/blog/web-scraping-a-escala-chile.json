@@ -7,7 +7,7 @@
   "kicker": "Web scraping · Datos",
   "cover": "scraping",
   "date": "2026-06-17",
-  "modified": "2026-12-10",
+  "modified": "2026-12-11",
   "tema": "datos",
   "next": [
     "datos",
@@ -52,8 +52,8 @@
   ],
   "faqs": [
     [
-      "¿Es legal hacer web scraping en Chile?",
-      "Como orientación general (no asesoría legal): extraer datos públicos suele ser admisible si se respetan los términos de uso del sitio y su robots.txt, no se sobrecargan los servidores y no se abusa de datos personales. La extracción de datos personales sin una base de licitud es riesgosa, y hay que considerar la Ley 21.719 de protección de datos. Cada proyecto conviene revisarlo con abogados."
+      "¿El web scraping es legal en Chile?",
+      "Como orientación general (no asesoría legal): extraer datos públicos suele ser admisible en Chile si se respetan los términos de uso del sitio y su robots.txt, no se sobrecargan los servidores y no se abusa de datos personales. Lo riesgoso es extraer datos personales sin una base de licitud, y para eso hay que considerar la Ley 21.719 de protección de datos. Cada proyecto conviene revisarlo con abogados."
     ],
     [
       "¿Qué datos públicos se pueden extraer en Chile?",

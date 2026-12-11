@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Eliminaciones intercompañía: ejemplo y Excel | Just Dev It</title>
+    <meta name="description" content="Qué se elimina al consolidar un grupo según la NIIF 10, con un ejemplo de matriz y dos filiales, cómo cuadrar saldos que no calzan y cuándo dejar el Excel." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/eliminaciones-intercompania-consolidacion/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/eliminaciones-intercompania-consolidacion/" />
+    <meta property="og:title" content="Eliminaciones intercompañía: ejemplo y Excel | Just Dev It" />
+    <meta property="og:description" content="Qué se elimina al consolidar un grupo según la NIIF 10, con un ejemplo de matriz y dos filiales, cómo cuadrar saldos que no calzan y cuándo dejar el Excel." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="Finanzas · Consolidación" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eliminaciones intercompañía: ejemplo y Excel | Just Dev It" />
+    <meta name="twitter:description" content="Qué se elimina al consolidar un grupo según la NIIF 10, con un ejemplo de matriz y dos filiales, cómo cuadrar saldos que no calzan y cuándo dejar el Excel." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eliminaciones intercompañía en la consolidación: un ejemplo completo, en Excel y fuera de Excel",
+          "item": "https://justdev.it/blog/eliminaciones-intercompania-consolidacion/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Eliminaciones intercompañía en la consolidación: un ejemplo completo, en Excel y fuera de Excel",
+      "description": "Qué se elimina al consolidar un grupo según la NIIF 10, con un ejemplo de matriz y dos filiales, cómo cuadrar saldos que no calzan y cuándo dejar el Excel.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/finanzas.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/eliminaciones-intercompania-consolidacion/",
+      "mainEntityOfPage": "https://justdev.it/blog/eliminaciones-intercompania-consolidacion/",
+      "wordCount": 2113,
+      "timeRequired": "PT11M",
+      "articleSection": "Finanzas · Consolidación",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué son las eliminaciones intercompañía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son los ajustes que se hacen al consolidar para sacar del estado financiero del grupo las operaciones entre sus propias sociedades: saldos por cobrar y pagar, ventas, intereses, dividendos y la inversión de la matriz en sus filiales. Sin ellas, el grupo mostraría ingresos y activos inflados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué norma regula las eliminaciones en la consolidación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bajo NIIF, la NIIF 10 Estados Financieros Consolidados, en sus párrafos B86 a B93. Para las diferencias de cambio de partidas dentro del grupo aplica además la NIC 21, párrafo 45, y para el efecto tributario de eliminar utilidades no realizadas, la NIC 12."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si la cuenta por cobrar de una sociedad no calza con la cuenta por pagar de la otra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Busca la causa antes de eliminar: partidas en tránsito, fechas de cierre distintas, tipo de cambio o UF de otro día, o el saldo registrado en otra cuenta. Corrige en la contabilidad que corresponda o registra un ajuste de consolidación documentado, y recién después elimina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se elimina el IVA de las facturas entre empresas relacionadas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El IVA forma parte del saldo por cobrar y por pagar, así que esos saldos se eliminan con IVA. La venta y el costo se eliminan netos. El débito y el crédito fiscal son con el SII y no se eliminan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si la filial no es 100% de la matriz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las transacciones dentro del grupo se eliminan igual, por completo. Después, el resultado y el patrimonio de la filial se reparten entre los propietarios de la matriz y las participaciones no controladoras, como indica el párrafo B94 de la NIIF 10."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede consolidar en Excel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con una tabla de saldos por sociedad, una cuadratura por par con SUMAR.SI.CONJUNTO y una hoja de asientos que se controle a cero. Funciona mientras una persona pueda revisar cada par; con muchas sociedades y ERPs distintos conviene automatizar la extracción y la cuadratura."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">Finanzas · Consolidación</span>
+            <h1 class="bp-title">Eliminaciones intercompañía en la consolidación: un ejemplo completo, en Excel y fuera de Excel</h1>
+            <p class="bp-dek">Saldos, ventas, intereses, dividendos e inversión contra patrimonio, con números, fórmulas probadas y un script para cuadrar entre sociedades.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/finanzas.svg" alt="Ilustración del artículo: Finanzas · Consolidación" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Qué se elimina y qué dice la NIIF 10</a></li><li><a href="#sec-2">El ejemplo: una matriz y dos filiales</a></li><li><a href="#sec-3">Los asientos de eliminación, uno por uno</a></li><li><a href="#sec-4">La planilla: cómo armarla en Excel</a></li><li><a href="#sec-5">Cuando los saldos no calzan</a></li><li><a href="#sec-6">Fuera de Excel: la cuadratura como proceso</a></li><li><a href="#sec-7">Cuándo conviene dejar el Excel</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Qué se elimina y qué dice la NIIF 10</a></li><li><a href="#sec-2">El ejemplo: una matriz y dos filiales</a></li><li><a href="#sec-3">Los asientos de eliminación, uno por uno</a></li><li><a href="#sec-4">La planilla: cómo armarla en Excel</a></li><li><a href="#sec-5">Cuando los saldos no calzan</a></li><li><a href="#sec-6">Fuera de Excel: la cuadratura como proceso</a></li><li><a href="#sec-7">Cuándo conviene dejar el Excel</a></li></ol></details>
+            <div class="bp-lead">
+              <p>Una eliminación intercompañía es el ajuste que saca del consolidado todo lo que las sociedades de un grupo hicieron entre ellas: lo que una le vendió a otra, lo que se prestaron, los intereses, los dividendos y la inversión de la matriz en sus filiales. Visto como una sola empresa, el grupo no puede venderse a sí mismo ni deberse plata.</p><p>Esta guía lo muestra con un ejemplo numérico completo, explica cómo cuadrar los saldos cuando dos sociedades no registran lo mismo y trae fórmulas de Excel y un script en Python, ambos probados con el ejemplo. Si buscas cómo montar la consolidación completa sobre ERPs distintos, eso está en <a href="/blog/consolidacion-financiera-multisociedad/">consolidación financiera multi-sociedad</a>. Aquí vamos al detalle de las eliminaciones.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>La NIIF 10 (párrafo B86) pide eliminar por completo los saldos y transacciones dentro del grupo y compensar la inversión de la matriz contra el patrimonio de cada filial.</li><li>Se eliminan saldos por cobrar y pagar, ventas y compras, intereses, dividendos, inversión contra patrimonio y la utilidad que quedó en inventarios.</li><li>Los saldos se eliminan con IVA y las ventas netas; el dividendo se elimina contra el patrimonio de la filial.</li><li>Antes de eliminar, cada diferencia se explica: tránsitos, fechas de cierre, tipo de cambio, UF o clasificación.</li><li>Con una filial de otra moneda funcional, el saldo se elimina pero la diferencia de cambio queda en el resultado consolidado (NIC 21, párrafo 45).</li><li>Con muchos pares de sociedades, ERPs distintos y diferencias recurrentes, conviene llevar la cuadratura a un proceso automático con excepciones para revisar.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Qué se elimina y qué dice la NIIF 10</h2>
+            <p>Si tu grupo reporta bajo NIIF, la regla está en el párrafo B86 de la <a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/spanish/2025/issued/ifrs10.html">NIIF 10 Estados Financieros Consolidados</a>, en la versión en español de la IFRS Foundation. Dice que el consolidado suma partida a partida los estados de la matriz y de sus filiales, compensa la inversión de la matriz en cada filial contra la parte de la matriz en el patrimonio de esa filial y elimina por completo los activos, pasivos, patrimonio, ingresos, gastos y flujos que vienen de transacciones dentro del grupo. Eso incluye la utilidad que quedó en inventarios o activos fijos.</p><p>En la práctica, eso se traduce en estas familias de eliminaciones:</p><ul><li><strong>Cuentas por cobrar y por pagar</strong> entre sociedades, incluidos los préstamos.</li><li><strong>Ventas y compras</strong> de bienes o servicios, contra el costo o el gasto de quien compró.</li><li><strong>Utilidad no realizada:</strong> el margen de lo que otra sociedad del grupo todavía no le vende a un tercero.</li><li><strong>Intereses</strong> ganados y pagados por esos préstamos.</li><li><strong>Dividendos</strong> que la filial le paga a la matriz.</li><li><strong>Inversión contra patrimonio:</strong> lo que la matriz registra como inversión, contra el capital y las reservas de la filial.</li></ul><p>Dos complementos de la misma norma: si una filial usa políticas contables distintas, se ajusta antes de consolidar (B87), y el efecto tributario de eliminar utilidades no realizadas se registra según la NIC 12 (B86).</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>El ejemplo: una matriz y dos filiales</h2>
+            <p><strong>Ejemplo inventado</strong>, en millones de pesos. Matriz SpA es dueña del 100% de Comercial SpA y de Servicios SpA, que creó ella misma: aportó 1.000 de capital a Comercial y 300 a Servicios, así que no hay plusvalía. En sus estados separados, Matriz registra las filiales al costo. Durante 2026 pasó esto:</p><ol><li>Matriz le vendió mercadería a Comercial por 400 netos, con un costo de 300. Al 31 de diciembre, Comercial todavía tiene en bodega la cuarta parte: 100 a precio de compra.</li><li>Servicios le prestó servicios de logística a Comercial por 120, ya pagados.</li><li>Matriz le prestó 500 a Servicios el 1 de julio, al 6% anual. Al cierre, Servicios debe 515: capital más 15 de intereses devengados.</li><li>Comercial le pagó a Matriz un dividendo de 80.</li><li>Comercial le debía a Matriz 142,8 en facturas, con IVA. El 31 de diciembre pagó 23,8 por transferencia, pero Matriz recién vio el abono el 2 de enero.</li></ol><p>Este es el estado de resultados de cada sociedad, la suma simple y el consolidado, con ingresos en positivo y costos en negativo:</p><div class="bp-tabla"><table><thead><tr><th>Cuenta</th><th>Matriz</th><th>Comercial</th><th>Servicios</th><th>Suma</th><th>Eliminaciones</th><th>Consolidado</th></tr></thead><tbody><tr><td>Ventas</td><td>1.000</td><td>1.500</td><td>0</td><td>2.500</td><td>-400</td><td>2.100</td></tr><tr><td>Costo de ventas</td><td>-750</td><td>-1.050</td><td>0</td><td>-1.800</td><td>375</td><td>-1.425</td></tr><tr><td>Ingresos por servicios</td><td>0</td><td>0</td><td>300</td><td>300</td><td>-120</td><td>180</td></tr><tr><td>Costo de servicios</td><td>0</td><td>0</td><td>-180</td><td>-180</td><td>0</td><td>-180</td></tr><tr><td>Gastos de administración</td><td>-100</td><td>-200</td><td>0</td><td>-300</td><td>120</td><td>-180</td></tr><tr><td>Ingresos financieros</td><td>15</td><td>0</td><td>0</td><td>15</td><td>-15</td><td>0</td></tr><tr><td>Gastos financieros</td><td>0</td><td>0</td><td>-15</td><td>-15</td><td>15</td><td>0</td></tr><tr><td>Ingreso por dividendos</td><td>80</td><td>0</td><td>0</td><td>80</td><td>-80</td><td>0</td></tr><tr><td><strong>Resultado antes de impuestos</strong></td><td><strong>245</strong></td><td><strong>250</strong></td><td><strong>105</strong></td><td><strong>600</strong></td><td><strong>-105</strong></td><td><strong>495</strong></td></tr></tbody></table></div><p>La suma simple dice que el grupo ganó 600. El consolidado dice 495: los 80 del dividendo son plata que se movió dentro del grupo, y los 25 de margen están en mercadería que todavía no compra nadie de afuera.</p>
+          </section>
+          <blockquote class="bp-quote"><p>La suma simple del ejemplo dice que el grupo ganó 600; el consolidado dice 495. La diferencia es plata y margen que nunca salieron del grupo.</p></blockquote>
+          <section id="sec-3" class="bp-sec">
+            <h2>Los asientos de eliminación, uno por uno</h2>
+            <p>Estos son los asientos que llevan de la suma al consolidado. Cada uno cuadra por sí solo: el debe es igual al haber.</p><div class="bp-tabla"><table><thead><tr><th>N°</th><th>Debe</th><th>Haber</th><th>Monto</th><th>Por qué</th></tr></thead><tbody><tr><td>1</td><td>Capital emitido de Comercial (1.000) y de Servicios (300)</td><td>Inversión en filiales (Matriz)</td><td>1.300</td><td>Inversión contra patrimonio</td></tr><tr><td>2</td><td>Ventas (Matriz)</td><td>Costo de ventas (Comercial)</td><td>400</td><td>Venta dentro del grupo</td></tr><tr><td>3</td><td>Costo de ventas</td><td>Inventarios (Comercial)</td><td>25</td><td>Margen de 25% sobre los 100 que siguen en bodega</td></tr><tr><td>4</td><td>Ingresos por servicios (Servicios)</td><td>Gastos de administración (Comercial)</td><td>120</td><td>Servicio dentro del grupo</td></tr><tr><td>5</td><td>Efectivo y equivalentes</td><td>Cuentas por cobrar a relacionadas (Matriz)</td><td>23,8</td><td>Pago en tránsito: se reconoce antes de eliminar</td></tr><tr><td>6</td><td>Cuentas por pagar a relacionadas (Comercial)</td><td>Cuentas por cobrar a relacionadas (Matriz)</td><td>119</td><td>Saldo comercial, con IVA</td></tr><tr><td>7</td><td>Préstamos de relacionadas (Servicios)</td><td>Préstamos a relacionadas (Matriz)</td><td>515</td><td>Préstamo más intereses devengados</td></tr><tr><td>8</td><td>Ingresos financieros (Matriz)</td><td>Gastos financieros (Servicios)</td><td>15</td><td>Intereses dentro del grupo</td></tr><tr><td>9</td><td>Ingreso por dividendos (Matriz)</td><td>Dividendos pagados (patrimonio de Comercial)</td><td>80</td><td>Dividendo dentro del grupo</td></tr></tbody></table></div><p>Detalles que suelen fallar:</p><ul><li><strong>El IVA va en el saldo.</strong> Las cuentas por cobrar y por pagar se eliminan con IVA (119 son 100 más 19), mientras la venta y el costo se eliminan netos. El débito y el crédito fiscal son con el SII, que está fuera del grupo, y no se tocan.</li><li><strong>El dividendo se elimina contra el patrimonio de la filial,</strong> no contra su resultado. Si la matriz usa el método de la participación en sus estados separados, el dividendo ya rebajó la inversión (NIC 28, párrafo 10) y el asiento cambia.</li><li><strong>La utilidad no realizada se elimina completa</strong> aunque la filial no sea 100% del grupo. Después, el resultado se reparte entre los propietarios de la matriz y las participaciones no controladoras (B94).</li><li><strong>La venta se elimina por el total</strong> (400), aunque solo una parte siga en bodega. Lo que queda en bodega se corrige aparte, con el asiento 3.</li></ul>
+          </section>
+          <section id="sec-4" class="bp-sec">
+            <h2>La planilla: cómo armarla en Excel</h2>
+            <p>Una planilla de consolidación que aguanta una auditoría separa los datos de los cálculos. Con cuatro hojas alcanza: saldos, cuadratura, eliminaciones y consolidado. Las fórmulas de abajo las probamos con el ejemplo en Excel en español, con punto y coma como separador, que es la configuración chilena.</p><p>En la hoja <strong>Saldos</strong> va una tabla llamada <code>IC</code> con las columnas Sociedad, Contraparte, Tipo (CxC, CxP, Venta, Compra) y Monto. Cada sociedad carga lo que dice su contabilidad, sin ajustar nada. En la hoja <strong>Cuadratura</strong> va una fila por par, con quien cobra en A y quien debe en B:</p><pre><code>C2  =SUMAR.SI.CONJUNTO(IC[Monto];IC[Sociedad];A2;IC[Contraparte];B2;IC[Tipo];"CxC")
+D2  =SUMAR.SI.CONJUNTO(IC[Monto];IC[Sociedad];B2;IC[Contraparte];A2;IC[Tipo];"CxP")
+E2  =C2-D2
+F2  =SI(ABS(E2)&lt;=Tolerancia;"Cuadra";"Revisar")</code></pre><p><code>Tolerancia</code> es una celda con nombre; en el ejemplo, 0,5. El par Matriz y Comercial da 142,8 contra 119 y queda en Revisar. Matriz y Servicios da 515 contra 515 y cuadra.</p><p>En la hoja <strong>Eliminaciones</strong> va una tabla <code>Elim</code> con Asiento, Cuenta, Debe y Haber, más un control que tiene que dar cero: <code>=SUMA(Elim[Debe])-SUMA(Elim[Haber])</code>. En el consolidado, la columna de eliminaciones de cada cuenta sale de los asientos:</p><pre><code>=SUMAR.SI(Elim[Cuenta];A2;Elim[Haber])-SUMAR.SI(Elim[Cuenta];A2;Elim[Debe])</code></pre><p>Con ingresos en positivo y gastos en negativo, la misma fórmula sirve para todas las líneas del estado de resultados. El consolidado es la suma de las sociedades más esa columna, y con el ejemplo da 495.</p>
+          </section>
+          <section id="sec-5" class="bp-sec">
+            <h2>Cuando los saldos no calzan</h2>
+            <p>Antes de eliminar, cada diferencia entre lo que registra una sociedad y lo que registra la otra necesita una explicación y un ajuste documentado. Taparla con una cuenta puente deja un saldo que después nadie sabe explicar. Las causas típicas:</p><ul><li><strong>Partidas en tránsito.</strong> Un pago o una factura que una sociedad registró el 31 y la otra el 2. Se reconoce el tránsito en el consolidado y recién ahí se elimina, como en el asiento 5.</li><li><strong>Fechas de cierre distintas.</strong> La NIIF 10 pide que matriz y filiales usen la misma fecha. Si una filial cierra en otra, prepara información adicional a la fecha de la matriz, salvo que sea impracticable. En ese caso se usan sus últimos estados, ajustados por las transacciones significativas del intermedio, y la diferencia entre fechas no puede superar tres meses (B92 y B93).</li><li><strong>Dólares.</strong> Si las dos sociedades llevan su contabilidad en pesos y el préstamo es en dólares, ambas lo convierten al tipo de cambio de cierre: los saldos calzan y sus diferencias de cambio se compensan. Si no calzan, una usó otra fecha o tasa y se corrige en su contabilidad. Distinto es el caso de una filial con el dólar como moneda funcional: el saldo se elimina, pero la diferencia de cambio que registró la matriz queda en el resultado consolidado, como exige la <a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/spanish/2025/issued/ias21.html">NIC 21, párrafo 45</a>, salvo que el préstamo sea parte de la inversión neta en esa filial; en ese caso va a otro resultado integral.</li><li><strong>UF.</strong> Las diferencias aparecen cuando una sociedad reajustó con la UF de otro día, o una reajusta cada mes y la otra solo al cierre. Se corrige en la contabilidad que quedó mal.</li><li><strong>Clasificación.</strong> El mismo saldo en cuentas distintas: una lo tiene como préstamo y la otra como cuenta comercial, o una separa los intereses y la otra no. La cuadratura por par y por tipo lo muestra de inmediato.</li></ul>
+          </section>
+          <section id="sec-6" class="bp-sec">
+            <h2>Fuera de Excel: la cuadratura como proceso</h2>
+            <p>Cuando el grupo crece, la misma lógica se corre como código sobre los saldos que exporta cada ERP. Este script en Python toma un CSV con sociedad, contraparte, tipo, cuenta y monto, compara lo que registra cada lado y propone los asientos de los pares que cuadran. Lo que no cuadra no se elimina: queda en la lista para revisar. Lo probamos con los datos del ejemplo y pandas 3.0.</p><pre><code>import pandas as pd
+
+# Qué registra quien cobra y qué registra quien paga
+PARES = {"CxC": "CxP", "Venta": "Compra", "Ingreso financiero": "Gasto financiero",
+         "Dividendo recibido": "Dividendo pagado"}
+DE_RESULTADO = {"Venta", "Ingreso financiero", "Dividendo recibido"}
+TOLERANCIA = 0.5  # en la misma unidad de los montos
+
+
+def cuadrar(saldos):
+    """Compara lo que registra cada sociedad contra lo que registra su contraparte."""
+    claves = ["acreedor", "deudor", "tipo"]
+    cobra = saldos[saldos.tipo.isin(PARES.keys())].rename(columns={
+        "sociedad": "acreedor", "contraparte": "deudor",
+        "cuenta": "cuenta_acreedor", "monto": "segun_acreedor"})
+    paga = saldos[saldos.tipo.isin(PARES.values())].rename(columns={
+        "sociedad": "deudor", "contraparte": "acreedor",
+        "cuenta": "cuenta_deudor", "monto": "segun_deudor"})
+    paga["tipo"] = paga.tipo.map({v: k for k, v in PARES.items()})
+    c = (cobra.groupby(claves).agg(segun_acreedor=("segun_acreedor", "sum"),
+                                   cuenta_acreedor=("cuenta_acreedor", "first"))
+         .join(paga.groupby(claves).agg(segun_deudor=("segun_deudor", "sum"),
+                                        cuenta_deudor=("cuenta_deudor", "first")),
+               how="outer").reset_index())
+    c[["segun_acreedor", "segun_deudor"]] = c[["segun_acreedor", "segun_deudor"]].fillna(0)
+    c["diferencia"] = (c.segun_acreedor - c.segun_deudor).round(2)
+    c["estado"] = c.diferencia.abs().le(TOLERANCIA).map({True: "cuadra", False: "revisar"})
+    return c
+
+
+def asientos(cuadratura):
+    """Un asiento por par que cuadra; lo que no cuadra no se elimina a ciegas."""
+    filas = []
+    for i, r in enumerate(cuadratura[cuadratura.estado == "cuadra"].itertuples(), 1):
+        monto = min(r.segun_acreedor, r.segun_deudor)
+        if r.tipo in DE_RESULTADO:  # se anula el ingreso contra el gasto
+            debe, haber = r.cuenta_acreedor, r.cuenta_deudor
+        else:  # se anula el pasivo contra el activo
+            debe, haber = r.cuenta_deudor, r.cuenta_acreedor
+        filas += [(i, debe, monto, 0.0), (i, haber, 0.0, monto)]
+    return pd.DataFrame(filas, columns=["asiento", "cuenta", "debe", "haber"])
+
+
+if __name__ == "__main__":
+    # Un CSV por grupo: sociedad, contraparte, tipo, cuenta, monto
+    saldos = pd.read_csv("saldos_intercompania.csv")
+    cuadratura = cuadrar(saldos)
+    print(cuadratura.drop(columns=["cuenta_acreedor", "cuenta_deudor"]).to_string(index=False))
+    print(asientos(cuadratura).to_string(index=False))</code></pre><p>Con el ejemplo, la cuadratura queda así:</p><div class="bp-tabla"><table><thead><tr><th>Acreedor</th><th>Deudor</th><th>Tipo</th><th>Según acreedor</th><th>Según deudor</th><th>Diferencia</th><th>Estado</th></tr></thead><tbody><tr><td>Matriz</td><td>Comercial</td><td>CxC</td><td>142,8</td><td>119</td><td>23,8</td><td>revisar</td></tr><tr><td>Matriz</td><td>Comercial</td><td>Dividendo recibido</td><td>80</td><td>80</td><td>0</td><td>cuadra</td></tr><tr><td>Matriz</td><td>Comercial</td><td>Venta</td><td>400</td><td>400</td><td>0</td><td>cuadra</td></tr><tr><td>Matriz</td><td>Servicios</td><td>CxC</td><td>515</td><td>515</td><td>0</td><td>cuadra</td></tr><tr><td>Matriz</td><td>Servicios</td><td>Ingreso financiero</td><td>15</td><td>15</td><td>0</td><td>cuadra</td></tr><tr><td>Servicios</td><td>Comercial</td><td>Venta</td><td>120</td><td>120</td><td>0</td><td>cuadra</td></tr></tbody></table></div><p>Cinco pares cuadran, y el script propone sus asientos: los 2, 4, 7, 8 y 9 de la tabla de arriba. El par Matriz y Comercial queda con 23,8 por revisar, que es el pago en tránsito. La inversión contra patrimonio y la utilidad no realizada no salen de los saldos entre sociedades: se calculan aparte, desde el registro de inversiones y el inventario.</p>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Cuándo conviene dejar el Excel</h2>
+            <p>El Excel sirve mientras una persona puede revisar cada par a mano. Estas son señales de que ya no alcanza:</p><ul><li><strong>Los pares crecen más rápido que las sociedades.</strong> Con 3 sociedades hay 3 pares posibles; con 10, hay 45, y cada par puede tener saldos, ventas, intereses y dividendos.</li><li><strong>Las sociedades usan ERPs distintos</strong> y cada cierre parte pidiendo exportaciones y ordenándolas.</li><li><strong>Las mismas diferencias vuelven todos los meses</strong> y se resuelven de memoria.</li><li><strong>El auditor pide trazabilidad:</strong> de dónde salió cada saldo y quién aprobó cada ajuste.</li><li><strong>La gerencia quiere el consolidado antes</strong> de lo que permite el cierre manual.</li></ul><p>Pasar a un proceso automático no obliga a cambiar los ERPs. Se extraen los saldos entre sociedades de cada uno, se cuadran con reglas como las del script, las excepciones quedan para una persona y cada asiento se guarda con su respaldo. La arquitectura para hacerlo sobre todo el grupo la explicamos en <a href="/blog/consolidacion-financiera-multisociedad/">consolidación financiera multi-sociedad</a>, y lo que hacemos en el sector está en <a href="/industrias/finanzas/">software para finanzas</a>. La extracción y el modelo de datos son trabajo de <a href="/servicios/data-engineering/">ingeniería de datos</a>.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Qué son las eliminaciones intercompañía?</summary><p>Son los ajustes que se hacen al consolidar para sacar del estado financiero del grupo las operaciones entre sus propias sociedades: saldos por cobrar y pagar, ventas, intereses, dividendos y la inversión de la matriz en sus filiales. Sin ellas, el grupo mostraría ingresos y activos inflados.</p></details><details><summary>¿Qué norma regula las eliminaciones en la consolidación?</summary><p>Bajo NIIF, la NIIF 10 Estados Financieros Consolidados, en sus párrafos B86 a B93. Para las diferencias de cambio de partidas dentro del grupo aplica además la NIC 21, párrafo 45, y para el efecto tributario de eliminar utilidades no realizadas, la NIC 12.</p></details><details><summary>¿Qué hago si la cuenta por cobrar de una sociedad no calza con la cuenta por pagar de la otra?</summary><p>Busca la causa antes de eliminar: partidas en tránsito, fechas de cierre distintas, tipo de cambio o UF de otro día, o el saldo registrado en otra cuenta. Corrige en la contabilidad que corresponda o registra un ajuste de consolidación documentado, y recién después elimina.</p></details><details><summary>¿Se elimina el IVA de las facturas entre empresas relacionadas?</summary><p>El IVA forma parte del saldo por cobrar y por pagar, así que esos saldos se eliminan con IVA. La venta y el costo se eliminan netos. El débito y el crédito fiscal son con el SII y no se eliminan.</p></details><details><summary>¿Qué pasa si la filial no es 100% de la matriz?</summary><p>Las transacciones dentro del grupo se eliminan igual, por completo. Después, el resultado y el patrimonio de la filial se reparten entre los propietarios de la matriz y las participaciones no controladoras, como indica el párrafo B94 de la NIIF 10.</p></details><details><summary>¿Se puede consolidar en Excel?</summary><p>Sí, con una tabla de saldos por sociedad, una cuadratura por par con SUMAR.SI.CONJUNTO y una hoja de asientos que se controle a cero. Funciona mientras una persona pueda revisar cada par; con muchas sociedades y ERPs distintos conviene automatizar la extracción y la cuadratura.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/industrias/finanzas/"><strong>Finanzas</strong><span>Consolidación, reporting y datos financieros trazables.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/consolidacion-financiera-multisociedad/"><span class="media"><img src="/assets/images/blog/finanzas.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Finanzas · Datos</span><span class="t">Consolidación financiera multi-sociedad: del Excel al dashboard</span></span></a><a class="card5 bp-relc rv" href="/blog/api-erp-chile-defontana-softland-ia/"><span class="media"><img src="/assets/images/blog/rag.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Datos · ERP</span><span class="t">Cómo conectar tu ERP chileno con la IA o tus dashboards: API de Defontana, Softland y otros</span></span></a><a class="card5 bp-relc rv" href="/blog/conciliar-rcv-sii-cartola-banco/"><span class="media"><img src="/assets/images/blog/finanzas.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Finanzas · Conciliación</span><span class="t">Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

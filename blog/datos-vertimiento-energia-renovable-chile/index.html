@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Tag Manager (mismo contenedor GTM-N67BW2PN, carga diferida) -->
+    <!-- GTM se carga en la primera interacción (scroll/touch/click/tecla) o a
+         los 8 segundos. Los eventos previos quedan encolados en dataLayer. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, i) {
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGTM() {
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function (e) { w.removeEventListener(e, loadGTM); });
+          w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var j = d.createElement("script");
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          d.head.appendChild(j);
+        }
+        events.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        setTimeout(loadGTM, 8000);
+      })(window, document, "GTM-N67BW2PN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <title>Vertimiento en Chile: datos del Coordinador | Just Dev It</title>
+    <meta name="description" content="Dónde publica el Coordinador los datos de vertimiento solar y eólico, qué trae cada archivo y cómo armar la serie por central y cruzarla con el costo marginal." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://justdev.it/blog/datos-vertimiento-energia-renovable-chile/" />
+    <meta name="geo.region" content="CL-RM" />
+    <meta name="geo.placename" content="Las Condes, Santiago, Chile" />
+    <meta name="geo.position" content="-33.4103;-70.5680" />
+    <meta name="ICBM" content="-33.4103, -70.5680" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://justdev.it/blog/datos-vertimiento-energia-renovable-chile/" />
+    <meta property="og:title" content="Vertimiento en Chile: datos del Coordinador | Just Dev It" />
+    <meta property="og:description" content="Dónde publica el Coordinador los datos de vertimiento solar y eólico, qué trae cada archivo y cómo armar la serie por central y cruzarla con el costo marginal." />
+    <meta property="og:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+    <meta property="og:site_name" content="Just Dev It" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="article:published_time" content="2026-12-11" />
+    <meta property="article:modified_time" content="2026-12-11" />
+    <meta property="article:section" content="Energía · Datos" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vertimiento en Chile: datos del Coordinador | Just Dev It" />
+    <meta name="twitter:description" content="Dónde publica el Coordinador los datos de vertimiento solar y eólico, qué trae cada archivo y cómo armar la serie por central y cruzarla con el costo marginal." />
+    <meta name="twitter:image" content="https://justdev.it/assets/images/Desktop/og-image.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/images/Desktop/Isotipo_morado.svg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://justdev.it/#organization",
+      "name": "Just Dev It",
+      "legalName": "Just Dev It SpA",
+      "taxID": "77.868.183-8",
+      "foundingDate": "2023",
+      "url": "https://justdev.it/",
+      "logo": "https://justdev.it/assets/images/Desktop/logo-principal-blanco.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Las Condes",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://justdev.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://justdev.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Datos de vertimiento solar y eólico en Chile: dónde los publica el Coordinador y cómo armar la serie por central",
+          "item": "https://justdev.it/blog/datos-vertimiento-energia-renovable-chile/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Datos de vertimiento solar y eólico en Chile: dónde los publica el Coordinador y cómo armar la serie por central",
+      "description": "Dónde publica el Coordinador los datos de vertimiento solar y eólico, qué trae cada archivo y cómo armar la serie por central y cruzarla con el costo marginal.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "es-CL",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://justdev.it/assets/images/blog/energia.svg",
+        "width": 1200,
+        "height": 675
+      },
+      "url": "https://justdev.it/blog/datos-vertimiento-energia-renovable-chile/",
+      "mainEntityOfPage": "https://justdev.it/blog/datos-vertimiento-energia-renovable-chile/",
+      "wordCount": 2197,
+      "timeRequired": "PT11M",
+      "articleSection": "Energía · Datos",
+      "isPartOf": {
+        "@id": "https://justdev.it/blog/#blog"
+      },
+      "author": {
+        "@id": "https://justdev.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://justdev.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde descargo los datos de vertimiento del Coordinador Eléctrico Nacional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En coordinador.cl, sección Operación, documentos, Reducciones de Generación Renovable. Hay una página por año con un XLSX por mes desde enero de 2022 y, aparte, un ZIP diario con el respaldo de cada cálculo de prorrata desde el 23 de mayo de 2024."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre vertimiento, recorte y reducción?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la práctica nombran lo mismo. El Coordinador usa reducción en sus archivos y recorte en su procedimiento, y lo define como la diferencia entre la energía disponible pronosticada y la generación efectiva durante una prorrata activa. Vertimiento es el término más usado en la prensa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay una API de vertimiento del Coordinador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La API del Sistema de Información Pública, la que entrega los costos marginales, no incluye una serie de reducciones de generación renovable a diciembre de 2026. Los datos se bajan como XLSX mensuales y ZIP diarios desde la web."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi cálculo de recorte no coincide con el del Coordinador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque el Coordinador compara la generación con el pronóstico del Programa Diario de Operación y no con la potencia disponible que informa la central, y solo cuenta los minutos con prorrata activa. Su procedimiento advierte que el resultado puede diferir del que estima la propia central."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los totales de vertimiento incluyen hidroeléctricas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desde junio de 2024 los archivos traen también hidroeléctricas de pasada y de embalse, y desde 2025 el total del resumen las suma. Si comparas con una cifra de prensa, revisa si es solo eólica y solar."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style id="blog-v5">@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Poppins Fallback';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:112.16%;ascent-override:93.62%;descent-override:31.21%;line-gap-override:8.92%}:root{--bg:#0A0E1A;--bg-2:#0E1424;--bg-3:#131B2E;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--ink:#F1F5F9;--ink-2:#CBD5E1;--ink-3:#94A3B8;--ink-4:#7C8799;--pu:#9B61A4;--pu-l:#B37BBF;--pu-d:#6A3B7E;--gr:#04C7AA;--gr-l:#26E0C0;--grad:linear-gradient(120deg,#C48BD0 0%,#9B61A4 45%,#04C7AA 100%);--grad-cta:linear-gradient(135deg,#9B61A4 0%,#B37BBF 100%);--r:24px;--r-s:14px;--wrap:1240px;--pad:clamp(20px,4vw,40px);--ease:cubic-bezier(.22,.8,.2,1);--font:'Poppins','Poppins Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink-3);font:400 1rem/1.65 var(--font);font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:-.022em;margin:0;line-height:1.12}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}button{font:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}main,footer{position:relative;z-index:1}.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding-inline:var(--pad)}.grad,.gradient-text,.jdi-gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}.btn5{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;letter-spacing:-.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}.btn5--primary{background:var(--grad-cta);color:#fff;box-shadow:0 10px 34px -10px rgba(155,97,164,.75),inset 0 1px 0 rgba(255,255,255,.22)}.btn5--primary:hover{transform:translateY(-2px);box-shadow:0 16px 44px -10px rgba(155,97,164,.9),inset 0 1px 0 rgba(255,255,255,.25)}.btn5--ghost{border-color:var(--line-2);color:var(--ink);background:rgba(255,255,255,.03)}.btn5--ghost:hover{border-color:rgba(4,199,170,.55);color:#fff;background:rgba(4,199,170,.06)}.btn5 .arr{transition:transform .25s var(--ease)}.btn5:hover .arr{transform:translateX(3px)}.lnk{display:inline-flex;align-items:center;gap:.4rem;color:var(--gr-l);font-weight:600;font-size:.95rem}.lnk .arr{transition:transform .25s var(--ease)}.lnk:hover .arr{transform:translateX(4px)}.site-header{position:fixed;inset:14px 0 auto;z-index:50;padding-inline:var(--pad);pointer-events:none}.main-nav{pointer-events:auto;max-width:var(--wrap);margin:0 auto}.nav-container{display:flex;align-items:center;gap:1.5rem;height:58px;padding:0 10px 0 22px;border-radius:999px;background:rgba(13,18,32,.62);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);transition:background-color .3s,box-shadow .3s,border-color .3s}.site-header.scrolled .nav-container{background:rgba(10,14,26,.86);box-shadow:0 18px 50px -24px rgba(0,0,0,.8);border-color:var(--line-2)}.nav-brand img{height:22px;width:auto}.nav-menu{display:flex;align-items:center;gap:1.25rem;margin-left:auto}.nav-list{display:flex;gap:.25rem}.nav-link{display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;transition:color .2s,background-color .2s}.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.06)}.nav-menu .btn5{min-height:44px;padding:0 1.2rem;font-size:.9rem}.language-selector{position:relative;height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:.78rem;font-weight:600;cursor:pointer}.language-selector:hover{color:#fff;border-color:rgba(255,255,255,.3)}.language-tooltip{position:absolute;top:calc(100% + 8px);right:0;white-space:nowrap;font-size:.72rem;font-weight:500;background:var(--bg-3);border:1px solid var(--line);padding:4px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}.language-selector:hover .language-tooltip{opacity:1}.nav-cta-mobile,.nav-toggle{display:none}.sec{position:relative;padding:clamp(72px,8vw,120px) 0}.sec--tight{padding-top:0}.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}.sec-head--stack{grid-template-columns:1fr;max-width:52rem}.kicker{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gr-l);margin-bottom:1.1rem}.kicker b{font-weight:600;color:var(--ink-4)}.kicker::after{content:"";width:40px;height:1px;background:linear-gradient(90deg,rgba(4,199,170,.7),transparent)}.sec-title{font-size:clamp(1.7rem,2.5vw,2.55rem);letter-spacing:-.026em;line-height:1.12;text-wrap:balance}.sec-sub{font-size:1.02rem;color:var(--ink-3);max-width:34rem}.card5{position:relative;border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s var(--ease)}.card5::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.16),transparent 60%)}.card5:hover{border-color:rgba(196,139,208,.32)}.magnetic{transition:translate .35s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}.card5:hover::before{opacity:1}.lp-form,.form-success{background:rgba(10,14,26,.55);border:1px solid var(--line-2);border-radius:var(--r);padding:clamp(22px,3vw,34px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-group{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;position:relative}.form-group label{font-size:.82rem;font-weight:600;color:var(--ink-2)}.form-input{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);color:var(--ink);font:400 .95rem/1.4 var(--font);transition:border-color .2s,background-color .2s,box-shadow .2s}.form-input::placeholder{color:#6E7A8E}.form-input:hover{border-color:rgba(255,255,255,.22)}.form-input:focus{outline:none;border-color:var(--gr);background:rgba(4,199,170,.05);box-shadow:0 0 0 4px rgba(4,199,170,.12)}textarea.form-input{min-height:132px;resize:vertical}.form-group.error .form-input{border-color:#EF4444}.form-error{font-size:.78rem;color:#FCA5A5}.lp-form .btn5{width:100%;margin-top:4px}.form-note{margin-top:.85rem;font-size:.8rem;color:var(--ink-4);text-align:center}.form-success{display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;outline:none}.form-success[hidden]{display:none}.form-success h3{font-size:1.3rem}.form-success p{color:var(--ink-2);margin-bottom:.6rem}.form-success-mark{width:48px;height:48px;border-radius:50%;background:var(--grad);position:relative}.form-success-mark::after{content:"";position:absolute;left:17px;top:12px;width:11px;height:20px;border:solid #0A0E1A;border-width:0 3px 3px 0;transform:rotate(45deg)}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:90;padding:12px 18px;border-radius:12px;font-size:.9rem;color:#fff;background:#7F1D1D;border:1px solid #EF4444;box-shadow:0 20px 50px -20px #000}.toast.success{background:#064E3B;border-color:var(--gr)}.site-footer{margin-top:clamp(48px,6vw,96px);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-top{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:72px var(--pad) 48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:48px}.footer-brand img{height:24px;width:auto;margin-bottom:1.2rem}.footer-brand p{font-size:.92rem;max-width:22rem}.footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.footer-cols h3{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pu-l);margin-bottom:1rem}.footer-cols li{margin-bottom:.55rem;font-size:.9rem}.footer-cols a{color:var(--ink-2);transition:color .2s}.footer-cols a:hover{color:#fff}.footer-bottom{max-width:calc(var(--wrap) + 2 * var(--pad));margin:0 auto;padding:22px var(--pad) 36px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--ink-4)}.gcal-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(5,8,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.gcal-modal--open{opacity:1;visibility:visible}.gcal-modal__content{position:relative;width:min(960px,100%);height:min(760px,88vh);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 40px 120px -30px #000}.gcal-modal__iframe{width:100%;height:100%;border:0}.gcal-modal__close{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:#0A0E1A;color:#fff;font-size:1.4rem;cursor:pointer}.scroll-progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;pointer-events:none}.scroll-progress>i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad)}@supports (animation-timeline:scroll()){.scroll-progress>i{animation:prog linear both;animation-timeline:scroll(root)}@keyframes prog{to{transform:scaleX(1)}}}@media (prefers-reduced-motion:no-preference){.rv-espera{opacity:0}.rv-in{animation:rv-in .9s var(--ease) var(--rd,0s) both}.rv-in.rv-t,.sec-title.rv-in{animation:rv-t 1.15s var(--ease) var(--rd,0s) both}@keyframes rv-in{from{opacity:0;translate:0 28px}}@keyframes rv-t{from{opacity:0;filter:blur(14px);translate:0 .22em}}}@media (max-width:1100px){.footer-top{grid-template-columns:1fr}}@media (max-width:960px){.nav-menu{position:fixed;inset:92px var(--pad) auto;flex-direction:column;align-items:stretch;gap:10px;padding:16px;border-radius:22px;background:rgba(10,14,26,.97);border:1px solid var(--line-2);box-shadow:0 30px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}.nav-menu.active{opacity:1;visibility:visible;transform:none}.nav-list{flex-direction:column}.nav-link{padding:.85rem 1rem;font-size:1rem}.nav-cta-mobile{display:inline-flex;margin-left:auto;min-height:42px;min-width:5.8rem;padding:0 1rem;font-size:.85rem}.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:transparent;cursor:pointer;padding:0 12px}.hamburger-line{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}.nav-toggle.active .hamburger-line:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav-toggle.active .hamburger-line:nth-child(2){opacity:0}.nav-toggle.active .hamburger-line:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav-container{gap:.75rem;padding:0 8px 0 18px}.sec-head{grid-template-columns:1fr}.footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.site-header{inset:10px 0 auto}.nav-brand img{height:19px}.form-row{grid-template-columns:1fr;gap:0}.footer-brand img{height:20px}.footer-cols{grid-template-columns:1fr 1fr}}.sec-claro{--ink:#0B0B14;--ink-2:#3F4354;--ink-3:#4B5163;--ink-4:#5C6270;--line:rgba(11,11,20,.08);--line-2:rgba(11,11,20,.14);--gr-l:#04705F;--pu-l:#7B4A86;--grad:linear-gradient(110deg,#6D28D9 0%,#9B61A4 42%,#0891B2 78%,#04C7AA 100%);background:#F6F5F1;color:var(--ink-3);border-radius:clamp(24px,3vw,44px);isolation:isolate}.sec-claro .kicker::after{background:linear-gradient(90deg,rgba(5,128,111,.6),transparent)}.sec-claro .card5{background:#fff;border-color:rgba(11,11,20,.07);box-shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px -12px rgba(15,23,42,.1)}.sec-claro .card5::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(155,97,164,.08),transparent 60%)}.sec-claro .card5:hover{border-color:rgba(155,97,164,.28)}.sec-claro .btn5--ghost{color:var(--ink);background:#fff}.sec-claro .btn5--ghost:hover{color:var(--ink);border-color:var(--ink);background:#fff}.sec-claro .form-input{background:#fff}.sec-claro .form-input:hover{border-color:rgba(11,11,20,.28)}.nav-brand a{display:grid}.nav-brand img{grid-area:1 / 1;transition:opacity .35s}.nav-brand .logo-oscuro{opacity:0}.site-header.sobre-claro .nav-brand .logo-claro{opacity:0}.site-header.sobre-claro .nav-brand .logo-oscuro{opacity:1}.site-header.sobre-claro .nav-container{background:rgba(255,255,255,.7);border-color:rgba(11,11,20,.08);box-shadow:0 10px 30px -18px rgba(11,11,20,.25)}.site-header.sobre-claro .nav-link{color:#3F4354}.site-header.sobre-claro .nav-link:hover,.site-header.sobre-claro .nav-link.active{color:#0B0B14;background:rgba(11,11,20,.06)}.site-header.sobre-claro .language-selector{color:#3F4354;border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .nav-toggle{border-color:rgba(11,11,20,.18)}.site-header.sobre-claro .hamburger-line{background:#0B0B14}.site-header .nav-container,.site-header .nav-link,.site-header .language-selector{transition:background-color .35s,border-color .35s,color .35s,box-shadow .35s}@media (max-width:960px){.site-header.sobre-claro .nav-menu{background:rgba(255,255,255,.97);border-color:rgba(11,11,20,.1)}}.vid5{margin:0}.vid5-marco{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);background:#0B1020;aspect-ratio:16 / 9;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -40px rgba(155,97,164,.45)}.vid5-v{display:block;width:100%;height:100%;object-fit:cover}.vid5-son{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(10,14,26,.72);color:#fff;font:600 .78rem var(--font);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s}.vid5-son:hover{border-color:rgba(4,199,170,.7)}.vid5-son::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z'/%3E%3C/svg%3E") center / contain no-repeat}.vid5 figcaption{margin-top:14px;font-size:.9rem;color:var(--ink-3)}.vid5 details{margin-top:8px;font-size:.88rem;color:var(--ink-3)}.vid5 summary{cursor:pointer;color:var(--gr-l);font-weight:600}.vid5 details ol{margin:10px 0 0 1.2rem;list-style:decimal;display:grid;gap:4px}.bp-hero{position:relative;isolation:isolate;padding:clamp(132px,17vh,176px) 0 clamp(36px,4vw,56px);overflow:hidden}.bp-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.bp-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 65% 70% at 30% 20%,#000 25%,transparent 75%)}.bp-bg::after{content:"";position:absolute;width:1100px;height:680px;left:0;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%),radial-gradient(closest-side at 72% 92%,rgba(4,199,170,.1),transparent 70%);filter:blur(10px)}.bp-crumbs{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-4);margin-bottom:1.5rem}.bp-crumbs a{color:var(--ink-3);transition:color .2s}.bp-crumbs a:hover{color:#fff}.bp-kicker{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .85rem;margin-bottom:1.3rem;border-radius:999px;border:1px solid rgba(4,199,170,.35);background:rgba(4,199,170,.07);color:var(--gr-l);font-size:.76rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.bp-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gr);box-shadow:0 0 0 4px rgba(4,199,170,.16)}.bp-title{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.1;letter-spacing:-.026em;max-width:24ch}.bp-dek{margin-top:1.4rem;max-width:46rem;font-size:clamp(1.06rem,1.35vw,1.24rem);line-height:1.6;color:var(--ink-2)}.bp-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}.bp-meta li{padding:.38rem .85rem;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.8rem;color:var(--ink-3)}.bp-meta li:first-child{color:var(--ink-2)}.bp-hero .wrap>*{animation:bp-up .8s var(--ease) both}.bp-hero .wrap>:nth-child(2){animation-delay:.05s}.bp-hero .wrap>:nth-child(3){animation-delay:.1s}.bp-hero .wrap>:nth-child(4){animation-delay:.16s}.bp-hero .wrap>:nth-child(5){animation-delay:.22s}@keyframes bp-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.bp-cover{margin:0 auto}.bp-cover-in{display:block;position:relative;border-radius:var(--r);padding:1px;background:linear-gradient(140deg,rgba(196,139,208,.55),rgba(255,255,255,.07) 42%,rgba(4,199,170,.42));box-shadow:0 50px 120px -50px rgba(155,97,164,.6),0 24px 60px -34px rgba(0,0,0,.9)}.bp-cover-in img{width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;border-radius:calc(var(--r) - 1px);background:#0E1424}.bp-zone{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,44rem) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);margin-top:clamp(52px,6vw,92px)}.bp-toc{grid-column:1;position:sticky;top:112px;align-self:start;max-width:250px}.bp-toc-t,.bp-label{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);margin-bottom:.9rem}.bp-toc ol,.bp-toc-m ol{counter-reset:toc;display:grid;gap:2px;border-left:1px solid var(--line)}.bp-toc a,.bp-toc-m a{counter-increment:toc;display:grid;grid-template-columns:1.7rem 1fr;padding:.5rem .8rem .5rem .95rem;margin-left:-1px;border-left:2px solid transparent;font-size:.84rem;line-height:1.42;color:var(--ink-3);transition:color .2s,border-color .2s,background-color .2s}.bp-toc a::before,.bp-toc-m a::before{content:counter(toc,decimal-leading-zero);font-size:.72rem;font-weight:600;color:var(--ink-4);padding-top:.12rem}.bp-toc a:hover{color:var(--ink);background:rgba(255,255,255,.025)}.bp-toc a.active{color:#fff;border-left-color:var(--gr)}.bp-toc a.active::before{color:var(--gr-l)}.bp-body{grid-column:2;min-width:0}.bp-toc-m{display:none}.bp-lead p{font-size:clamp(1.12rem,1.3vw,1.24rem);line-height:1.72;color:var(--ink)}.bp-lead p + p{margin-top:1.15rem}.bp-lead strong{color:#fff;font-weight:600}.bp-resumen{margin-top:2.4rem;padding:26px 28px 24px}.bp-resumen .bp-label{color:var(--gr-l)}.bp-resumen ul{display:grid;gap:.8rem}.bp-resumen li{position:relative;padding-left:2rem;font-size:.98rem;line-height:1.6;color:var(--ink-2)}.bp-resumen li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border-radius:50%;background:rgba(4,199,170,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2326E0C0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}.bp-sec{margin-top:clamp(2.8rem,4vw,3.6rem);scroll-margin-top:110px}.bp-sec h2{position:relative;padding-top:1.25rem;margin-bottom:1.2rem;font-size:clamp(1.4rem,2vw,1.8rem);line-height:1.16;letter-spacing:-.025em}.bp-sec h2::before{content:"";position:absolute;left:0;top:0;width:44px;height:3px;border-radius:2px;background:var(--grad)}.bp-sec p{margin:0 0 1.25rem;font-size:1.07rem;line-height:1.86;color:var(--ink-2)}.bp-sec strong{color:#fff;font-weight:600}.bp-sec em,.bp-lead em{color:var(--ink)}.bp-sec a,.bp-lead a,.bp-faq a{color:var(--gr-l);text-decoration:underline;text-decoration-color:rgba(38,224,192,.4);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s,color .2s}.bp-sec a:hover,.bp-lead a:hover{color:#fff;text-decoration-color:var(--gr-l)}.bp-sec ul,.bp-sec ol{display:grid;gap:.75rem;margin:0 0 1.5rem}.bp-sec li{position:relative;font-size:1.05rem;line-height:1.78;color:var(--ink-2)}.bp-sec ul li{padding-left:1.7rem}.bp-sec ul li::before{content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--grad)}.bp-sec ol{counter-reset:paso}.bp-sec ol li{counter-increment:paso;padding-left:2.6rem}.bp-sec ol li::before{content:counter(paso);position:absolute;left:0;top:.18em;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#0A0E1A;background:var(--grad)}.bp-sec code,.bp-lead code{font-family:var(--mono);font-size:.86em;padding:.14em .45em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--gr-l);word-break:break-word}.bp-sec table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.95rem}.bp-sec th,.bp-sec td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}.bp-sec th{color:var(--ink);font-weight:600}.bp-quote{position:relative;margin:clamp(2.6rem,4vw,3.4rem) 0;padding:1.8rem 0 1.8rem 2.2rem}.bp-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--grad)}.bp-quote p{font-size:clamp(1.3rem,2vw,1.66rem);font-weight:600;line-height:1.42;letter-spacing:-.015em;color:#fff}.bp-faq{margin-top:clamp(3.4rem,5vw,4.4rem)}.bp-faq h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:1.4rem}.bp-faq details{margin-bottom:10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.022);transition:border-color .3s,background-color .3s}.bp-faq details:hover{border-color:var(--line-2)}.bp-faq details[open]{border-color:rgba(196,139,208,.32);background:rgba(155,97,164,.06)}.bp-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:18px 22px;font-size:1.02rem;font-weight:600;color:var(--ink);line-height:1.4}.bp-faq summary::-webkit-details-marker{display:none}.bp-faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3.5v9M3.5 8h9' fill='none' stroke='%23CBD5E1' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .3s var(--ease),border-color .3s}.bp-faq details[open] summary::after{transform:rotate(45deg);border-color:var(--gr)}.bp-faq details p{padding:0 22px 20px;font-size:.99rem;line-height:1.75;color:var(--ink-2)}.bp-autor{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-top:2.6rem;padding:24px 26px}.bp-autor .mk{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--grad-cta);box-shadow:0 14px 34px -14px rgba(155,97,164,.8)}.bp-autor .bp-label{margin-bottom:.2rem}.bp-autor strong{display:block;font-size:1.08rem;color:#fff;margin-bottom:.25rem}.bp-autor p{font-size:.9rem;line-height:1.55}.bp-more{margin-top:clamp(80px,9vw,124px)}.bp-more>h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em;margin-bottom:1.6rem}.bp-serv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-serv a{display:flex;flex-direction:column;gap:.45rem;min-height:176px;padding:24px 26px}.bp-serv strong{font-size:1.12rem;font-weight:600;letter-spacing:-.015em;color:var(--ink)}.bp-serv span{font-size:.92rem;line-height:1.55;color:var(--ink-3)}.bp-serv i{margin-top:auto;font-style:normal;color:var(--gr-l);font-size:1.1rem;transition:transform .25s var(--ease)}.bp-serv a:hover i{transform:translateX(4px)}.bp-rel,.bi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bp-relc,.bi-card{display:flex;flex-direction:column}.bp-relc .media,.bi-card .media,.bi-feat-in .media{display:block;aspect-ratio:16 / 9;overflow:hidden;background:var(--bg-3);border-bottom:1px solid var(--line)}.bp-relc img,.bi-card img,.bi-feat-in img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}.bp-relc:hover img,.bi-card:hover img,.bi-feat-in:hover img{transform:scale(1.045)}.bp-relc .body,.bi-card .body{display:flex;flex-direction:column;gap:.5rem;flex:1;padding:20px 22px 24px}.bk{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pu-l)}.bp-relc .t,.bi-card .t{font-size:1.08rem;font-weight:600;line-height:1.3;letter-spacing:-.015em;color:var(--ink)}.bp-cta-in{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:32px;border:1px solid var(--line-2);background:linear-gradient(160deg,rgba(155,97,164,.2),rgba(19,27,46,.72) 42%,rgba(4,199,170,.09))}.bp-cta-in::before{content:"";position:absolute;width:640px;height:640px;right:-240px;top:-300px;background:radial-gradient(closest-side,rgba(155,97,164,.34),transparent 70%);pointer-events:none}.bp-cta-in>*{position:relative}.bp-cta-in h2{font-size:clamp(1.7rem,2.6vw,2.4rem);letter-spacing:-.026em;line-height:1.05;margin-bottom:1rem}.bp-cta-in p:not(.kicker){color:var(--ink-2);font-size:1.04rem;max-width:36rem}.bp-cta-acc{display:flex;flex-direction:column;align-items:stretch;gap:12px}.bp-cta-acc .lnk{justify-content:center;margin-top:4px}.bi-hero{padding-bottom:clamp(28px,4vw,48px)}.bi-title{font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.026em}.bi-lead{margin-top:1.5rem;max-width:40rem;font-size:clamp(1.06rem,1.35vw,1.2rem);line-height:1.6;color:var(--ink-2)}.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:bp-up .8s var(--ease) both}.bi-hero .bi-title{animation-delay:.06s}.bi-hero .bi-lead{animation-delay:.14s}.bi-feat-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border-radius:28px}.bi-feat-in .media{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}.bi-feat-in .body{display:flex;flex-direction:column;gap:.7rem;justify-content:center;padding:clamp(26px,3.4vw,48px)}.bi-tag{align-self:flex-start;padding:.3rem .75rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--grad-cta)}.bi-feat-in .t{font-size:clamp(1.4rem,2.1vw,1.9rem);font-weight:600;line-height:1.06;letter-spacing:-.026em;color:var(--ink)}.bi-feat-in .d,.bi-card .d{font-size:.95rem;line-height:1.6;color:var(--ink-3)}.bi-feat-in .mt,.bi-card .mt{font-size:.78rem;color:var(--ink-4)}.bi-card .mt{margin-top:auto;padding-top:.4rem}.bi-feat-in .lnk{margin-top:.6rem}.bi-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;margin:clamp(64px,8vw,108px) 0 28px}.bi-bar h2{font-size:clamp(1.5rem,2.3vw,2.1rem);letter-spacing:-.026em}.bi-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;border:0}.bi-topics input{position:absolute;width:1px;height:1px;opacity:0}.bi-topics label{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;cursor:pointer;border:1px solid var(--line-2);background:rgba(255,255,255,.025);color:var(--ink-2);font-size:.86rem;font-weight:500;transition:background-color .25s,border-color .25s,color .25s}.bi-topics label span{font-size:.74rem;color:var(--ink-4)}.bi-topics label:hover{border-color:rgba(255,255,255,.3);color:#fff}.bi-topics input:checked + label{background:var(--grad-cta);border-color:transparent;color:#fff;box-shadow:0 10px 30px -12px rgba(155,97,164,.8)}.bi-topics input:checked + label span{color:rgba(255,255,255,.8)}.bi-topics input:focus-visible + label{outline:2px solid var(--gr);outline-offset:3px}.bi-card--wide{grid-column:span 2;flex-direction:row}.bi-card--wide .media{flex:0 0 54%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}.bi-card--wide .body{justify-content:center;padding:28px 30px}.bi-card--wide .t{font-size:1.4rem}main:has(#t-ia:checked) .bi-card:not([data-tema="ia"]),main:has(#t-datos:checked) .bi-card:not([data-tema="datos"]),main:has(#t-automatizacion:checked) .bi-card:not([data-tema="automatizacion"]){display:none}main:has(#t-datos:checked) .bi-feat,main:has(#t-automatizacion:checked) .bi-feat{display:none}main:has(#t-todos:not(:checked)) .bi-card--wide{grid-column:auto;flex-direction:column}main:has(#t-todos:not(:checked)) .bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}main:has(#t-todos:not(:checked)) .bi-card--wide .body{padding:20px 22px 24px;justify-content:flex-start}main:has(#t-todos:not(:checked)) .bi-card--wide .t{font-size:1.08rem}@media (max-width:1080px){.bp-zone{grid-template-columns:minmax(0,1fr);max-width:calc(44rem + 2 * var(--pad))}.bp-toc{display:none}.bp-body{grid-column:1}.bp-toc-m{display:block;margin-bottom:2rem;border:1px solid var(--line-2);border-radius:18px;background:rgba(255,255,255,.025)}.bp-toc-m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:.86rem;font-weight:600;color:var(--ink)}.bp-toc-m summary::-webkit-details-marker{display:none}.bp-toc-m summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg) translateY(-3px);transition:transform .25s}.bp-toc-m[open] summary::after{transform:rotate(225deg) translateY(-1px)}.bp-toc-m ol{margin:0 18px 16px}}@media (max-width:960px){.bp-serv{grid-template-columns:1fr}.bp-serv a{min-height:0}.bp-rel,.bi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-feat-in{grid-template-columns:1fr}.bi-feat-in .media{aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bp-cta-in{grid-template-columns:1fr}}@media (max-width:640px){.bp-hero{padding-top:112px}.bp-title{font-size:clamp(1.7rem,7.4vw,2.2rem);letter-spacing:-.026em}.bp-cover-in img{aspect-ratio:16 / 9}.bp-meta li{font-size:.74rem}.bp-sec p,.bp-sec li{font-size:1.02rem}.bp-autor{grid-template-columns:auto 1fr}.bp-autor .lnk{grid-column:1 / -1}.bp-rel,.bi-grid{grid-template-columns:1fr}.bi-card--wide{grid-column:auto;flex-direction:column}.bi-card--wide .media{flex:none;aspect-ratio:16 / 9;border-right:0;border-bottom:1px solid var(--line)}.bi-card--wide .body{padding:20px 22px 24px}.bi-card--wide .t{font-size:1.08rem}.bp-resumen{padding:22px 20px}.bp-faq summary{padding:16px 18px}.bp-faq details p{padding:0 18px 18px}}@media (prefers-reduced-motion:reduce){.bp-hero .wrap>*,.bi-hero .kicker,.bi-hero .bi-title,.bi-hero .bi-lead{animation:none}}.bp-fig{margin:1.6rem 0}.bp-fig img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line-2);background:#EEF2F6;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}.bp-fig figcaption{margin-top:.6rem;font-size:.84rem;color:var(--ink-4)}.bp-sec pre{margin:0 0 1.5rem;padding:18px 20px;border-radius:14px;border:1px solid var(--line-2);background:#0B1020;overflow-x:auto;font:400 .84rem/1.65 var(--mono);color:#E2E8F0;tab-size:4}.bp-sec pre code{font:inherit;color:inherit;background:none;padding:0;border:0}.bp-sec:not(pre)>code{font:400 .88em var(--mono);padding:.1em .4em;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}.bp-sec .bp-tabla{overflow-x:auto;margin:0 0 1.5rem}.bp-sec .bp-tabla table{margin:0}</style>
+  <style id="v4-base">@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.22s}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}:focus-visible{outline:2px solid #04C7AA;outline-offset:3px;border-radius:4px}::selection{background:rgba(155,97,164,.45);color:#fff}@keyframes v4-reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:none}}@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:641px){.v4-reveal{animation:v4-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important}}</style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N67BW2PN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip" href="#main-content">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
+    <header class="site-header" role="banner">
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+          <div class="nav-brand"><a href="/" aria-label="Just Dev It - Inicio"><img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Logo Just Dev It" width="140" height="50" /></a></div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list" role="list"><li><a href="/#servicios" class="nav-link">Servicios</a></li><li><a href="/servicios/capa-de-contexto-ia/" class="nav-link">Context Core</a></li><li><a href="/#portafolio" class="nav-link">Proyectos</a></li><li><a href="/blog/" class="nav-link active">Blog</a></li><li><a href="/#nosotros" class="nav-link">Nosotros</a></li></ul>
+            <a href="/#contacto" class="btn5 btn5--primary">Cotizar proyecto</a>
+          </div>
+          <a href="/#contacto" class="btn5 btn5--primary nav-cta-mobile">Cotizar</a>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="bp">
+        <header class="bp-hero">
+          <div class="bp-bg" aria-hidden="true"></div>
+          <div class="wrap">
+            <nav class="bp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+            <span class="bp-kicker">Energía · Datos</span>
+            <h1 class="bp-title">Datos de vertimiento solar y eólico en Chile: dónde los publica el Coordinador y cómo armar la serie por central</h1>
+            <p class="bp-dek">Qué es un recorte para el Coordinador, por qué ocurre, qué archivos publica desde 2022 y cómo leerlos por central, por zona y junto al costo marginal.</p>
+            <ul class="bp-meta" role="list"><li><time datetime="2026-12-11">11 dic 2026</time></li><li>11 min de lectura</li><li>Just Dev It</li></ul>
+          </div>
+        </header>
+        <figure class="wrap bp-cover"><span class="bp-cover-in"><img src="/assets/images/blog/energia.svg" alt="Ilustración del artículo: Energía · Datos" width="1200" height="675" fetchpriority="high" /></span></figure>
+        <div class="wrap bp-zone">
+          <aside class="bp-toc" aria-label="Secciones del artículo">
+            <p class="bp-toc-t">En este artículo</p>
+            <ol><li><a href="#sec-1">Qué es un recorte según el Coordinador</a></li><li><a href="#sec-2">Por qué ocurre: costo marginal cero, mínimos técnicos y congestión</a></li><li><a href="#sec-3">Qué publica el Coordinador y desde cuándo</a></li><li><a href="#sec-4">Qué trae cada archivo mensual</a></li><li><a href="#sec-5">Cómo armar la serie por central con Python</a></li><li><a href="#sec-6">Cómo llevar la serie a zonas</a></li><li><a href="#sec-7">Cómo leerla junto con el costo marginal</a></li><li><a href="#sec-8">Cómo cuadrar con las cifras de prensa e informes</a></li><li><a href="#sec-9">Del script a un dato confiable cada mes</a></li></ol>
+          </aside>
+          <div class="bp-body">
+            <details class="bp-toc-m"><summary>En este artículo</summary><ol><li><a href="#sec-1">Qué es un recorte según el Coordinador</a></li><li><a href="#sec-2">Por qué ocurre: costo marginal cero, mínimos técnicos y congestión</a></li><li><a href="#sec-3">Qué publica el Coordinador y desde cuándo</a></li><li><a href="#sec-4">Qué trae cada archivo mensual</a></li><li><a href="#sec-5">Cómo armar la serie por central con Python</a></li><li><a href="#sec-6">Cómo llevar la serie a zonas</a></li><li><a href="#sec-7">Cómo leerla junto con el costo marginal</a></li><li><a href="#sec-8">Cómo cuadrar con las cifras de prensa e informes</a></li><li><a href="#sec-9">Del script a un dato confiable cada mes</a></li></ol></details>
+            <div class="bp-lead">
+              <p>El vertimiento, que el Coordinador Eléctrico Nacional llama reducción o recorte, es la energía solar y eólica que una central podía generar y no generó porque el Coordinador le instruyó bajar. Según sus propios archivos, pasó de 1.471 GWh en 2022 a 6.044 GWh en 2025. Los totales salen en la prensa; el dato por central y por hora está en planillas mensuales que no traen un diccionario de sus hojas.</p><p>Esta guía muestra qué publica el Coordinador, qué trae cada hoja, cómo armar con Python una serie que cuadre con sus resúmenes y cómo leerla junto con el costo marginal. Revisamos las fuentes el 11 de diciembre de 2026.</p>
+            </div>
+            <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul><li>El Coordinador define el recorte como la diferencia entre la energía disponible, según el pronóstico del Programa Diario de Operación, y la generación efectiva mientras hay una prorrata activa.</li><li>Los datos están en la sección Reducciones de Generación Renovable de coordinador.cl: un XLSX por mes desde enero de 2022 y un ZIP diario con cada cálculo de prorrata desde mayo de 2024.</li><li>La API del Sistema de Información Pública no trae una serie de vertimiento; sí trae el costo marginal para cruzarla.</li><li>Según esos archivos, el recorte eólico y solar pasó de 1.471 GWh en 2022 a 6.044 GWh en 2025.</li><li>Al leer las planillas hay que controlar contra el resumen de cada archivo: hay encabezados con el mes equivocado, centrales repetidas y nombres que cambian de mayúsculas.</li><li>Para llevar la serie a zonas sirven los nombres de prorrata de los ZIP diarios y la región de Infotécnica, con una tabla de alias para los nombres que no calzan.</li></ul></aside>
+          <section id="sec-1" class="bp-sec">
+            <h2>Qué es un recorte según el Coordinador</h2>
+            <p>Para el Coordinador, un recorte es la diferencia entre la energía disponible de una central y su generación efectiva mientras está activa una prorrata de generación. Así lo define su <a href="https://www.coordinador.cl/wp-content/uploads/2026/11/Procedimiento_Recortes_ERV.pdf" target="_blank" rel="noopener">procedimiento para el cálculo de recortes</a>, versión 2026. Una prorrata es una consigna para que un grupo de centrales baje su generación en proporción a su potencia máxima.</p><p>Del método salen detalles que cambian cómo se lee el dato:</p><ul><li><strong>La referencia es un pronóstico,</strong> el del Programa Diario de Operación, y no la potencia disponible que informa la central, que según el documento ha sobrestimado la disponibilidad en más de 20%. Por eso el recorte del Coordinador puede diferir del que calcule el dueño.</li><li><strong>Solo cuenta con prorrata activa.</strong> Fuera de esos minutos el recorte es cero.</li><li><strong>Se calcula minuto a minuto</strong> con la medición validada del sistema de tiempo real, y después se integra a energía.</li></ul><p>El documento no dice desde cuándo rige, así que no supongas que los archivos de 2022 a 2025 se calcularon igual.</p>
+          </section>
+          <section id="sec-2" class="bp-sec">
+            <h2>Por qué ocurre: costo marginal cero, mínimos técnicos y congestión</h2>
+            <p>El vertimiento ocurre cuando hay más generación de costo cero disponible que la que el sistema puede absorber, en todo el país o en una zona. La <a href="https://www.coordinador.cl/wp-content/uploads/2026/03/Guia-Tecnica_Calculo_Ajustes_igualCV-2_VF.pdf" target="_blank" rel="noopener">guía técnica del cálculo de prorratas</a> (marzo de 2026) describe cuándo se activa una prorrata:</p><ul><li><strong>Excedente en todo el sistema.</strong> Cuando todas las unidades convencionales ya están en su mínimo técnico y la solar sigue subiendo, el costo marginal llega a cero y parte una prorrata generalizada de costo cero: las centrales de costo variable cero bajan a prorrata de su potencia máxima.</li><li><strong>Congestión de transmisión.</strong> Si la red de transmisión no da abasto en una zona, la prorrata es local y bajan solo las centrales de esa zona.</li></ul><p>Los mínimos técnicos pesan porque fijan cuánto puede bajar el parque convencional antes de recortar energía de costo cero. La guía cuenta también los servicios complementarios y las congestiones activas entre los insumos del cálculo.</p><p>Al cruzar con precios aparece un registro más. En la rampa solar de la mañana, el Coordinador fija a las plantas solares un tope por encima del recurso disponible para controlar la subida. Según la guía, ese tope normalmente no restringe y el costo marginal no es cero. Figuraba como prorrata generalizada, y la guía anuncia que desde el 1 de abril de 2026 se registrará como Consigna Máxima de Seguridad. Eso explica registros de prorrata con costo marginal mayor que cero.</p>
+          </section>
+          <section id="sec-3" class="bp-sec">
+            <h2>Qué publica el Coordinador y desde cuándo</h2>
+            <p>Todo está en la sección <a href="https://www.coordinador.cl/operacion/documentos/reducciones-de-generacion-renovable/" target="_blank" rel="noopener">Reducciones de Generación Renovable</a> de coordinador.cl. A diciembre de 2026 trae esto:</p><div class="bp-tabla"><table><thead><tr><th>Publicación</th><th>Formato</th><th>Período</th><th>Para qué sirve</th></tr></thead><tbody><tr><td>Reducciones ERV, una página por año</td><td>Un XLSX por mes</td><td>Enero de 2022 a noviembre de 2026</td><td>Serie por central, por día y por hora</td></tr><tr><td><a href="https://www.coordinador.cl/operacion/documentos/reducciones-de-generacion-renovable/respaldo-de-calculo-de-ajustes-de-generacion/" target="_blank" rel="noopener">Respaldo de cálculo de ajustes de generación</a></td><td>Un ZIP por día</td><td>Desde el 23 de mayo de 2024</td><td>Cada cálculo de prorrata, con su zona y los datos de cada central</td></tr><tr><td>Procedimiento interno y guía técnica</td><td>PDF</td><td>Documentos de 2023 a 2026</td><td>El método</td></tr></tbody></table></div><p>Sobre los mensuales, conviene saber esto antes de bajarlos. Desde junio de 2024 incluyen hidroeléctricas de pasada y de embalse, y desde 2025 el total del resumen las suma. Algunos meses tienen más de una versión, como junio, septiembre y octubre de 2024, que tienen una v2, y la anterior sigue publicada: usa la última. Y el nombre del archivo cambia entre años, así que copia los enlaces de la página.</p><p>La API del Sistema de Información Pública no trae una serie de vertimiento, como contamos en la <a href="/blog/api-coordinador-electrico-nacional-python/">guía de la API del Coordinador con Python</a>, pero sí entrega el costo marginal.</p>
+          </section>
+          <section id="sec-4" class="bp-sec">
+            <h2>Qué trae cada archivo mensual</h2>
+            <p>Cada XLSX mensual trae estos tipos de hoja. La energía va en MWh, salvo la tabla de arriba del resumen, que va en GWh:</p><div class="bp-tabla"><table><thead><tr><th>Hoja</th><th>Qué trae</th></tr></thead><tbody><tr><td>Resumen-Mensual</td><td>GWh por tecnología y mes del año, con el peso de cada tecnología en el total reducido, y el detalle diario por central del mes del archivo</td></tr><tr><td>Resumen-DiarioHorario-Eólico y -Solar (más -HP y -HE desde 2024)</td><td>Un bloque por día con cada central y sus horas 1 a 24</td></tr><tr><td>Acumulado-Anual-Eólico y -Solar (más -HP y -HE desde 2024)</td><td>Un bloque por mes con cada central y sus días, desde enero hasta el mes del archivo</td></tr></tbody></table></div><p>El porcentaje del resumen mide el peso de cada tecnología en el total reducido. Para saber qué parte de su generación se perdió necesitas la generación, que no viene en el archivo. Para la serie diaria basta el último archivo de cada año, porque Acumulado-Anual trae todos los meses; para la horaria necesitas los doce. Y las centrales vienen con un nombre corto, PE- para eólicas y PFV- para fotovoltaicas, distinto del de Infotécnica y del de la barra del costo marginal.</p>
+          </section>
+          <section id="sec-5" class="bp-sec">
+            <h2>Cómo armar la serie por central con Python</h2>
+            <p>La función lee las hojas Acumulado-Anual o DiarioHorario y deja una fila por central y día, o por central, día y hora. La probamos el 11 de diciembre de 2026 con los archivos de diciembre de 2022 a 2025 y el de noviembre de 2026: cada mes cuadró con el resumen de su archivo, y en noviembre de 2026 la suma horaria calzó con la diaria en todas las centrales. Resuelve las trampas que encontramos:</p><ul><li><strong>Encabezados con el mes equivocado.</strong> En el archivo de diciembre de 2022, el bloque de mayo trae las fechas de abril. Por eso el día sale de la posición de la columna.</li><li><strong>Centrales repetidas.</strong> En diciembre de 2024 un parque aparece dos veces en el mismo bloque, una de ellas en cero. Si eliminas duplicados te puedes quedar con la fila en cero.</li><li><strong>Nombres que cambian de mayúsculas</strong> entre archivos, como ...SOLAR-2 y ...solar-2. Se agrupan en mayúsculas.</li></ul><pre><code>import calendar
+import re
+from datetime import datetime
+from pathlib import Path
+
+import openpyxl
+import pandas as pd
+
+ANUAL = {"Acumulado-Anual-Eólico": "eolica", "Acumulado-Anual-Solar": "solar"}
+HORARIO = {"Resumen-DiarioHorario-Eólico": "eolica",
+           "Resumen-DiarioHorario-Solar": "solar"}
+
+
+def texto(valor):
+    return re.sub(r"\s+", " ", valor).strip() if isinstance(valor, str) else ""
+
+
+def leer(ruta, hojas=ANUAL):
+    """MWh reducidos por central y día (ANUAL) o por central, día y hora (HORARIO)."""
+    libro = openpyxl.load_workbook(ruta, read_only=True, data_only=True)
+    filas = []
+    for hoja, tecnologia in hojas.items():
+        inicio, columnas = None, []
+        for fila in libro[hoja].iter_rows(values_only=True):
+            celda = fila[1] if len(fila) &gt; 1 else None
+            etiqueta = texto(celda).replace(" ", "")
+            if isinstance(celda, datetime):  # abre el bloque de un mes o de un día
+                inicio, columnas = celda.date(), []
+            elif inicio and etiqueta == "Central/Hora":
+                columnas = [(i, inicio, v) for i, v in enumerate(fila)
+                            if isinstance(v, int) and 1 &lt;= v &lt;= 24]
+            elif inicio and etiqueta.startswith("Central/D"):
+                # El día sale de la posición: hay encabezados con fechas de otro mes.
+                mes = inicio.replace(day=1)
+                primera = next(i for i, v in enumerate(fila) if isinstance(v, datetime))
+                dias = calendar.monthrange(mes.year, mes.month)[1]
+                columnas = [(primera + k, mes.replace(day=k + 1), 0) for k in range(dias)]
+            elif columnas and etiqueta not in ("", "Total"):
+                for i, dia, hora in columnas:
+                    if i &lt; len(fila) and isinstance(fila[i], (int, float)):
+                        filas.append((tecnologia, texto(celda).upper(), dia, hora, float(fila[i])))
+    libro.close()
+    datos = pd.DataFrame(filas, columns=["tecnologia", "central", "fecha", "hora", "mwh"])
+    datos["fecha"] = pd.to_datetime(datos["fecha"])
+    return datos</code></pre><p>Guarda en la carpeta <code>reducciones</code> el último archivo de cada año. El control compara cada mes con la tabla de arriba de Resumen-Mensual:</p><pre><code>def controlar(ruta, datos):
+    """Meses en que la suma por central no calza con Resumen-Mensual (GWh)."""
+    libro = openpyxl.load_workbook(ruta, read_only=True, data_only=True)
+    filas = list(libro["Resumen-Mensual"].iter_rows(max_row=25, values_only=True))
+    libro.close()
+    n = next(i for i, f in enumerate(filas) if any(isinstance(v, datetime) for v in f))
+    meses = {j: pd.Period(v, "M") for j, v in enumerate(filas[n]) if isinstance(v, datetime)}
+    suma = datos.groupby(["tecnologia", datos["fecha"].dt.to_period("M")])["mwh"].sum() / 1000
+    errores = {}
+    for f in filas[n + 1:n + 6]:
+        tecnologia = {"Eólica": "eolica", "Solar": "solar"}.get(texto(f[1]))
+        for j, m in meses.items():
+            if tecnologia and isinstance(f[j], (int, float)):
+                propia = suma.get((tecnologia, m), 0.0)
+                if abs(propia - f[j]) &gt; 0.05:
+                    errores[(tecnologia, str(m))] = (round(f[j], 2), round(propia, 2))
+    return errores
+
+
+partes = []
+for ruta in sorted(Path("reducciones").glob("*.xlsx")):  # el último archivo de cada año
+    datos = leer(ruta)
+    assert not controlar(ruta, datos), (ruta.name, controlar(ruta, datos))
+    partes.append(datos)
+assert len({p["fecha"].dt.year.min() for p in partes}) == len(partes), "un archivo por año"
+
+# Sumar, no eliminar duplicados: hay centrales repetidas dentro de un bloque.
+serie = pd.concat(partes).groupby(["tecnologia", "central", "fecha"], as_index=False)["mwh"].sum()
+anual = serie.groupby([serie["fecha"].dt.year, "tecnologia"])["mwh"].sum() / 1000
+print(anual.unstack().round(1))  # GWh por año</code></pre><p>Con los cinco archivos queda así:</p><div class="bp-tabla"><table><thead><tr><th>Año</th><th>Eólica (GWh)</th><th>Solar (GWh)</th><th>Total (GWh)</th></tr></thead><tbody><tr><td>2022</td><td>641,1</td><td>829,9</td><td>1.471,0</td></tr><tr><td>2023</td><td>804,3</td><td>1.862,7</td><td>2.667,0</td></tr><tr><td>2024</td><td>1.453,0</td><td>4.189,5</td><td>5.642,5</td></tr><tr><td>2025</td><td>1.619,8</td><td>4.424,3</td><td>6.044,1</td></tr><tr><td>2026 (enero a noviembre)</td><td>1.650,4</td><td>3.630,7</td><td>5.281,1</td></tr></tbody></table></div><p>Aparte van los recortes hidroeléctricos: 161,4 GWh en 2025 y 723,1 GWh entre enero y noviembre de 2026.</p>
+          </section>
+          <blockquote class="bp-quote"><p>Para la serie diaria basta el último archivo de cada año, pero antes de usar cada mes, cuádralo contra la tabla de resumen del mismo archivo.</p></blockquote>
+          <section id="sec-6" class="bp-sec">
+            <h2>Cómo llevar la serie a zonas</h2>
+            <p>Para llevar la serie a zonas conviene combinar dos fuentes.</p><p><strong>La zona de la prorrata.</strong> Cada ZIP diario trae un XLSX por cálculo de prorrata, con la hora y la zona en el nombre del archivo. El del 9 de diciembre de 2026 trae 16 cálculos de una prorrata generalizada de costo cero al norte de la subestación Ciruelos, entre las 15:10 y las 18:18, y cuatro de una prorrata local en la subestación Calama 220/110 kV. Cada uno lista las centrales con su mínimo técnico, su potencia máxima, la potencia disponible y la generación instruida. Solo existe desde mayo de 2024.</p><p><strong>La ubicación de la central.</strong> La <a href="https://api-infotecnica.coordinador.cl/" target="_blank" rel="noopener">API de Infotécnica</a> entrega la región y la comuna de cada central en <code>/v1/centrales/</code>; el 11 de diciembre de 2026 respondió sin credenciales con 1.226 centrales. Los nombres no calzan directo: PE-NOMBRE contra PE NOMBRE, a veces con palabras de más. Comparando sin espacios, guiones ni tildes, quedó con región el 85% de la energía reducida de 2026. El resto, con varios parques grandes, necesita una tabla de alias hecha a mano. En lo que calzó, la mayor parte del recorte estaba en Antofagasta y Atacama.</p>
+          </section>
+          <section id="sec-7" class="bp-sec">
+            <h2>Cómo leerla junto con el costo marginal</h2>
+            <p>El costo marginal dice en qué condición ocurrió cada recorte:</p><ul><li><strong>Costo marginal cero en todo el sistema:</strong> excedente general, la prorrata generalizada de costo cero.</li><li><strong>Cerca de cero en la barra de la zona y normal en el centro del país:</strong> lo esperable es una congestión. Confírmala con la zona de la prorrata en los ZIP diarios.</li><li><strong>Cero sin recorte en tus centrales:</strong> lo probable es que la prorrata cayera en otras centrales o que las tuyas no participaran.</li></ul><p>El costo marginal real por barra y hora sale de la API del Sistema de Información Pública, con el script de la <a href="/blog/api-coordinador-electrico-nacional-python/">guía de la API</a>. Esta función suma el recorte horario de un grupo de centrales y le pega el costo marginal de una barra de su zona:</p><pre><code>def cruzar_cmg(horario, cmg):
+    """horario: leer(ruta, HORARIO) filtrado a tus centrales.
+    cmg: filas de /costo-marginal-real/v4/findByDate de una barra de su zona."""
+    reduccion = horario.groupby(["fecha", "hora"], as_index=False)["mwh"].sum()
+    cmg = cmg.assign(fecha=pd.to_datetime(cmg["fecha"]),
+                     hora=pd.to_numeric(cmg["hra"]).astype(int),
+                     usd_mwh=pd.to_numeric(cmg["cmg_mills_kwh_"]))
+    if cmg["hora"].min() == 0:  # supuesto: la hora 1 de las reducciones es 00:00 a 01:00
+        cmg["hora"] += 1
+    cmg = cmg.groupby(["fecha", "hora"], as_index=False)["usd_mwh"].mean()
+    cruce = reduccion.merge(cmg, on=["fecha", "hora"], how="left")
+    cruce["cmg_cero"] = cruce["usd_mwh"] &lt; 1  # umbral nuestro: ajústalo
+    return cruce</code></pre><p>Después, <code>cruce.groupby("cmg_cero")["mwh"].sum()</code> dice cuánto recorte ocurrió con costo marginal cero. El cruce lo probamos con datos de ejemplo con la forma de la respuesta v4, porque esa API pide credencial. Revisa dos supuestos: que la hora 1 de los archivos de reducciones sea de 00:00 a 01:00 y en qué convención viene <code>hra</code>. El umbral de 1 USD/MWh también es nuestro. Como referencia, en noviembre de 2026 el 99% de la energía solar reducida cayó entre las horas 9 y 19.</p>
+          </section>
+          <section id="sec-8" class="bp-sec">
+            <h2>Cómo cuadrar con las cifras de prensa e informes</h2>
+            <p>Las cifras que circulan suelen calzar con estos archivos. <a href="https://ember-energy.org/es/analisis/reducir-los-vertimientos-en-chile-una-clave-para-aprovechar-al-maximo-las-energias-renovables/" target="_blank" rel="noopener">Ember</a> informó en septiembre de 2025 que en 2024 se vertieron 5.642 GWh solares y eólicos, y unos 11.900 GWh entre enero de 2022 y mayo de 2025. La suma de los archivos da 5.642,5 GWh y 11.888 GWh. Esa página no cita su fuente. Si una cifra no te cuadra, revisa en este orden:</p><ol><li><strong>Tecnologías.</strong> Desde 2025 el total del resumen incluye hidro, y la prensa suele dar solo eólica y solar.</li><li><strong>Versión.</strong> Un mes corregido cambia el acumulado.</li><li><strong>Denominador.</strong> Los archivos no traen generación, así que un porcentaje de vertimiento depende de otra fuente y de si divide por la generación o por la generación más lo reducido.</li></ol>
+          </section>
+          <section id="sec-9" class="bp-sec">
+            <h2>Del script a un dato confiable cada mes</h2>
+            <p>Para usar la serie en un tablero, el proceso tiene que correr solo cada mes: bajar el archivo nuevo, guardar cada versión para notar cuándo se corrige un mes, correr el control y avisar si falla, mantener la tabla de alias y cruzar con costo marginal y generación. En una multinacional de energía renovable automatizamos su reportería operativa diaria; lo contamos en <a href="/industrias/energia-renovable/">software para energía renovable</a>, y la parte de pipelines en <a href="/servicios/data-engineering/">ingeniería de datos</a>.</p>
+          </section>
+            <section class="bp-faq" aria-labelledby="faq-t">
+              <p class="kicker"><span>FAQ</span></p>
+              <h2 id="faq-t">Preguntas frecuentes</h2>
+              <details><summary>¿Dónde descargo los datos de vertimiento del Coordinador Eléctrico Nacional?</summary><p>En coordinador.cl, sección Operación, documentos, Reducciones de Generación Renovable. Hay una página por año con un XLSX por mes desde enero de 2022 y, aparte, un ZIP diario con el respaldo de cada cálculo de prorrata desde el 23 de mayo de 2024.</p></details><details><summary>¿Qué diferencia hay entre vertimiento, recorte y reducción?</summary><p>En la práctica nombran lo mismo. El Coordinador usa reducción en sus archivos y recorte en su procedimiento, y lo define como la diferencia entre la energía disponible pronosticada y la generación efectiva durante una prorrata activa. Vertimiento es el término más usado en la prensa.</p></details><details><summary>¿Hay una API de vertimiento del Coordinador?</summary><p>La API del Sistema de Información Pública, la que entrega los costos marginales, no incluye una serie de reducciones de generación renovable a diciembre de 2026. Los datos se bajan como XLSX mensuales y ZIP diarios desde la web.</p></details><details><summary>¿Por qué mi cálculo de recorte no coincide con el del Coordinador?</summary><p>Porque el Coordinador compara la generación con el pronóstico del Programa Diario de Operación y no con la potencia disponible que informa la central, y solo cuenta los minutos con prorrata activa. Su procedimiento advierte que el resultado puede diferir del que estima la propia central.</p></details><details><summary>¿Los totales de vertimiento incluyen hidroeléctricas?</summary><p>Desde junio de 2024 los archivos traen también hidroeléctricas de pasada y de embalse, y desde 2025 el total del resumen las suma. Si comparas con una cifra de prensa, revisa si es solo eólica y solar.</p></details>
+            </section>
+            <aside class="card5 bp-autor" aria-label="Sobre el autor">
+              <span class="mk"><svg viewBox="0 0 128 131" width="26" height="27" aria-hidden="true" focusable="false" fill="#fff"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg></span>
+              <div><p class="bp-label">Escrito por</p><strong>Just Dev It</strong><p>Consultora de software, datos e IA en Santiago de Chile. Construimos Data Inmobiliaria y conectamos la IA con los datos de las empresas.</p></div>
+              <a class="lnk" href="/#nosotros"><span>Conoce al equipo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            </aside>
+          </div>
+        </div>
+      </article>
+      <section class="wrap bp-more" aria-labelledby="serv-t">
+        <p class="kicker"><span>Siguiente paso</span></p>
+        <h2 id="serv-t">Cómo te ayudamos con esto</h2>
+        <div class="bp-serv"><a class="card5 rv" href="/industrias/energia-renovable/"><strong>Energía renovable</strong><span>Reportería operativa y regulatoria para generadoras.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/data-engineering/"><strong>Ingeniería de datos</strong><span>Pipelines que consolidan tus fuentes en una base consultable.</span><i aria-hidden="true">&rarr;</i></a><a class="card5 rv" href="/servicios/desarrollo-de-software-a-medida/"><strong>Desarrollo de software a medida</strong><span>Software construido para tu operación, con alcance cerrado.</span><i aria-hidden="true">&rarr;</i></a></div>
+      </section>
+      <section class="wrap bp-more" aria-labelledby="rel-t">
+        <p class="kicker"><span>Sigue leyendo</span></p>
+        <h2 id="rel-t">Artículos relacionados</h2>
+        <div class="bp-rel"><a class="card5 bp-relc rv" href="/blog/api-coordinador-electrico-nacional-python/"><span class="media"><img src="/assets/images/blog/energia.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Energía · Datos</span><span class="t">Cómo bajar los costos marginales del Coordinador Eléctrico Nacional con Python</span></span></a><a class="card5 bp-relc rv" href="/blog/obligaciones-informacion-pmgd-coordinador/"><span class="media"><img src="/assets/images/blog/compliance.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Energía · Regulación</span><span class="t">Qué tiene que informar un PMGD al Coordinador Eléctrico y cómo automatizarlo</span></span></a><a class="card5 bp-relc rv" href="/blog/automatizacion-generadoras-coordinador-electrico-dga/"><span class="media"><img src="/assets/images/blog/energia.svg" alt="" width="1200" height="675" loading="lazy" decoding="async" /></span><span class="body"><span class="bk">Energía · RPA</span><span class="t">Automatización para generadoras: reportería al Coordinador Eléctrico Nacional</span></span></a></div>
+      </section>
+      <section class="wrap bp-more bp-cta" aria-labelledby="cta-t">
+        <div class="bp-cta-in rv">
+          <div>
+            <p class="kicker"><span>Conversemos</span></p>
+            <h2 id="cta-t">¿Tienes un caso parecido <span class="grad">en tu empresa?</span></h2>
+            <p>Cuéntanos qué necesitas automatizar, consolidar o consultar con IA. Te entregamos una propuesta con alcance, precio y plazo cerrados.</p>
+          </div>
+          <div class="bp-cta-acc">
+            <a href="/#contacto" class="btn5 btn5--primary"><span>Cotizar proyecto</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+            <a href="https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn5 btn5--ghost" data-channel="whatsapp">Hablar por WhatsApp</a>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/images/Desktop/logo-principal-blanco.svg" alt="Just Dev It" width="150" height="54" loading="lazy" />
+          <p>Consultora de software, datos e IA en Santiago de Chile. Conectamos la IA con los datos de tu empresa.</p>
+        </div>
+        <div class="footer-cols">
+          <div><h3>Servicios</h3><ul role="list">
+            <li><a href="/servicios/capa-de-contexto-ia/">Capa de contexto para IA</a></li>
+            <li><a href="/servicios/desarrollo-de-software-a-medida/">Desarrollo de software a medida</a></li>
+            <li><a href="/servicios/automatizacion-rpa/">Automatización RPA</a></li>
+            <li><a href="/servicios/data-engineering/">Data Engineering</a></li>
+            <li><a href="/servicios/inteligencia-artificial/">Inteligencia artificial</a></li>
+            <li><a href="/servicios/agentes-ia/">Agentes de IA</a></li></ul></div>
+          <div><h3>Industrias</h3><ul role="list">
+            <li><a href="/industrias/energia-renovable/">Energía renovable</a></li>
+            <li><a href="/industrias/legaltech/">LegalTech</a></li>
+            <li><a href="/industrias/mineria/">Minería</a></li>
+            <li><a href="/industrias/finanzas/">Finanzas</a></li></ul></div>
+          <div><h3>Empresa</h3><ul role="list">
+            <li><a href="/#nosotros">Nosotros</a></li>
+            <li><a href="/#portafolio">Proyectos</a></li>
+            <li><a href="/casos/data-inmobiliaria/">Caso: Data Inmobiliaria</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/#contacto">Contacto</a></li></ul></div>
+          <div><h3>Contacto</h3><ul role="list">
+            <li>Las Condes, Santiago, Chile</li>
+            <li><a href="mailto:joaquin@justdev.it">Correo</a></li>
+            <li><a href="https://datainmobiliaria.cl" target="_blank" rel="noopener">datainmobiliaria.cl</a></li>
+            <li><a href="https://www.linkedin.com/company/just-dev-it" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/JustDev-It" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p>Hecho con 💜 en Chile</p>
+      </div>
+    </footer>
+    <script>
+(function () {
+  var header = document.querySelector(".site-header");
+  var onScroll = function () { header.classList.toggle("scrolled", window.scrollY > 24); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // Sobre una sección clara (hero blanco o .sec-claro) el encabezado pasa a su versión clara
+  var claras = document.querySelectorAll("[data-claro], .sec-claro");
+  if (claras.length && "IntersectionObserver" in window) {
+    var bajo = new Set();
+    var obsClaro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) bajo.add(e.target); else bajo.delete(e.target); });
+      header.classList.toggle("sobre-claro", bajo.size > 0);
+    }, { rootMargin: "-36px 0px -94% 0px" });
+    claras.forEach(function (c) { obsClaro.observe(c); });
+  }
+  var toggle = document.getElementById("nav-toggle"), menu = document.getElementById("nav-menu");
+  function closeMenu() { menu.classList.remove("active"); toggle.classList.remove("active"); toggle.setAttribute("aria-expanded", "false"); }
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var open = menu.classList.toggle("active");
+      toggle.classList.toggle("active", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", closeMenu); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("active")) closeMenu(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) closeMenu(); });
+  }
+  if (window.matchMedia("(pointer: fine)").matches) {
+    var raf = 0;
+    document.addEventListener("pointermove", function (e) {
+      var card = e.target.closest && e.target.closest(".card5");
+      if (!card || raf) return;
+      raf = requestAnimationFrame(function () {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        raf = 0;
+      });
+    }, { passive: true });
+  }
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
+      });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
+    document.querySelectorAll(".magnetic").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.translate = ((e.clientX - r.left - r.width / 2) * .18).toFixed(1) + "px " + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + "px";
+      });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+})();
+(function(){var l={};document.querySelectorAll('.bp-toc a[href^="#"]').forEach(function(a){l[a.getAttribute('href').slice(1)]=a;});
+var s=[].slice.call(document.querySelectorAll('.bp-sec[id]'));if(!s.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=l[e.target.id];if(!a)return;
+document.querySelectorAll('.bp-toc a.active').forEach(function(x){x.classList.remove('active');});a.classList.add('active');});},{rootMargin:'-35% 0px -55% 0px'});
+s.forEach(function(x){io.observe(x);});})();
+    </script>
+    <script defer src="/js/conversion-tracking.js"></script>
+  </body>
+</html>

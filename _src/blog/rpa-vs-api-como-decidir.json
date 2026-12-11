@@ -1,0 +1,89 @@
+{
+  "slug": "rpa-vs-api-como-decidir",
+  "title": "RPA vs API: cómo decidir en Chile | Just Dev It",
+  "h1": "RPA o API: cómo decidir entre un robot y una integración",
+  "description": "RPA o API: siete criterios para elegir entre un robot y una integración, una tabla de decisión y qué ofrecen hoy el SII, los bancos y los portales del Estado.",
+  "kicker": "Automatización · RPA",
+  "cover": "scraping",
+  "date": "2026-12-11",
+  "lead": "<p>RPA (automatización robótica de procesos) es un robot de software que usa un sistema por su pantalla, como lo haría una persona: entra al portal, completa campos y descarga archivos. Una API es una puerta para que dos sistemas se hablen directo, con datos estructurados y reglas publicadas. Las dos automatizan, pero fallan por razones distintas y cuestan distinto de mantener.</p><p>La regla corta: si hay una API oficial que entrega lo que necesitas, úsala, y deja el robot para lo que no tiene integración. Esta guía baja esa regla a criterios concretos, con ejemplos de sistemas chilenos revisados en diciembre de 2026.</p>",
+  "sections": [
+    {
+      "h2": "Qué cambia entre un robot y una API",
+      "html": "<p>Un robot depende de la pantalla y una API depende de un contrato. De esa diferencia sale casi todo lo demás:</p><table><thead><tr><th>Aspecto</th><th>Robot (RPA)</th><th>API</th></tr></thead><tbody><tr><td>Cómo entra</td><td>Por la interfaz web o de escritorio, con las credenciales de un usuario</td><td>Por un endpoint documentado, con una llave o un token</td></tr><tr><td>Qué lo rompe</td><td>Un cambio de diseño, un campo nuevo, un captcha, una ventana emergente</td><td>Un cambio de versión o de las condiciones de acceso</td></tr><tr><td>Ritmo</td><td>El de la página: lo que tarda en cargar cada paso</td><td>El que permita la cuota del servicio</td></tr><tr><td>Qué entrega</td><td>Lo que muestra la pantalla o el archivo que descarga</td><td>Datos estructurados, con tipos y códigos</td></tr><tr><td>Cuándo está disponible</td><td>Desde el primer día, si el sitio lo permite</td><td>Cuando existe y te dan acceso</td></tr></tbody></table>"
+    },
+    {
+      "h2": "Siete criterios para decidir",
+      "html": "<p>Revisa estos siete criterios en orden. Los dos primeros suelen definir la respuesta y los demás dicen cuánto te va a costar.</p><ol><li><strong>Si hay API oficial y cubre el dato.</strong> No basta con que exista: tiene que traer el campo, el trámite y la frecuencia que necesitas. Una API que entrega el listado pero no el detalle te puede obligar a combinar.</li><li><strong>Estabilidad de la interfaz.</strong> Un portal que cambia de diseño varias veces al año es caro de automatizar por pantalla. Si la institución ya anunció una plataforma nueva, el robot que construyas hoy puede durar poco.</li><li><strong>Volumen.</strong> Un robot va al ritmo de la página y cada operación es un punto de falla. Sirve para decenas o cientos de operaciones al día, no para bajar un histórico de millones de registros.</li><li><strong>Autenticación.</strong> Clave Única, clave tributaria, certificado digital, segundo factor o captcha: cada paso es algo que el robot tiene que resolver y una credencial que alguien tiene que custodiar. Las API que revisamos usan en cambio una llave del integrador, como el ticket de Mercado Público o la API Key Token del Banco Central.</li><li><strong>Términos de uso.</strong> Lee las condiciones del sitio antes de automatizar. Algunas instituciones ya dicen qué canal esperan: el SII presentó su API del Registro de Cesiones como un canal formal que busca, entre otras cosas, evitar la robotización de consultas, y ChileCompra pide que el acceso a los datos de su API se haga solo por los mecanismos que describe. Esto es orientación general, no asesoría legal.</li><li><strong>Costo de mantención.</strong> Un robot se ajusta cada vez que cambia la pantalla; una API, cuando cambia de versión. Al costo de construir súmale el de mantener durante toda la vida del proceso.</li><li><strong>Trazabilidad.</strong> Una API devuelve cada respuesta con su código y su contenido, fáciles de registrar. Un robot necesita bitácora, capturas y una validación del resultado para que se pueda auditar qué hizo.</li></ol>"
+    },
+    {
+      "h2": "Tabla de decisión",
+      "html": "<p>Con esos criterios, la mayoría de los casos cae en una de estas filas:</p><table><thead><tr><th>Situación</th><th>Qué usar</th></tr></thead><tbody><tr><td>Hay API oficial que cubre el dato y tienes acceso</td><td>API</td></tr><tr><td>Hay API, pero le falta un campo o un trámite</td><td>API para lo que cubre y robot para el resto, si las condiciones del sitio lo permiten</td></tr><tr><td>Hay descarga masiva oficial y no necesitas el dato del día</td><td>Descarga programada, sin robot</td></tr><tr><td>No hay API y el volumen es moderado</td><td>Robot</td></tr><tr><td>No hay API y el volumen es alto</td><td>Pedir un canal formal o un convenio a la institución; mientras tanto, robot con control de tasa</td></tr><tr><td>El trámite pide la clave tributaria</td><td>El servicio web o la API del SII, si existe para ese trámite; si no, robot con la clave de la propia empresa y en su infraestructura. Para datos de otro contribuyente, los permisos formales del SII</td></tr><tr><td>La institución anunció una API para ese trámite</td><td>Robot simple, pensado para reemplazarse cuando llegue</td></tr></tbody></table>"
+    },
+    {
+      "h2": "Qué ofrecen hoy el SII, los bancos y los portales del Estado",
+      "html": "<p>Esto es lo que revisamos en fuentes oficiales en diciembre de 2026. No es una lista completa: antes de decidir, revisa la documentación vigente del trámite puntual.</p><table><thead><tr><th>Sistema</th><th>Qué ofrece por API o servicio web</th><th>Fuente</th></tr></thead><tbody><tr><td>SII, factura electrónica</td><td>Servicios web documentados, como la consulta del estado de un DTE, con autenticación</td><td><a href=\"https://www.sii.cl/factura_electronica/OIFE2006_QueryEstDteAv_MDE.pdf\">Manual del servicio</a></td></tr><tr><td>SII, Registro de Cesiones</td><td>API habilitada en 2026 para todos los contribuyentes, ya en su segunda versión</td><td><a href=\"https://www.sii.cl/noticias/2026/121126noti02aav.htm\">SII, 12-11-2026</a></td></tr><tr><td>Bancos</td><td>El Sistema de Finanzas Abiertas (Ley 21.521 y NCG 514) define interfaces estandarizadas; la CMF fijó su entrada en vigor para julio de 2027, con fases graduales</td><td><a href=\"https://www.cmfchile.cl/portal/prensa/625/articles-110881_doc_pdf.pdf\">CMF, 01-06-2026</a></td></tr><tr><td>Mercado Público</td><td>API de licitaciones, órdenes de compra, proveedores y organismos, y otra de Compra Ágil, con ticket</td><td><a href=\"https://www.chilecompra.gob.cl/api/\">ChileCompra</a></td></tr><tr><td>Banco Central</td><td>API de la Base de Datos Estadísticos, con cuenta y una API Key Token que dura un año</td><td><a href=\"https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/acceso_api.html\">BDE</a></td></tr><tr><td>Coordinador Eléctrico y DGA</td><td>API del SIP para datos del mercado eléctrico y API del MEE para transmitir mediciones de agua</td><td>Nuestras guías del <a href=\"/blog/api-coordinador-electrico-nacional-python/\">Coordinador</a> y del <a href=\"/blog/monitoreo-extracciones-efectivas-dga-api/\">MEE</a></td></tr></tbody></table><p>Dos lecturas de esa tabla:</p><ul><li><strong>El SII está sumando API.</strong> En noviembre de 2026 dijo que la del Registro de Cesiones es el primer paso para llevar API a sus aplicaciones más consultadas, y recordó que la clave tributaria es personal y no se comparte con terceros. Si hoy automatizas por la web un trámite del SII, como la descarga del RCV que explicamos en <a href=\"/blog/conciliar-rcv-sii-cartola-banco/\">cruzar el RCV con la cartola</a>, que el robot corra con la clave de la empresa, en su infraestructura, y que se pueda cambiar por una API cuando exista.</li><li><strong>Con los bancos el cambio tiene fecha.</strong> Mientras no entre en vigor el Sistema de Finanzas Abiertas, la cartola se exporta del portal de empresas de cada banco, a mano o con un robot, o se contrata un agregador. Un robot de cartolas hoy tiene fecha de recambio.</li></ul>"
+    },
+    {
+      "h2": "Dos casos lado a lado: Mercado Público y el Poder Judicial",
+      "html": "<p>Dos procesos que vemos seguido muestran cómo cambia la respuesta según la fuente. El segundo lo contamos en <a href=\"/blog/automatizacion-poder-judicial-pjud/\">automatización del PJUD</a>.</p><table><thead><tr><th>Criterio</th><th>Licitaciones de Mercado Público</th><th>Carga de demandas en la Oficina Judicial Virtual</th></tr></thead><tbody><tr><td>Integración oficial</td><td>API con ticket y descarga masiva mensual</td><td>Ninguna API pública para enviarlas cuando lo automatizamos</td></tr><tr><td>Qué hace el proceso</td><td>Lee datos públicos</td><td>Presenta escritos en nombre del estudio</td></tr><tr><td>Autenticación</td><td>Ticket personal, pedido con Clave Única</td><td>Sesión del usuario habilitado del estudio</td></tr><tr><td>Volumen</td><td>Cientos de licitaciones al día, dentro de una cuota de 10.000 solicitudes</td><td>Lotes de causas, al ritmo del portal</td></tr><tr><td>Costo de un error</td><td>Un dato que falta y se vuelve a pedir</td><td>Una presentación duplicada o en la causa equivocada</td></tr><tr><td>Decisión</td><td>API, sin robot</td><td>Robot con validación de duplicados y verificación después de enviar</td></tr></tbody></table><p>La diferencia de fondo es si el proceso solo lee o también escribe. Leer por API es casi siempre lo más simple. Escribir por pantalla obliga a validar antes y a verificar después, porque un trámite enviado no se deshace con un reintento.</p>"
+    },
+    {
+      "h2": "Python, plataforma RPA o agente con IA",
+      "html": "<p>Un robot se puede construir de tres formas, y la elección depende de quién lo va a mantener:</p><ul><li><strong>Código en Python</strong> con una librería de automatización de navegador, como Playwright o Selenium. Queda versionado, se prueba como cualquier software y corre donde quieras. Pide a alguien que programe.</li><li><strong>Una plataforma RPA comercial</strong>, con editor visual y orquestador incluidos. Baja la barrera para armar flujos simples, a cambio de licencias y de depender del proveedor.</li><li><strong>Un agente con IA que opera el navegador.</strong> Lee la pantalla y decide el siguiente paso, así que tolera cambios de diseño. A cambio, cada ejecución es más lenta, tiene costo por uso del modelo y puede no repetir exactamente los mismos pasos.</li></ul><p>Nuestro criterio: para reglas fijas, código determinista, que hace lo mismo cada vez y se puede auditar. La IA entra en la parte que pide criterio, como leer un documento sin formato fijo o clasificar un correo, y no en hacer clic.</p>"
+    },
+    {
+      "h2": "Mantener un robot cuando el portal cambia",
+      "html": "<p>Un robot se va a romper en algún momento. Lo que se diseña es cuánto tardas en enterarte y cuánto cuesta arreglarlo:</p><ul><li><strong>Selectores estables.</strong> Ubica cada campo por su etiqueta o su identificador, no por su posición en la página.</li><li><strong>Validar el resultado.</strong> Que el archivo bajó con filas, que el comprobante tiene número, que el total cuadra. Que no haya error no significa que funcionó.</li><li><strong>Evidencia de cada falla.</strong> Captura de pantalla y HTML del momento, para arreglar sin tener que reproducir el error.</li><li><strong>Idempotencia.</strong> Si se corta y vuelve a correr, no presenta dos veces lo mismo. En trámites que no se pueden deshacer, revisa el estado antes de enviar.</li><li><strong>Una prueba diaria y alertas.</strong> Una corrida corta de verificación avisa del cambio antes de que corra el proceso real.</li><li><strong>Credenciales en el entorno de la empresa</strong>, en un gestor de secretos y nunca en el código.</li></ul>"
+    },
+    {
+      "h2": "Cómo se combinan: API donde existe, robot donde no",
+      "html": "<p>En la práctica un mismo proceso usa las dos cosas. La clave es que cada fuente entre por su propio conector y entregue la misma tabla, para cambiar un conector sin tocar el resto.</p><p>Un ejemplo de cierre mensual: el tipo de cambio sale de la API del Banco Central, las órdenes de compra de clientes del Estado salen de la <a href=\"/blog/api-mercado-publico-python/\">API de Mercado Público</a>, y el RCV del SII y la cartola del banco, de una exportación o de un robot. Si después aparece una API para alguno de esos pasos, se cambia ese conector y el cruce sigue igual.</p><p>Eso hacemos en <a href=\"/servicios/automatizacion-rpa/\">automatización RPA</a>: API donde la hay y robots donde no, dentro del entorno de la empresa y con registro de cada ejecución. Si la fuente es pública y el volumen es grande, el problema se parece más a <a href=\"/blog/web-scraping-a-escala-chile/\">extraer datos a escala</a> y a un pipeline de <a href=\"/servicios/data-engineering/\">ingeniería de datos</a>.</p>"
+    }
+  ],
+  "pullquote": "Si hay una API oficial que entrega lo que necesitas, úsala. El robot queda para lo que no tiene integración.",
+  "pullquote_after": 3,
+  "takeaways": [
+    "Un robot (RPA) opera un sistema por su pantalla y se rompe cuando cambia el diseño; una API entrega datos estructurados y cambia por versiones.",
+    "Si hay una API oficial que cubre el dato y tienes acceso, conviene la API; el robot queda para lo que no tiene integración.",
+    "Los criterios que deciden son siete: si hay API, estabilidad de la interfaz, volumen, autenticación, términos de uso, costo de mantención y trazabilidad.",
+    "En Chile las API públicas están creciendo: el SII habilitó en 2026 una API del Registro de Cesiones y la CMF fijó para julio de 2027 el Sistema de Finanzas Abiertas.",
+    "Un robot que entra al SII tiene que correr con la clave de la propia empresa y en su infraestructura, porque la clave tributaria es personal.",
+    "Lo práctico es combinar: cada fuente con su conector y todas hacia la misma tabla, para cambiar un robot por una API sin rehacer el proceso."
+  ],
+  "faqs": [
+    [
+      "¿Qué es mejor, RPA o API?",
+      "Si existe una API oficial que entrega el dato que necesitas y tienes acceso, la API: es más estable, aguanta más volumen y deja mejor registro. RPA conviene cuando no hay integración formal, el volumen es moderado y las condiciones de uso del sitio lo permiten."
+    ],
+    [
+      "¿Cuándo conviene RPA aunque exista una API?",
+      "Cuando la API no cubre el campo o el trámite que necesitas, o mientras tramitas el acceso. Ahí se combina: API para lo que cubre y robot para el resto, si las condiciones del sitio lo permiten."
+    ],
+    [
+      "¿El SII tiene API?",
+      "Para algunos servicios sí. Documenta servicios web de factura electrónica, como la consulta del estado de un DTE, y en 2026 habilitó una API para el Registro de Cesiones. En noviembre de 2026 dijo que es el primer paso para llevar API a sus aplicaciones más consultadas. Para cada trámite, revisa su documentación vigente."
+    ],
+    [
+      "¿Los bancos chilenos tienen API para empresas?",
+      "El Sistema de Finanzas Abiertas de la Ley 21.521 obliga a compartir, con autorización del cliente, la información de las cuentas por interfaces estandarizadas. La CMF fijó su entrada en vigor para julio de 2027, con fases graduales. Mientras tanto, lo común es exportar la cartola del portal de empresas de cada banco o usar un agregador."
+    ],
+    [
+      "¿Con qué se programa un robot RPA en Python?",
+      "Para portales web, con una librería de automatización de navegador como Playwright o Selenium. Se programa con un orquestador o con cron, y cada ejecución deja registro, capturas de las fallas y una validación del resultado."
+    ]
+  ],
+  "related": [
+    "api-mercado-publico-python",
+    "web-scraping-a-escala-chile",
+    "automatizacion-poder-judicial-pjud"
+  ],
+  "dek": "Siete criterios para elegir entre un robot y una integración, una tabla de decisión, qué ofrecen hoy el SII, los bancos y los portales del Estado, y cómo combinar los dos.",
+  "tema": "automatizacion",
+  "next": [
+    "rpa",
+    "datos",
+    "medida"
+  ],
+  "modified": "2026-12-11"
+}
