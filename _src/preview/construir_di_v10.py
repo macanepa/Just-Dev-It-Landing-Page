@@ -4,6 +4,7 @@
 
 Escribe en _preview/ (no se publica):
   di4.html  Recorrido con zoom: la cámara se acerca a cada parte de la página real y la marca.
+  di6.html  Mezcla: la página se desplaza y se acerca 1,4 veces como máximo, lento, con el resto oscurecido.
   di5.html  Página que se desplaza: la página se ve completa a lo ancho, baja hasta cada parte y
             oscurece el resto.
 Las capturas son las de página completa de la Presentación Comercial de DI (assets/images/di/v10),
@@ -116,6 +117,8 @@ CSS = '''
 .dvc-foco { position: absolute; z-index: 2; border-radius: 14px; pointer-events: none; opacity: 0; box-shadow: 0 0 0 2px #04C7AA, 0 0 0 7px rgba(4, 199, 170, .18);
   transition: left 1.1s cubic-bezier(.65, 0, .25, 1), top 1.1s cubic-bezier(.65, 0, .25, 1), width 1.1s cubic-bezier(.65, 0, .25, 1), height 1.1s cubic-bezier(.65, 0, .25, 1), opacity .4s; }
 .dvc-foco.on { opacity: 1; }
+.dvc[data-modo="mezcla"] .dvc-capa img, .dvc[data-modo="mezcla"] .dvc-foco { transition-duration: 1.6s; transition-timing-function: cubic-bezier(.4, 0, .2, 1); }
+.dvc[data-modo="mezcla"] .dvc-foco { box-shadow: 0 0 0 2px #04C7AA, 0 0 0 7px rgba(4, 199, 170, .18), 0 0 0 4000px rgba(10, 14, 26, .34); }
 .dvc[data-modo="pagina"] .dvc-foco { box-shadow: 0 0 0 2px #04C7AA, 0 0 0 7px rgba(4, 199, 170, .18), 0 0 0 4000px rgba(10, 14, 26, .38); }
 .dvc-chatbg { position: absolute; inset: 0; display: grid; place-items: center; padding: clamp(16px, 3vw, 40px); background: radial-gradient(80% 90% at 70% 20%, #24375A, #14213A 70%); }
 .dvc-chat { width: min(100%, 560px); }
@@ -134,7 +137,7 @@ JS = '''(function(){
   var modo=r.getAttribute("data-modo"),visor=r.querySelector(".dvc-visor"),foco=r.querySelector(".dvc-foco"),url=r.querySelector(".dvc-url");
   var tabs=[].slice.call(r.querySelectorAll(".dvc-tab")),grupos=[].slice.call(r.querySelectorAll(".dvc-grupo")),capas={};
   [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
-  var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=5600;
+  var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600;
   r.style.setProperty("--dur",DUR/1000+"s");
   function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src")}}
   function caps(){return [].slice.call(grupos[s].querySelectorAll(".dvc-cap"))}
@@ -147,6 +150,7 @@ JS = '''(function(){
     var x=f[1],y=f[2],w=f[3],h=f[4],sc,tx,ty;
     if(w>=.999&&h>=.999){sc=Math.min(W/iw,H/ih)}
     else if(modo==="pagina"){sc=Math.max(1,H/ih);}
+    else if(modo==="mezcla"){var base=Math.max(1,H/ih),fit=Math.min(W*.92/(w*iw),H*.88/(h*ih));sc=Math.max(base,Math.min(fit,base*1.4));}
     else{sc=Math.min(W*.9/(w*iw),H*.86/(h*ih));sc=Math.max(Math.min(sc,2.1),H/ih>1?H/ih:1)}
     tx=W/2-(x+w/2)*iw*sc;ty=H/2-(y+h/2)*ih*sc;
     var aw=iw*sc,ah=ih*sc;
@@ -235,3 +239,4 @@ def pagina(nombre: str, titulo: str, modo: str) -> None:
 if __name__ == "__main__":
     pagina("di4", "Recorrido con zoom", "zoom")
     pagina("di5", "Página que se desplaza", "pagina")
+    pagina("di6", "Mezcla: página que se desplaza con acercamiento suave", "mezcla")
