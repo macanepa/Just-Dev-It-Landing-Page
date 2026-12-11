@@ -189,6 +189,54 @@
       [72.67,0,51.87,0,51.87,40.44,62.12,50.69,66.52,55.09,72.67,61.24,76.77,65.34,72.67,69.74,66.52,75.89,62.12,79.99,51.87,90.55,51.87,130.98,72.67,130.98,72.67,90.55,101.1,118.97,115.75,104.32,87.33,75.89,127.76,75.89,127.76,55.09,87.33,55.09,115.75,26.67,101.1,12.01,72.67,40.44]];
   }
 
+  // Data Inmobiliaria: recorrido guiado por capturas reales (la página baja y se acerca a cada capacidad)
+  (function(){
+  var r=document.querySelector("[data-dvc]");if(!r)return;
+  var modo=r.getAttribute("data-modo"),visor=r.querySelector(".dvc-visor"),foco=r.querySelector(".dvc-foco"),url=r.querySelector(".dvc-url");
+  var tabs=[].slice.call(r.querySelectorAll(".dvc-tab")),grupos=[].slice.call(r.querySelectorAll(".dvc-grupo")),capas={};
+  [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
+  var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600,cerca=false;
+  r.style.setProperty("--dur",DUR/1000+"s");
+  function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src")}}
+  function caps(){return [].slice.call(grupos[s].querySelectorAll(".dvc-cap"))}
+  function encuadrar(){
+    var cap=caps()[v],f=JSON.parse(cap.getAttribute("data-f")),c=capas[f[0]],img=c.querySelector("img");
+    for(var k in capas)capas[k].classList.toggle("activa",k===f[0]);
+    url.textContent=c.getAttribute("data-url");
+    if(!img){foco.classList.remove("on");return}
+    var W=visor.clientWidth,H=visor.clientHeight,ar=img.getAttribute("height")/img.getAttribute("width"),iw=W,ih=W*ar;
+    var x=f[1],y=f[2],w=f[3],h=f[4],sc,tx,ty;
+    if(w>=.999&&h>=.999){sc=Math.min(W/iw,H/ih)}
+    else if(modo==="pagina"){sc=Math.max(1,H/ih);}
+    else if(modo==="mezcla"){var base=Math.max(1,H/ih),fit=Math.min(W*.92/(w*iw),H*.88/(h*ih));sc=Math.max(base,Math.min(fit,base*1.4));}
+    else{sc=Math.min(W*.9/(w*iw),H*.86/(h*ih));sc=Math.max(Math.min(sc,2.1),H/ih>1?H/ih:1)}
+    tx=W/2-(x+w/2)*iw*sc;ty=H/2-(y+h/2)*ih*sc;
+    var aw=iw*sc,ah=ih*sc;
+    tx=aw<=W?(W-aw)/2:Math.min(0,Math.max(W-aw,tx));ty=ah<=H?(H-ah)/2:Math.min(0,Math.max(H-ah,ty));
+    img.style.transform="translate("+tx.toFixed(1)+"px,"+ty.toFixed(1)+"px) scale("+sc.toFixed(4)+")";
+    var entero=w>=.999&&h>=.999;
+    foco.classList.toggle("on",!entero);
+    if(!entero){var p=6;foco.style.left=(tx+x*aw-p).toFixed(1)+"px";foco.style.top=(ty+y*ah-p).toFixed(1)+"px";foco.style.width=(w*aw+2*p).toFixed(1)+"px";foco.style.height=(h*ah+2*p).toFixed(1)+"px"}
+  }
+  function mostrar(ns,nv){s=ns;v=nv;
+    tabs.forEach(function(t,i){t.setAttribute("aria-selected",i===s?"true":"false")});
+    grupos.forEach(function(g,i){g.hidden=i!==s});
+    caps().forEach(function(c,i){c.classList.remove("activo");void c.offsetWidth;c.classList.toggle("activo",i===v)});
+    if(cerca)caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])});
+    encuadrar();
+    clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}
+  function sig(){var cs=caps();if(v+1<cs.length)mostrar(s,v+1);else mostrar((s+1)%grupos.length,0)}
+  tabs.forEach(function(t,i){t.addEventListener("click",function(){mostrar(i,0)})});
+  grupos.forEach(function(g,i){[].forEach.call(g.querySelectorAll(".dvc-cap"),function(c,j){c.addEventListener("click",function(){mostrar(i,j)})})});
+  r.addEventListener("pointerenter",function(){r.classList.add("pausa");clearTimeout(tm)});
+  r.addEventListener("pointerleave",function(){r.classList.remove("pausa");mostrar(s,v)});
+  var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(encuadrar,150)});
+  [].forEach.call(r.querySelectorAll(".dvc-capa img"),function(im){im.addEventListener("load",function(){if(im.closest(".dvc-capa").classList.contains("activa"))encuadrar()})});
+  new IntersectionObserver(function(e){ver=e[0].isIntersecting;if(ver)mostrar(s,v);else clearTimeout(tm)},{threshold:.3}).observe(r);
+  new IntersectionObserver(function(e){if(e[0].isIntersecting&&!cerca){cerca=true;caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])})}},{rootMargin:"600px"}).observe(r);
+  mostrar(0,0);
+})();
+
   // Sección activa en el menú
   if ("IntersectionObserver" in window) {
     var links = {};

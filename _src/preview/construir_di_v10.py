@@ -137,7 +137,7 @@ JS = '''(function(){
   var modo=r.getAttribute("data-modo"),visor=r.querySelector(".dvc-visor"),foco=r.querySelector(".dvc-foco"),url=r.querySelector(".dvc-url");
   var tabs=[].slice.call(r.querySelectorAll(".dvc-tab")),grupos=[].slice.call(r.querySelectorAll(".dvc-grupo")),capas={};
   [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
-  var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600;
+  var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600,cerca=false;
   r.style.setProperty("--dur",DUR/1000+"s");
   function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src")}}
   function caps(){return [].slice.call(grupos[s].querySelectorAll(".dvc-cap"))}
@@ -164,7 +164,7 @@ JS = '''(function(){
     tabs.forEach(function(t,i){t.setAttribute("aria-selected",i===s?"true":"false")});
     grupos.forEach(function(g,i){g.hidden=i!==s});
     caps().forEach(function(c,i){c.classList.remove("activo");void c.offsetWidth;c.classList.toggle("activo",i===v)});
-    caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])});
+    if(cerca)caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])});
     encuadrar();
     clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}
   function sig(){var cs=caps();if(v+1<cs.length)mostrar(s,v+1);else mostrar((s+1)%grupos.length,0)}
@@ -175,7 +175,7 @@ JS = '''(function(){
   var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(encuadrar,150)});
   [].forEach.call(r.querySelectorAll(".dvc-capa img"),function(im){im.addEventListener("load",function(){if(im.closest(".dvc-capa").classList.contains("activa"))encuadrar()})});
   new IntersectionObserver(function(e){ver=e[0].isIntersecting;if(ver)mostrar(s,v);else clearTimeout(tm)},{threshold:.3}).observe(r);
-  new IntersectionObserver(function(e){if(e[0].isIntersecting){cargar(capas.ficha);}},{rootMargin:"600px"}).observe(r);
+  new IntersectionObserver(function(e){if(e[0].isIntersecting&&!cerca){cerca=true;caps().forEach(function(c){cargar(capas[JSON.parse(c.getAttribute("data-f"))[0]])})}},{rootMargin:"600px"}).observe(r);
   mostrar(0,0);
 })();'''
 
