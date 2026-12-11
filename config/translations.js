@@ -60,6 +60,20 @@ const translations = {
         "p3t": "Tus permisos",
         "p3": "Cada persona ve solo lo que ya puede ver, y nada se modifica en tus sistemas."
       },
+      "vid": {
+        "son": "Activar sonido",
+        "cap": "Context Core en 34 segundos: de dónde salen las respuestas y qué no puede hacer la IA.",
+        "ver": "Ver el texto del video",
+        "t1": "Tu equipo ya usa IA.",
+        "t2": "Pero la IA no conoce tu empresa.",
+        "t3": "Tus datos están en tus sistemas.",
+        "t4": "Context Core los conecta a la IA.",
+        "t5": "Ahora responde con tus datos y cita la fuente.",
+        "t6": "Solo lectura: no modifica tus sistemas.",
+        "t7": "Cada persona ve solo lo que ya puede ver.",
+        "t8": "Funciona dentro de Claude o ChatGPT.",
+        "t9": "Context Core, de Just Dev It."
+      },
       "services": {
         "kicker": "Qué hacemos",
         "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
@@ -977,6 +991,20 @@ const translations = {
         "kicker": "Frequently asked questions",
         "title": "What people ask us <span class=\"grad\">before starting</span>",
         "sub": "If yours isn't here, write to us and the people who will build it will answer."
+      },
+      "vid": {
+        "t1": "Your team already uses AI.",
+        "t2": "But AI doesn't know your company.",
+        "t3": "Your data lives in your systems.",
+        "t4": "Context Core connects them to AI.",
+        "t5": "Now it answers with your data and cites the source.",
+        "t6": "Read-only: it doesn't change your systems.",
+        "t7": "Each person only sees what they can already see.",
+        "t8": "It works inside Claude or ChatGPT.",
+        "t9": "Context Core, by Just Dev It.",
+        "son": "Turn on sound",
+        "cap": "Context Core in 34 seconds: where the answers come from and what the AI can't do.",
+        "ver": "Read the video's text"
       }
     },
     // home5:fin

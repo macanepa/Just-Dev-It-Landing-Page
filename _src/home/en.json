@@ -201,5 +201,17 @@
   "home5.faq.a8": "We are in Las Condes, Santiago, Chile. We work with companies in renewable energy, mining, finance, legal and collections, and real estate.",
   "home5.faq.kicker": "Frequently asked questions",
   "home5.faq.title": "What people ask us <span class=\"grad\">before starting</span>",
-  "home5.faq.sub": "If yours isn't here, write to us and the people who will build it will answer."
+  "home5.faq.sub": "If yours isn't here, write to us and the people who will build it will answer.",
+  "home5.vid.t1": "Your team already uses AI.",
+  "home5.vid.t2": "But AI doesn't know your company.",
+  "home5.vid.t3": "Your data lives in your systems.",
+  "home5.vid.t4": "Context Core connects them to AI.",
+  "home5.vid.t5": "Now it answers with your data and cites the source.",
+  "home5.vid.t6": "Read-only: it doesn't change your systems.",
+  "home5.vid.t7": "Each person only sees what they can already see.",
+  "home5.vid.t8": "It works inside Claude or ChatGPT.",
+  "home5.vid.t9": "Context Core, by Just Dev It.",
+  "home5.vid.son": "Turn on sound",
+  "home5.vid.cap": "Context Core in 34 seconds: where the answers come from and what the AI can't do.",
+  "home5.vid.ver": "Read the video's text"
 }

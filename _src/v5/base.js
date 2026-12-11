@@ -52,6 +52,22 @@
     var alto = window.innerHeight;
     rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
   }
+  // Video explicativo: carga al acercarse, se reproduce en silencio mientras está en pantalla y el sonido lo activa la persona
+  document.querySelectorAll("[data-vid]").forEach(function (f) {
+    var v = f.querySelector("video"), b = f.querySelector(".vid5-son");
+    if (!v) return;
+    if (quieto || !("IntersectionObserver" in window)) { if (v.dataset.poster) v.poster = v.dataset.poster; v.controls = true; if (b) b.hidden = true; return; }
+    var cerca = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { if (v.dataset.poster) v.poster = v.dataset.poster; v.preload = "metadata"; cerca.disconnect(); } }, { rootMargin: "400px" });
+    cerca.observe(f);
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
+    }, { threshold: .5 }).observe(f);
+    if (b) b.addEventListener("click", function () {
+      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
+      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
+      if (!v.muted) { v.currentTime = 0; v.play(); }
+    });
+  });
   // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
   var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
   if (fino) {

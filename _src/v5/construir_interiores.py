@@ -233,8 +233,11 @@ def construir(slug: str) -> None:
     cuerpo = re.sub(r"<main[^>]*>", "", cuerpo).replace("</main>", "")
     cuerpo = re.sub(r"\n{3,}", "\n\n", cuerpo).strip()
 
+    # Context Core lleva el video explicativo apenas después del hero
+    video = (f'      <section class="page-section page-section--video"><h2>Context Core en <span class="accent">34 segundos</span></h2>{comun.video_cc()}</section>\n'
+             if slug == "capa-de-contexto-ia" else "")
     pagina = ("    " + noscript(fuente) + "\n" + comun.encabezado(activo)
-              + '    <main id="main-content">\n' + hero5 + "      " + cuerpo + "\n"
+              + '    <main id="main-content">\n' + hero5 + video + "      " + cuerpo + "\n"
               + relacionadas(rel) + (cierre(final_cta) if final_cta else "") + "    </main>\n")
     salida = armar(cabeza(fuente), f"int5 int5--{seccion}", pagina, plano(pagina) + plano(fuente))
     (RAIZ / ruta / "index.html").write_bytes(salida.encode("utf-8"))

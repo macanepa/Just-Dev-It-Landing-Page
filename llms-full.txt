@@ -34,6 +34,20 @@ Contratos, políticas, actas y correos. Cada respuesta dice de dónde sale.
 
 Cada persona ve solo lo que ya puede ver, y nada se modifica en tus sistemas.
 
+Context Core en 34 segundos: de dónde salen las respuestas y qué no puede hacer la IA.
+
+### Ver el texto del video
+
+- Tu equipo ya usa IA.
+- Pero la IA no conoce tu empresa.
+- Tus datos están en tus sistemas.
+- Context Core los conecta a la IA.
+- Ahora responde con tus datos y cita la fuente.
+- Solo lectura: no modifica tus sistemas.
+- Cada persona ve solo lo que ya puede ver.
+- Funciona dentro de Claude o ChatGPT.
+- Context Core, de Just Dev It.
+
 01 Qué hacemos
 
 ## Software, datos e IA que se usan todos los días
@@ -351,6 +365,22 @@ WhatsApp directo Correo directo
 
 URL: https://justdev.it/servicios/capa-de-contexto-ia/
 Título: Context Core: capa de contexto para IA | Just Dev It
+
+## Context Core en 34 segundos
+
+Context Core en 34 segundos: de dónde salen las respuestas y qué no puede hacer la IA.
+
+### Ver el texto del video
+
+- Tu equipo ya usa IA.
+- Pero la IA no conoce tu empresa.
+- Tus datos están en tus sistemas.
+- Context Core los conecta a la IA.
+- Ahora responde con tus datos y cita la fuente.
+- Solo lectura: no modifica tus sistemas.
+- Cada persona ve solo lo que ya puede ver.
+- Funciona dentro de Claude o ChatGPT.
+- Context Core, de Just Dev It.
 
 ## El problema: cada solución de IA parte de cero
 

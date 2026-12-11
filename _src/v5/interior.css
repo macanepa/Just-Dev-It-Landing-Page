@@ -253,3 +253,4 @@ details.faq[open] summary::after { transform: rotate(45deg); background-color: r
   .v4-vis .v-draw, .cc-line { stroke-dashoffset: 0 !important; animation: none !important; }
   .v4-vis .v-in, .v4-vis .v-up, .cc-nodes--in, .cc-nodes--out, .cc-core { opacity: 1 !important; animation: none !important; }
 }
+.int5 .page-section--video .vid5 { grid-column: 2; }
