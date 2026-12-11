@@ -7,7 +7,7 @@
   "home5.hero.ctaSecondary": "Discover Context Core",
   "home5.console.bar": "Claude · connected to your Context Core",
   "home5.console.foot": "Read-only, with the permissions each person already has",
-  "home5.trust": "Trusted by",
+  "home5.trust": "Clients using our solutions",
   "home5.services.kicker": "What we do",
   "home5.services.title": "Software, data and AI <span class=\"grad\">used every single day</span>",
   "home5.services.sub": "We solve concrete operational problems, with fixed scope and timeline. Every piece talks to the systems your company already has.",
@@ -213,6 +213,5 @@
   "home5.vid.cap": "Context Core in 38 seconds: where the answers come from and what the AI can't do.",
   "home5.vid.ver": "Read the video's text",
   "home5.vid.t10": "Context Core by Just Dev It.",
-  "home5.services.swipe": "Swipe to see all six services",
-  "home5.trust2": "Using Data Inmobiliaria"
+  "home5.services.swipe": "Swipe to see all six services"
 }

@@ -74,16 +74,19 @@
 .h8-trust li:hover img { opacity: .9; }
 .h8-trust .l-phc { height: 38px; } .h8-trust .l-contego { height: 19px; } .h8-trust .l-macal { height: 17px; } .h8-trust .l-copec { height: 19px; } .h8-trust .l-ameris { height: 21px; } .h8-trust .l-dlc { height: 32px; } .h8-trust .l-ese { height: 36px; }
 
-/* Segunda fila: empresas que usan Data Inmobiliaria, en una cinta que avanza sola (se detiene al pasar el mouse) */
-.h8-di { display: flex; align-items: center; gap: 14px 48px; margin-top: 18px; }
-.h8-di p { flex: none; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #5C6270; }
-.h8-di-pista { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.h8-di-cinta { display: flex; width: max-content; animation: cinta-di 270s linear infinite; }
-.h8-di-cinta img { height: 36px; width: auto; max-width: none; opacity: .5; }
-.h8-di:hover .h8-di-cinta { animation-play-state: paused; }
+/* Clientes: un título, los siete logos y dos cintas de marcas que avanzan en sentidos opuestos
+   (cada una se detiene al pasar el mouse y queda quieta con movimiento reducido) */
+.h8-trust { flex-direction: column; align-items: stretch; gap: 22px; }
+.h8-trust ul { margin-left: 0; justify-content: space-between; }
+.h8-di { display: grid; gap: 16px; width: 100%; }
+.h8-di-pista { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.h8-di-cinta { display: flex; width: max-content; animation: cinta-di 150s linear infinite; }
+.h8-di-cinta--rev { animation-direction: reverse; }
+.h8-di-cinta img { height: 34px; width: auto; max-width: none; opacity: .5; }
+.h8-di-pista:hover .h8-di-cinta { animation-play-state: paused; }
 @keyframes cinta-di { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .h8-di-cinta { animation: none; } .h8-di-pista { overflow-x: auto; } }
-@media (max-width: 640px) { .h8-di { flex-direction: column; align-items: flex-start; } .h8-di-pista { width: 100%; } .h8-di-cinta img { height: 30px; } }
+@media (max-width: 640px) { .h8-di { gap: 12px; } .h8-di-cinta img { height: 28px; } }
 
 /* ===== Por qué Context Core (oscuro): una idea corta y tres apoyos ===== */
 .ctx8-head { max-width: 46rem; margin-bottom: clamp(36px, 4.5vw, 56px); }

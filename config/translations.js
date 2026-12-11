@@ -48,8 +48,7 @@ const translations = {
         "e3c1": "[1] Oportunidades · CRM",
         "e3c2": "[2] Correo de ventas"
       },
-      "trust": "Han confiado en nosotros",
-      "trust2": "Usan Data Inmobiliaria",
+      "trust": "Clientes que usan nuestras soluciones",
       "man": {
         "kicker": "Por qué Context Core",
         "t1": "La IA no conoce tu empresa.",
@@ -807,7 +806,7 @@ const translations = {
         "e3c1": "[1] Opportunities · CRM",
         "e3c2": "[2] Sales inbox"
       },
-      "trust": "Trusted by",
+      "trust": "Clients using our solutions",
       "services": {
         "kicker": "What we do",
         "title": "Software, data and AI <span class=\"grad\">used every single day</span>",
@@ -1006,8 +1005,7 @@ const translations = {
         "cap": "Context Core in 38 seconds: where the answers come from and what the AI can't do.",
         "ver": "Read the video's text",
         "t10": "Context Core by Just Dev It."
-      },
-      "trust2": "Using Data Inmobiliaria"
+      }
     },
     // home5:fin
     // Meta tags y SEO - ENGLISH (USA/International)
