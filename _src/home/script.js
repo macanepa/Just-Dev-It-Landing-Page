@@ -244,9 +244,10 @@
     if(gesto!=="visor")return;
     var primero=s===0&&v===0,ultimo=s===grupos.length-1&&v===caps().length-1;
     if((d>0&&ultimo)||(d<0&&primero)){gesto="pagina";guiar(false);return}
-    e.preventDefault();guiar(true);if(ahora<bloqueo)return;
+    // Tras cada paso la rueda queda tomada hasta que se calma: la inercia de un trackpad no salta varios pasos
+    e.preventDefault();guiar(true);if(ahora<bloqueo){bloqueo=Math.max(bloqueo,ahora+140);return}
     acum+=d;if(Math.abs(acum)<40)return;
-    (acum>0?sig:ant)();acum=0;bloqueo=ahora+550},{passive:false});
+    (acum>0?sig:ant)();acum=0;bloqueo=ahora+450},{passive:false});
   visor.addEventListener("pointerleave",function(){gesto="";acum=0;guiar(false)});
   // La rueda fuera de la imagen también cuenta: si la página venía bajando, el gesto sigue siendo de la página
   addEventListener("wheel",function(e){if(!visor.contains(e.target)){ultima=Date.now();gesto="pagina"}},{passive:true,capture:true});
