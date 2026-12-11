@@ -252,3 +252,7 @@ textarea.form-input { min-height: 132px; resize: vertical; }
   .vid5-marco { border-radius: 16px; }
   .vid5-pie { flex-direction: column; gap: 10px; }
 }
+
+/* Enlaces legales del pie y del formulario */
+.footer-legal a, .form-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, .25); }
+.footer-legal a:hover, .form-note a:hover { color: var(--ink); }

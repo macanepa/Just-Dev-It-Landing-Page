@@ -539,6 +539,7 @@ const translations = {
         messagePlaceholder: "Cuéntanos sobre tu proyecto...",
         submitButton: "Enviar mensaje",
         note: "Solo usamos estos datos para responderte.",
+        privacy: "Política de privacidad",
         successTitle: "Recibimos tu mensaje",
         successBody: "Te escribimos al correo que dejaste. Si quieres adelantar la conversación, agenda una reunión.",
         messages: {
@@ -1297,6 +1298,7 @@ const translations = {
         messagePlaceholder: "Tell us about your project...",
         submitButton: "Send message",
         note: "We only use this information to reply to you.",
+        privacy: "Privacy policy",
         successTitle: "We got your message",
         successBody: "We will write to the email you left. If you want to move faster, book a meeting.",
         messages: {

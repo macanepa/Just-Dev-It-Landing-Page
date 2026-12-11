@@ -112,6 +112,7 @@ PIE = '''    <footer class="site-footer" role="contentinfo">
       </div>
       <div class="footer-bottom">
         <p>&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.</p>
+        <p class="footer-legal"><a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · <a href="/terminos/">Términos</a></p>
         <p>Hecho con 💜 en Chile</p>
       </div>
     </footer>
