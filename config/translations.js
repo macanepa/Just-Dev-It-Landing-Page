@@ -49,6 +49,7 @@ const translations = {
         "e3c2": "[2] Correo de ventas"
       },
       "trust": "Han confiado en nosotros",
+      "trust2": "Usan Data Inmobiliaria",
       "man": {
         "kicker": "Por qué Context Core",
         "t1": "La IA no conoce tu empresa.",
@@ -1005,7 +1006,8 @@ const translations = {
         "cap": "Context Core in 38 seconds: where the answers come from and what the AI can't do.",
         "ver": "Read the video's text",
         "t10": "Context Core by Just Dev It."
-      }
+      },
+      "trust2": "Using Data Inmobiliaria"
     },
     // home5:fin
     // Meta tags y SEO - ENGLISH (USA/International)
