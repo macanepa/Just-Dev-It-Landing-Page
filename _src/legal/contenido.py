@@ -21,7 +21,7 @@ PAGINAS = {
         "dek": "Qué datos personales tratamos, para qué y cómo ejercer tus derechos, en simple.",
         "secciones": [
             ("Quién es responsable de tus datos", f"""
-<p>El responsable de los datos personales que se tratan a través de este sitio es <strong>Just Dev It SpA</strong>, RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Sus representantes legales son Joaquín Espíldora y Matías Cánepa.</p>
+<p>El responsable de los datos personales que se tratan a través de este sitio es <strong>Just Dev It SpA</strong>, con domicilio en Las Condes, Santiago, Chile. Sus representantes legales son Joaquín Espíldora y Matías Cánepa.</p>
 <p>Para cualquier consulta o solicitud sobre tus datos personales, escríbenos a <a href="mailto:{CORREO}">{CORREO}</a>. Es el canal que usamos para recibir y responder las solicitudes de los titulares.</p>
 <p>Esta política aplica a justdev.it y a la relación con nuestros clientes, proveedores y contactos. Data Inmobiliaria, nuestro producto, tiene su propia <a href="https://datainmobiliaria.cl/privacidad" target="_blank" rel="noopener">política de privacidad</a>.</p>"""),
             ("Qué datos tratamos y de dónde vienen", """
@@ -127,7 +127,7 @@ PAGINAS = {
         "dek": "Las reglas para usar este sitio. Los proyectos que contratas se rigen por su propuesta y su contrato.",
         "secciones": [
             ("Quién está detrás del sitio", f"""
-<p>justdev.it es el sitio de <strong>Just Dev It SpA</strong>, RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Puedes escribirnos a <a href="mailto:{CORREO}">{CORREO}</a>. Al usar el sitio aceptas estos términos.</p>"""),
+<p>justdev.it es el sitio de <strong>Just Dev It SpA</strong>, con domicilio en Las Condes, Santiago, Chile. Puedes escribirnos a <a href="mailto:{CORREO}">{CORREO}</a>. Al usar el sitio aceptas estos términos.</p>"""),
             ("Para qué es este sitio", """
 <p>Este sitio presenta nuestros servicios y publica artículos técnicos. Lo que contratas con nosotros se rige por la propuesta y el contrato de cada proyecto, que mandan sobre cualquier descripción general de este sitio.</p>
 <p>Los artículos del blog son información general. No son asesoría legal, tributaria ni financiera: si un artículo toca una ley o una norma, revisa tu caso con un profesional antes de decidir.</p>"""),

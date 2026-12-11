@@ -600,7 +600,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · RUT 77.868.183-8 · Las Condes, Santiago, Chile. Todos los derechos reservados.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. Todos los derechos reservados.",
         credits: "Hecho con 💜 en Chile"
       }
     },
@@ -1360,7 +1360,7 @@ const translations = {
       },
 
       bottom: {
-        copyright: "&copy; 2026 Just Dev It SpA · Chilean tax ID (RUT) 77.868.183-8 · Las Condes, Santiago, Chile. All rights reserved.",
+        copyright: "&copy; 2026 Just Dev It SpA · Las Condes, Santiago, Chile. All rights reserved.",
         credits: "Made with 💜 in Chile"
       }
     },

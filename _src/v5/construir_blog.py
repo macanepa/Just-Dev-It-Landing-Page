@@ -80,7 +80,7 @@ SERV = {
     "mineria": ("/industrias/mineria/", "Minería", "Datos de aguas, concesiones y operación para la industria minera."),
     "caso": ("/casos/data-inmobiliaria/", "Caso Data Inmobiliaria", "Nuestra plataforma de datos inmobiliarios con IA, en producción."),
 }
-ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Just Dev It", "legalName": "Just Dev It SpA", "taxID": "77.868.183-8",
+ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Just Dev It", "legalName": "Just Dev It SpA",
        "foundingDate": "2023", "url": f"{BASE}/", "logo": f"{BASE}/assets/images/Desktop/logo-principal-blanco.svg",
        "address": {"@type": "PostalAddress", "addressLocality": "Las Condes", "addressRegion": "Región Metropolitana", "addressCountry": "CL"}}
 WHATSAPP = "https://wa.me/56994545281?text=Hola%2C%20le%C3%AD%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20cotizar%20un%20proyecto"
