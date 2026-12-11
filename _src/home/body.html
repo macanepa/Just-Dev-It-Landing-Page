@@ -158,27 +158,63 @@
         </div>
       </section>
 
-      <!-- ===== DATA INMOBILIARIA ===== -->
-      <section class="sec di5" id="data-inmobiliaria" aria-labelledby="di-title">
+      <!-- ===== DATA INMOBILIARIA: el producto estrella (oscuro) ===== -->
+      <section class="sec di8" id="data-inmobiliaria" aria-labelledby="di-title">
         <div class="wrap">
-          <div class="sec-head rv">
+          <div class="sec-head">
             <div>
               <p class="kicker"><b>02</b><span data-i18n="home5.di.kicker">Producto propio</span></p>
               <h2 class="sec-title" id="di-title" data-i18n-html="home5.di.title">Data Inmobiliaria, <span class="grad">la prueba en producción</span></h2>
             </div>
-            <p class="sec-sub" data-i18n="home5.di.sub">Nuestra plataforma de datos del mercado inmobiliario chileno, con conector de IA para Claude y ChatGPT. La diseñamos, la construimos y la operamos: es lo mismo que hacemos para tu empresa.</p>
+            <p class="sec-sub rv" data-i18n="home5.di.sub">Nuestra plataforma de datos del mercado inmobiliario chileno. La diseñamos, la construimos y la operamos: es lo mismo que hacemos para tu empresa.</p>
           </div>
 
-          <div class="di5-stage">
-            <figure class="di5-frame di5-frame--main rv" style="margin:0">
-              <div class="di5-bar" aria-hidden="true"><i></i><i></i><i></i><span>datainmobiliaria.cl</span></div>
-              <img src="assets/images/di/di-home.webp" srcset="assets/images/di/di-home-720.webp 720w, assets/images/di/di-home.webp 1440w" sizes="(max-width: 1120px) calc(100vw - 2 * var(--pad)), 1080px" alt="Inicio de Data Inmobiliaria con el buscador de direcciones, barrios y comunas" width="1440" height="900" loading="lazy" decoding="async" />
-            </figure>
-            <figure class="di5-frame di5-frame--side rv" style="margin:0">
-              <div class="di5-bar" aria-hidden="true"><i></i><i></i><i></i><span data-i18n="home5.di.sideBar">Conector de IA</span></div>
-              <img src="assets/images/di/di-conector-720.webp" srcset="assets/images/di/di-conector-720.webp 720w, assets/images/di/di-conector.webp 1440w" sizes="(max-width: 960px) 50vw, 480px" alt="Página del conector de IA de Data Inmobiliaria para Claude y ChatGPT" width="720" height="450" loading="lazy" decoding="async" />
-            </figure>
-            <div class="di5-chip" aria-hidden="true"><span class="ico">AI</span><span><span data-i18n="home5.di.chip">Pregúntale en palabras simples</span><small>Claude · ChatGPT</small></span></div>
+          <!-- el mapa: isócronas, estadísticas y la nube de datos -->
+          <figure class="di8-mapa rv">
+            <div class="di8-bar" aria-hidden="true"><i></i><i></i><i></i><span>datainmobiliaria.cl/reports/mapa</span></div>
+            <img src="assets/images/di/di-mapa-isocrona.webp" srcset="assets/images/di/di-mapa-isocrona-800.webp 800w, assets/images/di/di-mapa-isocrona.webp 1568w" sizes="(max-width: 1120px) calc(100vw - 2 * var(--pad)), 1240px" alt="Mapa de Data Inmobiliaria con una isócrona de 10 minutos caminando en el centro de Santiago, cientos de propiedades marcadas y las estadísticas de precio por metro cuadrado de la zona" width="1568" height="898" loading="lazy" decoding="async" />
+            <span class="di8-tag di8-tag--iso" aria-hidden="true"><b></b><span data-i18n="home5.di.tagIso">Isócrona: 10 min caminando</span></span>
+            <span class="di8-tag di8-tag--est" aria-hidden="true"><b></b><span data-i18n="home5.di.tagEst">Estadísticas de la zona al instante</span></span>
+          </figure>
+          <ul class="di8-feats" role="list">
+            <li class="rv"><span class="di8-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></span><div><h3 data-i18n="home5.di.f1t">Isócronas</h3><p data-i18n="home5.di.f1">Lo que queda a 10 minutos caminando o en auto, dibujado sobre el mapa.</p></div></li>
+            <li class="rv"><span class="di8-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19h16"/><path d="M7 16V9M12 16V5M17 16v-4"/></svg></span><div><h3 data-i18n="home5.di.f2t">Estadísticas</h3><p data-i18n="home5.di.f2">Promedio, mediana y dispersión del UF/m² de cualquier zona que marques.</p></div></li>
+            <li class="rv"><span class="di8-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="8" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="9" r="1.6"/><circle cx="8" cy="15" r="1.6"/><circle cx="15" cy="14" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></span><div><h3 data-i18n="home5.di.f3t">Nube de datos</h3><p data-i18n="home5.di.f3">Ventas inscritas, oferta publicada y catastro del SII en una sola capa.</p></div></li>
+          </ul>
+
+          <div class="di8-duo">
+            <!-- el chat -->
+            <article class="di8-card rv">
+              <p class="di8-k" data-i18n="home5.di.chatK">Chat de Data Inmobiliaria</p>
+              <h3 class="di8-h" data-i18n="home5.di.chatT">Pregúntale al mercado en tus palabras</h3>
+              <p class="di8-p" data-i18n="home5.di.chatP2">Escribes como le preguntarías a un colega y responde con las compraventas inscritas, el catastro y la oferta publicada.</p>
+              <div class="di8-chat" aria-label="Ejemplo del chat de Data Inmobiliaria" role="img">
+                <div class="di8-chat-top"><svg viewBox="0 0 128 131" aria-hidden="true" focusable="false"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg><span data-i18n="home5.di.chatK">Chat de Data Inmobiliaria</span></div>
+                <div class="di8-q" data-i18n="home5.di.chatQ">¿Cuánto ha subido el m² de los departamentos en Providencia desde el 2000?</div>
+                <div class="di8-paso" aria-hidden="true"><i></i><span data-i18n="home5.di.chatP">Revisando compraventas inscritas</span></div>
+                <div class="di8-a">
+                  <strong>+153%</strong>
+                  <p data-i18n-html="home5.di.chatA">en UF/m², o sea, descontada la inflación: la mediana pasó de <b>29,7 a 75,0 UF/m²</b> entre 2000 y 2025.</p>
+                  <small data-i18n="home5.di.chatF">Departamentos vendidos en Providencia con compraventas inscritas: 323 ventas en 2000 y 1.929 en 2025.</small>
+                </div>
+              </div>
+            </article>
+            <!-- el conector: un Context Core inmobiliario -->
+            <article class="di8-card di8-card--cc rv">
+              <p class="di8-k" data-i18n="home5.di.ccK">Conector de IA</p>
+              <h3 class="di8-h" data-i18n="home5.di.ccT">Un Context Core inmobiliario</h3>
+              <p class="di8-p" data-i18n="home5.di.ccP">Es lo mismo que construimos para empresas, con los datos del mercado: conectas Claude, ChatGPT o Gemini a Data Inmobiliaria y le preguntas por tasaciones, precios y comparables. Responde con los datos oficiales y dice de dónde salen.</p>
+              <div class="di8-flujo" aria-hidden="true">
+                <div class="di8-col"><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div>
+                <i class="di8-linea"></i>
+                <div class="di8-nodo"><svg viewBox="0 0 128 131" aria-hidden="true" focusable="false"><polygon points="14.65 12.01 0 26.67 28.43 55.09 38.68 65.34 28.43 75.89 0 104.32 14.65 118.97 43.08 90.55 53.33 79.99 57.73 75.89 63.88 69.74 67.98 65.34 63.88 61.24 57.73 55.09 53.33 50.69 43.08 40.44 14.65 12.01"/><polygon points="72.67 0 51.87 0 51.87 40.44 62.12 50.69 66.52 55.09 72.67 61.24 76.77 65.34 72.67 69.74 66.52 75.89 62.12 79.99 51.87 90.55 51.87 130.98 72.67 130.98 72.67 90.55 101.1 118.97 115.75 104.32 87.33 75.89 127.76 75.89 127.76 55.09 87.33 55.09 115.75 26.67 101.1 12.01 72.67 40.44 72.67 0"/></svg><b>Data Inmobiliaria</b><small data-i18n="home5.di.ccNodo">Context Core inmobiliario</small></div>
+                <i class="di8-linea"></i>
+                <div class="di8-col"><span data-i18n="home5.di.src1">SII</span><span data-i18n="home5.di.src2">Conservadores</span><span data-i18n="home5.di.src3">Portales</span></div>
+              </div>
+              <figure class="di8-shot">
+                <img src="assets/images/di/di-conector-ia-720.webp" srcset="assets/images/di/di-conector-ia-720.webp 720w, assets/images/di/di-conector-ia.webp 1440w" sizes="(max-width: 960px) 100vw, 560px" alt="Página del conector de IA de Data Inmobiliaria: pregúntale por cualquier propiedad, como si hablaras con un experto" width="720" height="430" loading="lazy" decoding="async" />
+              </figure>
+            </article>
           </div>
 
           <div class="di5-stats">

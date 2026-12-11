@@ -198,9 +198,9 @@ textarea.form-input { min-height: 132px; resize: vertical; }
 
 /* ===== Secciones claras: la hoja blanca que alterna con el fondo oscuro ===== */
 .sec-claro {
-  --ink: #0B0B14; --ink-2: #3F4354; --ink-3: #4B5163; --ink-4: #6B7280;
+  --ink: #0B0B14; --ink-2: #3F4354; --ink-3: #4B5163; --ink-4: #5C6270;
   --line: rgba(11, 11, 20, .08); --line-2: rgba(11, 11, 20, .14);
-  --gr-l: #05806F; --pu-l: #7B4A86;
+  --gr-l: #04705F; --pu-l: #7B4A86;
   --grad: linear-gradient(110deg, #6D28D9 0%, #9B61A4 42%, #0891B2 78%, #04C7AA 100%);
   background: #F6F5F1; color: var(--ink-3); border-radius: clamp(24px, 3vw, 44px); isolation: isolate;
 }
