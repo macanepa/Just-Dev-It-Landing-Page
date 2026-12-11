@@ -133,13 +133,13 @@ Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos
 
 Nuestra plataforma de datos del mercado inmobiliario chileno. La diseñamos, la construimos y la operamos: es lo mismo que hacemos para tu empresa.
 
+### El mercado, sobre el mapa
+
+Marcas una isócrona y tienes al instante sus estadísticas y cada propiedad que cae dentro, con ventas, oferta y catastro.
+
 ### Todo lo de una propiedad, en una ficha
 
 Buscas por dirección o por rol y ves lo que dicen el SII, los Conservadores y los portales sobre ella, junto al mercado de la zona.
-
-### El mercado, sobre el mapa
-
-Marcas una zona o una isócrona y tienes sus estadísticas al instante, con la nube de ventas, oferta y catastro.
 
 ### Pregúntale en tus palabras
 
@@ -269,7 +269,7 @@ Ingeniero Civil (U. de los Andes), ex Penta Vida. Especialista en gestión de in
 
 CTO & Co-Fundador
 
-Ingeniero Civil, Magíster en Ciencias de la Computación. Profesor Big Data UANDES. Experto en data engineering, IA aplicada y arquitectura cloud AWS/Azure.
+Ingeniero Civil, Magíster en Ciencias de la Ingeniería. Profesor Big Data UANDES. Experto en data engineering, IA aplicada y arquitectura cloud AWS/Azure.
 
 07 Desde el blog
 
@@ -3361,7 +3361,7 @@ La ficha es la página de un inmueble en Data Inmobiliaria: buscas por comuna y 
 
 Desde la ficha puedes guardar la propiedad en Mi espacio, exportarla a Excel o compartir un enlace que se abre sin iniciar sesión. La tasación estimada de arriba entrega un valor y un arriendo estimados, que sirven como referencia automática y no reemplazan una tasación formal.
 
-La pestaña Propiedad de la ficha. La dirección va desenfocada.
+La pestaña Propiedad de la ficha, con la dirección y el rol de ejemplo.
 
 ## El rol y el destino: cómo se identifica una propiedad
 
