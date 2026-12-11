@@ -206,15 +206,15 @@
     if(!img){foco.classList.remove("on");return}
     var W=visor.clientWidth,H=visor.clientHeight,ar=img.getAttribute("height")/img.getAttribute("width"),iw=W,ih=W*ar;
     var x=f[1],y=f[2],w=f[3],h=f[4],sc,tx,ty;
-    if(w>=.999&&h>=.999){sc=Math.min(W/iw,H/ih)}
+    if(w>=.999){sc=Math.min(W/iw,H/(h*ih))}  // vista general: cabe completa, sin anillo
     else if(modo==="pagina"){sc=Math.max(1,H/ih);}
-    else if(modo==="mezcla"){var base=Math.max(1,H/ih),fit=Math.min(W*.92/(w*iw),H*.88/(h*ih));sc=Math.max(base,Math.min(fit,base*1.4));}
+    else if(modo==="mezcla"){var base=Math.max(1,H/ih),fit=Math.min(W*.92/(w*iw),H*.88/(h*ih)),tope=f.length>5?f[5]:1.4;sc=Math.max(base,Math.min(fit,base*tope));}
     else{sc=Math.min(W*.9/(w*iw),H*.86/(h*ih));sc=Math.max(Math.min(sc,2.1),H/ih>1?H/ih:1)}
     tx=W/2-(x+w/2)*iw*sc;ty=H/2-(y+h/2)*ih*sc;
     var aw=iw*sc,ah=ih*sc;
     tx=aw<=W?(W-aw)/2:Math.min(0,Math.max(W-aw,tx));ty=ah<=H?(H-ah)/2:Math.min(0,Math.max(H-ah,ty));
     img.style.transform="translate("+tx.toFixed(1)+"px,"+ty.toFixed(1)+"px) scale("+sc.toFixed(4)+")";
-    var entero=w>=.999&&h>=.999;
+    var entero=w>=.999;
     foco.classList.toggle("on",!entero);
     if(!entero){var p=6;foco.style.left=(tx+x*aw-p).toFixed(1)+"px";foco.style.top=(ty+y*ah-p).toFixed(1)+"px";foco.style.width=(w*aw+2*p).toFixed(1)+"px";foco.style.height=(h*ah+2*p).toFixed(1)+"px"}
   }
