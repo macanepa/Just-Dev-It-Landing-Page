@@ -1589,7 +1589,7 @@ Procesamiento de datos a escala con Python para limpiar, deduplicar y cruzar mil
 
 ### Plataforma web
 
-Mapa, ficha de cada propiedad, normativa urbana y avisos del mercado, con un plan gratis de uso personal en datainmobiliaria.cl.
+Mapa, ficha de cada propiedad, normativa urbana y avisos del mercado, con un plan gratuito y planes pagados en datainmobiliaria.cl.
 
 ### Chat con IA
 
@@ -1645,7 +1645,7 @@ Una plataforma a medida, Python y procesamiento de datos a escala para los pipel
 
 ### ¿Data Inmobiliaria es gratis?
 
-Se usa gratis con registro, en un plan de uso personal. Lo que se paga es la escala y el uso de la IA: chat, conector y API. El detalle está en la página de planes de datainmobiliaria.cl.
+Tiene un plan gratuito y planes pagados. El detalle está en la página de planes de datainmobiliaria.cl.
 
 ### ¿Pueden construir una plataforma de datos así para mi empresa?
 
@@ -1696,7 +1696,7 @@ Destacado Caso técnico · MCP Cómo construimos el conector de IA de Data Inmob
 
 Filtrar artículos por temaTodos24 IA y agentes7 Datos12 Automatización5
 
-Data Inmobiliaria · Guía de la ficha Cómo leer la ficha de una propiedad: rol, avalúo fiscal, calidad SII y ventas inscritas Rol, avalúo fiscal, contribuciones, calidad de construcción, ventas inscritas y normativa: qué significa cada dato de la ficha y cómo usarlo. 11 min de lectura Energía · Datos Cómo bajar los costos marginales del Coordinador Eléctrico Nacional con Python Qué entrega la API del SIP, cómo pedir la llave, qué endpoints de costo marginal están vigentes a diciembre de 2026 y un script en Python con paginación y reintentos. 11 min de lectura IA · Facturas electrónicas Extraer datos de facturas en Chile: primero el XML del DTE, después la IA Antes de pasarle un PDF a un modelo, lee el XML que el SII ya exige: trae los datos separados y firmados. La IA queda para lo que no lo tiene. 10 min de lectura Data Inmobiliaria · Valor de una propiedad Cómo saber cuánto vale tu departamento con comparables de venta y el UF/m² de tu zona Comparables inscritos en el Conservador, una zona bien elegida y una lectura correcta del UF/m²: así se estima el valor de una propiedad con datos, y esto es lo que no reemplaza. 10 min de lectura IA · Protección de datos Evaluación de impacto (EIPD) de un proyecto de IA según la Ley 21.719, con plantilla Cuándo la exige la Ley 21.719, qué debe contener, qué riesgos propios de la IA revisar y una plantilla aplicada a un asistente sobre datos de clientes. 11 min de lectura Data Inmobiliaria · Conector de IA Cómo preguntarle a Claude, ChatGPT o Gemini por una propiedad con el conector de Data Inmobiliaria Qué es el conector, cómo se conecta, qué preguntas sirven según tu trabajo y cómo revisar cada cifra que te entrega la IA. 8 min de lectura Finanzas · Conciliación Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco Qué es el RCV, cómo se descarga, qué llaves sirven para calzarlo con los abonos del banco y qué hacer con lo que no calza solo. 11 min de lectura Data Inmobiliaria · Usos por perfil Para qué sirve Data Inmobiliaria según tu perfil: siete usos con ejemplos Corredores, tasadores, inversionistas, propietarios, abogados, inmobiliarias, bancos y fondos: qué pregunta resuelve cada uno y con qué parte de la plataforma. 9 min de lectura Automatización · MEE de la DGA Monitoreo de extracciones efectivas: cómo transmitir a la DGA por la API, paso a paso Estándares y frecuencias, registro del centro de control y la API del MEE, con las reglas de reenvío que pueden bloquear tus envíos. 11 min de lectura Data Inmobiliaria · Fuentes de datos Data Inmobiliaria o buscar los datos por tu cuenta: qué ganas al tenerlos en un solo lugar Catastro, compraventas, oferta y normativa juntos, frente a consultar el SII, el Conservador y los portales por separado: ventajas que puedes comprobar y límites que conviene conocer. 8 min de lectura Energía · Regulación Qué tiene que informar un PMGD al Coordinador Eléctrico y cómo automatizarlo El informe de operación mensual, las medidas a la PRMTE y lo anual, artículo por artículo, con lo que pide la guía del Coordinador para cargar el IOM y cómo armarlo con los datos de tu planta. 11 min de lectura Datos · Registros públicos Cómo seguir las empresas nuevas de Chile con los datos abiertos del Registro de Empresas y Sociedades y el Diario Oficial Qué trae cada fuente, por qué ninguna es el total por sí sola, cómo se cruzan en una serie mensual y qué límites legales tiene ese dato. 11 min de lectura Datos · Compraventas Cómo leer una compraventa inscrita en Chile: fojas, precio en UF y ventas conjuntas La inscripción en el Conservador, fojas, número y año, el precio en UF, las ventas conjuntas y el rezago, para comparar precios sin errores. 10 min de lectura Datos · GIS Zonificación del plan regulador en GIS: dónde hay capas en Chile y cómo usarlas Capas del MINVU por API, reproyección, normas de cada zona y cruce con predios, con el Certificado de Informaciones Previas como límite. 11 min de lectura IA · Context Core Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control Subir archivos, RAG o un conector MCP: qué riesgo tiene cada camino y cómo se hace con permisos, trazabilidad y los datos en tu entorno. 4 min de lectura IA · MCP Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura Cómo un servidor MCP le da a Claude o ChatGPT acceso controlado a tus datos, sin copiarlos y con cada consulta registrada. 7 min de lectura Web scraping · Datos Web scraping a escala en Chile: arquitectura, legalidad y costos Arquitectura, legalidad y costos reales para extraer datos públicos de forma resiliente. 5 min de lectura LegalTech · RPA Automatización del Poder Judicial (PJUD): carga de demandas y exhortos Carga de demandas y exhortos en la Oficina Judicial Virtual, con validación de duplicados y de RUT. 5 min de lectura IA · Cumplimiento Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa Solo lectura, datos en tu entorno, trazabilidad y minimización: qué pide la ley y cómo se diseña la arquitectura. 5 min de lectura Energía · RPA Automatización para generadoras: reportería al Coordinador Eléctrico Nacional Costos marginales, operación programada y generación desde la API oficial del Coordinador, en un reporte diario trazable. 5 min de lectura Finanzas · Datos Consolidación financiera multi-sociedad: del Excel al dashboard De la planilla mensual a un dashboard único, con ERPs distintos y sin cambiar tu sistema. 5 min de lectura Datos · Minería y energía Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial Solicitudes, restricciones y patentes publicadas en el Diario Oficial, en una base consultable. 6 min de lectura IA · RAG RAG sobre tus documentos internos: respuestas de IA con cita a la fuente Asistentes de IA que responden sobre tus documentos internos y citan la fuente de cada respuesta. 7 min de lectura Datos · Ingeniería Pipeline de datos a medida: integrar SII, Conservador de Bienes Raíces y oferta de mercado Catastro del SII, Conservador de Bienes Raíces y oferta de mercado en una sola base consultable con IA. 6 min de lectura
+Data Inmobiliaria · Guía de la ficha Cómo leer la ficha de una propiedad: rol, avalúo fiscal, calidad SII y ventas inscritas Rol, avalúo fiscal, contribuciones, calidad de construcción, ventas inscritas y normativa: qué significa cada dato de la ficha y cómo usarlo. 11 min de lectura Energía · Datos Cómo bajar los costos marginales del Coordinador Eléctrico Nacional con Python Qué entrega la API del SIP, cómo pedir la llave, qué endpoints de costo marginal están vigentes a diciembre de 2026 y un script en Python con paginación y reintentos. 11 min de lectura IA · Facturas electrónicas Extraer datos de facturas en Chile: primero el XML del DTE, después la IA Antes de pasarle un PDF a un modelo, lee el XML que el SII ya exige: trae los datos separados y firmados. La IA queda para lo que no lo tiene. 10 min de lectura Data Inmobiliaria · Valor de una propiedad Cómo saber cuánto vale tu departamento con comparables de venta y el UF/m² de tu zona Comparables inscritos en el Conservador, una zona bien elegida y una lectura correcta del UF/m²: así se estima el valor de una propiedad con datos, y esto es lo que no reemplaza. 10 min de lectura IA · Protección de datos Evaluación de impacto (EIPD) de un proyecto de IA según la Ley 21.719, con plantilla Cuándo la exige la Ley 21.719, qué debe contener, qué riesgos propios de la IA revisar y una plantilla aplicada a un asistente sobre datos de clientes. 11 min de lectura Data Inmobiliaria · Conector de IA Cómo preguntarle a Claude, ChatGPT o Gemini por una propiedad con el conector de Data Inmobiliaria Qué es el conector, cómo se conecta, qué preguntas sirven según tu trabajo y cómo revisar cada cifra que te entrega la IA. 7 min de lectura Finanzas · Conciliación Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco Qué es el RCV, cómo se descarga, qué llaves sirven para calzarlo con los abonos del banco y qué hacer con lo que no calza solo. 11 min de lectura Data Inmobiliaria · Usos por perfil Para qué sirve Data Inmobiliaria según tu perfil: siete usos con ejemplos Corredores, tasadores, inversionistas, propietarios, abogados, inmobiliarias, bancos y fondos: qué pregunta resuelve cada uno y con qué parte de la plataforma. 9 min de lectura Automatización · MEE de la DGA Monitoreo de extracciones efectivas: cómo transmitir a la DGA por la API, paso a paso Estándares y frecuencias, registro del centro de control y la API del MEE, con las reglas de reenvío que pueden bloquear tus envíos. 11 min de lectura Data Inmobiliaria · Fuentes de datos Data Inmobiliaria o buscar los datos por tu cuenta: qué ganas al tenerlos en un solo lugar Catastro, compraventas, oferta y normativa juntos, frente a consultar el SII, el Conservador y los portales por separado: ventajas que puedes comprobar y límites que conviene conocer. 7 min de lectura Energía · Regulación Qué tiene que informar un PMGD al Coordinador Eléctrico y cómo automatizarlo El informe de operación mensual, las medidas a la PRMTE y lo anual, artículo por artículo, con lo que pide la guía del Coordinador para cargar el IOM y cómo armarlo con los datos de tu planta. 11 min de lectura Datos · Registros públicos Cómo seguir las empresas nuevas de Chile con los datos abiertos del Registro de Empresas y Sociedades y el Diario Oficial Qué trae cada fuente, por qué ninguna es el total por sí sola, cómo se cruzan en una serie mensual y qué límites legales tiene ese dato. 11 min de lectura Datos · Compraventas Cómo leer una compraventa inscrita en Chile: fojas, precio en UF y ventas conjuntas La inscripción en el Conservador, fojas, número y año, el precio en UF, las ventas conjuntas y el rezago, para comparar precios sin errores. 10 min de lectura Datos · GIS Zonificación del plan regulador en GIS: dónde hay capas en Chile y cómo usarlas Capas del MINVU por API, reproyección, normas de cada zona y cruce con predios, con el Certificado de Informaciones Previas como límite. 11 min de lectura IA · Context Core Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control Subir archivos, RAG o un conector MCP: qué riesgo tiene cada camino y cómo se hace con permisos, trazabilidad y los datos en tu entorno. 4 min de lectura IA · MCP Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura Cómo un servidor MCP le da a Claude o ChatGPT acceso controlado a tus datos, sin copiarlos y con cada consulta registrada. 7 min de lectura Web scraping · Datos Web scraping a escala en Chile: arquitectura, legalidad y costos Arquitectura, legalidad y costos reales para extraer datos públicos de forma resiliente. 5 min de lectura LegalTech · RPA Automatización del Poder Judicial (PJUD): carga de demandas y exhortos Carga de demandas y exhortos en la Oficina Judicial Virtual, con validación de duplicados y de RUT. 5 min de lectura IA · Cumplimiento Cómo cumplir la Ley 21.719 al conectar IA a los datos de tu empresa Solo lectura, datos en tu entorno, trazabilidad y minimización: qué pide la ley y cómo se diseña la arquitectura. 5 min de lectura Energía · RPA Automatización para generadoras: reportería al Coordinador Eléctrico Nacional Costos marginales, operación programada y generación desde la API oficial del Coordinador, en un reporte diario trazable. 5 min de lectura Finanzas · Datos Consolidación financiera multi-sociedad: del Excel al dashboard De la planilla mensual a un dashboard único, con ERPs distintos y sin cambiar tu sistema. 5 min de lectura Datos · Minería y energía Datos de derechos de aprovechamiento de aguas a partir del Diario Oficial Solicitudes, restricciones y patentes publicadas en el Diario Oficial, en una base consultable. 6 min de lectura IA · RAG RAG sobre tus documentos internos: respuestas de IA con cita a la fuente Asistentes de IA que responden sobre tus documentos internos y citan la fuente de cada respuesta. 7 min de lectura Datos · Ingeniería Pipeline de datos a medida: integrar SII, Conservador de Bienes Raíces y oferta de mercado Catastro del SII, Conservador de Bienes Raíces y oferta de mercado en una sola base consultable con IA. 6 min de lectura
 
 Conversemos
 
@@ -2156,7 +2156,7 @@ En resumen
 
 El conector es un servidor MCP (Model Context Protocol) público, en mcp.datainmobiliaria.cl. MCP es el estándar abierto que usan Claude y ChatGPT para conectarse con datos y sistemas externos: el servidor ofrece un conjunto de herramientas y el modelo decide cuál usar para responder cada pregunta.
 
-Para usarlo, la persona agrega la dirección del conector en Claude o en ChatGPT y entra con su cuenta de Data Inmobiliaria. Desde ahí pregunta por una dirección, una comuna o un tipo de propiedad: cuánto se transó, a qué precio por metro cuadrado, qué dice la normativa del terreno o cuál es su valor estimado. El plan gratuito trae un cupo de regalo para probarlo y los planes pagados lo habilitan todos los días.
+Para usarlo, la persona agrega la dirección del conector en Claude o en ChatGPT y entra con su cuenta de Data Inmobiliaria. Desde ahí pregunta por una dirección, una comuna o un tipo de propiedad: cuánto se transó, a qué precio por metro cuadrado, qué dice la normativa del terreno o cuál es su valor estimado. Data Inmobiliaria tiene un plan gratuito y planes pagados.
 
 ## La arquitectura, en cuatro capas
 
@@ -2214,7 +2214,7 @@ Sí. MCP es un estándar abierto y el conector funciona con Claude y con ChatGPT
 
 ### ¿El conector es gratis?
 
-Para usarlo necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo; con un plan de pago se usa todos los días.
+Para usarlo necesitas una cuenta de Data Inmobiliaria. Data Inmobiliaria tiene un plan gratuito y planes pagados; el detalle está en datainmobiliaria.cl.
 
 ### ¿Pueden construir algo así con los datos de mi empresa?
 
@@ -3359,7 +3359,7 @@ Las ventas de la propiedad son las compraventas inscritas en el Conservador de B
 
 En la captura de arriba, la misma propiedad de 111 m² tiene una compraventa inscrita en abril de 2012 por UF 5.101 (45,95 UF/m²) y otra en junio de 2013 por UF 6.100 (54,95 UF/m²). La última muestra a cuánto se transó en esa fecha; para el precio de hoy, compárala con las ventas recientes de la zona.
 
-En los planes pagados, cada venta con detalle muestra además el tipo de operación, la forma de pago, la inscripción (fojas, número y año), la escritura (fecha y repertorio) y cuántos vendedores y compradores hubo y en qué proporción.
+Cada venta con detalle muestra además el tipo de operación, la forma de pago, la inscripción (fojas, número y año), la escritura (fecha y repertorio) y cuántos vendedores y compradores hubo y en qué proporción.
 
 ## Copropiedad y bien común: el edificio completo
 
@@ -3487,7 +3487,7 @@ En resumen
 - Inversionistas e inmobiliarias comparan zonas en el mapa con isócronas y estadísticas, y revisan cuánto permite construir cada terreno.
 - Los abogados ubican la inscripción de cada compraventa antes de pedir copias al Conservador; la plataforma no muestra hipotecas ni gravámenes.
 - Bancos y fondos siguen zonas guardadas en Mi espacio, preguntan desde Claude, ChatGPT o Gemini y llevan los datos a sus sistemas por API.
-- Hay un plan gratuito de uso personal; el uso profesional, el chat y el conector van en los planes pagados.
+- Hay un plan gratuito y planes pagados.
 
 ## Las piezas de Data Inmobiliaria, en una línea cada una
 
@@ -3501,7 +3501,7 @@ Data Inmobiliaria tiene estas piezas, que se combinan según lo que necesites:
 - Chat de Data Inmobiliaria: le escribes en tus palabras y responde con los datos de la plataforma.
 - Conector de IA: conectas Claude, ChatGPT o Gemini y le preguntas desde tu propio asistente. Lee también lo que guardaste en Mi espacio.
 
-Hay un plan gratuito de uso personal, para quien busca o evalúa una propiedad para sí mismo. El uso profesional, el chat y el conector van en los planes pagados, que además traen más uso. El detalle está en Planes y precios de datainmobiliaria.cl . Las empresas tienen también API e integración con sus herramientas de análisis.
+Hay un plan gratuito y planes pagados. El detalle está en Planes y precios de datainmobiliaria.cl . Las empresas tienen también API e integración con sus herramientas de análisis.
 
 ## Corredores: un precio de publicación que puedes defender
 
@@ -3516,7 +3516,7 @@ A un corredor, Data Inmobiliaria le sirve para fijar el precio de publicación c
 Para un tasador, la plataforma acorta la búsqueda de comparables y deja las normas del terreno listas para copiar al informe.
 
 - Pregunta que resuelve: ¿qué ventas comparables respaldan el valor y qué normas urbanísticas tiene el terreno?
-- Qué usa: la ficha, con la clase, la calidad, el año y la superficie neta del SII y, en los planes pagados, el detalle de cada venta; la pestaña Mercado con filtros de destino, superficie y período; el bloque Normas para tasar y las zonas comparadas del mapa.
+- Qué usa: la ficha, con la clase, la calidad, el año y la superficie neta del SII y el detalle de cada venta; la pestaña Mercado con filtros de destino, superficie y período; el bloque Normas para tasar y las zonas comparadas del mapa.
 - Ejemplo: para tasar una casa de 140 m² en Maipú, armas la muestra en Mercado: destino habitacional, 1.000 metros, superficie dentro del 30% hacia arriba y hacia abajo, tres años y mediana, con las ventas atípicas fuera. Abres las más cercanas para revisar que su calidad y su año se parezcan a los de la casa. Copias Normas para tasar al informe y lo contrastas con el Certificado de Informaciones Previas. Si el sector cambia de un lado a otro de una avenida, dibujas una zona a cada lado y comparas sus medianas.
 
 El valor estimado de la ficha es una referencia automática y no reemplaza el informe de un tasador.
@@ -3537,7 +3537,7 @@ Con la misma ficha, un corredor arma comparables para fijar un precio y un aboga
 
 ## Propietarios que quieren vender o arrendar
 
-Si tienes una propiedad y quieres venderla o arrendarla, Data Inmobiliaria te da una referencia de precio con datos oficiales antes de hablar con un corredor o publicar. Para esto alcanza el plan gratuito de uso personal.
+Si tienes una propiedad y quieres venderla o arrendarla, Data Inmobiliaria te da una referencia de precio con datos oficiales antes de hablar con un corredor o publicar.
 
 - Pregunta que resuelve: ¿cuánto vale mi propiedad, en cuánto podría arrendarla y tengo deudas de contribuciones?
 - Qué usa: la ficha: la tasación estimada, con valor y arriendo; las ventas del edificio o de la zona; las contribuciones y deudas; y Detalle de publicación para los avisos parecidos.
@@ -3548,7 +3548,7 @@ Si tienes una propiedad y quieres venderla o arrendarla, Data Inmobiliaria te da
 A un abogado, Data Inmobiliaria le sirve para ubicar las compraventas inscritas de un rol y sus datos de inscripción antes de pedir copias al Conservador.
 
 - Pregunta que resuelve: ¿qué compraventas tiene inscritas esta propiedad, con qué fojas, número y año, y cómo se pagaron?
-- Qué usa: el historial de ventas de la ficha con su detalle, en los planes pagados: tipo de operación, inscripción (fojas, número y año), escritura (fecha y repertorio), forma de pago y cuántos vendedores y compradores hubo y en qué proporción. También las contribuciones y deudas y, en las copropiedades del Conservador de Santiago, el número del plano archivado.
+- Qué usa: el historial de ventas de la ficha con su detalle: tipo de operación, inscripción (fojas, número y año), escritura (fecha y repertorio), forma de pago y cuántos vendedores y compradores hubo y en qué proporción. También las contribuciones y deudas y, en las copropiedades del Conservador de Santiago, el número del plano archivado.
 - Ejemplo: antes de un estudio de títulos, revisas el historial del rol y anotas la inscripción de cada compraventa, que la ficha muestra en fojas, número y año. Con eso pides al Conservador las copias exactas que necesitas y ves de entrada si alguna venta fue conjunta con otras propiedades o se pagó con crédito.
 
 La ficha no muestra hipotecas, gravámenes, prohibiciones ni el dominio vigente. El estudio de títulos se sigue haciendo con los certificados y copias que entrega el Conservador; Data Inmobiliaria te ayuda a llegar con la información ordenada.
@@ -3584,7 +3584,7 @@ Data Inmobiliaria ordena datos oficiales para decidir con más información, per
 - el certificado de avalúo del SII , cuando un trámite lo exige;
 - una tasación formal , cuando la operación la pide.
 
-Para partir, crea una cuenta en datainmobiliaria.cl , busca una propiedad que conozcas y recorre su ficha. Si la vas a usar para trabajar, revisa los planes pagados, que además traen el chat y el conector de IA .
+Para partir, crea una cuenta en datainmobiliaria.cl , busca una propiedad que conozcas y recorre su ficha. Si la vas a usar para trabajar, mira los planes pagados y el conector de IA .
 
 Data Inmobiliaria es nuestro producto y también muestra cómo trabajamos. El conector usa la misma arquitectura de un Context Core : un catálogo que le explica al modelo qué hay en los datos y herramientas acotadas para consultarlos. Lo contamos en cómo construimos el conector de IA de Data Inmobiliaria y en el caso de Data Inmobiliaria .
 
@@ -3594,7 +3594,7 @@ FAQ
 
 ### ¿Data Inmobiliaria es gratis?
 
-Tiene un plan gratuito de uso personal, para quien busca o evalúa una propiedad para sí mismo. El uso profesional o comercial, el chat y el conector de IA requieren un plan pagado. El detalle está en Planes y precios de datainmobiliaria.cl.
+Tiene un plan gratuito y planes pagados. El detalle está en Planes y precios de datainmobiliaria.cl.
 
 ### ¿Sirve Data Inmobiliaria para tasar una propiedad?
 
@@ -3602,11 +3602,11 @@ Sirve para armar comparables con ventas inscritas, revisar la clase, la calidad 
 
 ### ¿Muestra hipotecas, gravámenes o prohibiciones?
 
-No. Muestra las compraventas inscritas y, en los planes pagados, su inscripción, escritura, forma de pago y partes. Hipotecas, gravámenes, prohibiciones y dominio vigente se revisan con los certificados del Conservador.
+No. Muestra las compraventas inscritas con su inscripción, escritura, forma de pago y partes. Hipotecas, gravámenes, prohibiciones y dominio vigente se revisan con los certificados del Conservador.
 
 ### ¿Puedo usar Data Inmobiliaria desde Claude, ChatGPT o Gemini?
 
-Sí, con el conector de IA, que se agrega en tu asistente en unos minutos. Necesitas una cuenta de Data Inmobiliaria y un plan pagado para usarlo todos los días. La IA solo ve los datos de Data Inmobiliaria de tu plan.
+Sí, con el conector de IA, que se agrega en tu asistente en unos minutos. Necesitas una cuenta de Data Inmobiliaria. La IA solo ve los datos de Data Inmobiliaria.
 
 ### ¿Hay API para empresas?
 
@@ -3957,7 +3957,7 @@ Normativa del terreno, con el aviso de que es indicativa y no reemplaza el Certi
 
 Fuente por fuente, el costo es tiempo y certificados: las copias del Conservador se pagan una a una, y las consultas del SII y de los portales están pensadas para revisar propiedades de a una.
 
-Data Inmobiliaria tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA, con el chat de la plataforma y el conector para Claude, ChatGPT o Gemini. Los planes y sus precios están en datainmobiliaria.cl .
+Data Inmobiliaria tiene un plan gratuito y planes pagados. Los planes y sus precios están en datainmobiliaria.cl .
 
 Si quieres ver cómo está construida la plataforma, revisa el caso de Data Inmobiliaria .
 
@@ -3983,7 +3983,7 @@ No. Es indicativa. Para un permiso rige el Certificado de Informaciones Previas 
 
 ### ¿Data Inmobiliaria es gratis?
 
-Tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA. Los planes y sus precios están publicados en datainmobiliaria.cl.
+Tiene un plan gratuito y planes pagados. Los planes y sus precios están publicados en datainmobiliaria.cl.
 
 Escrito por
 
@@ -4038,7 +4038,7 @@ Esta guía es para usarlo bien: qué es, cómo se conecta, qué preguntas sirven
 En resumen
 
 - El conector de Data Inmobiliaria es un servidor MCP que le da a Claude, ChatGPT o Gemini acceso de solo lectura a los datos de la plataforma.
-- Se conecta en minutos desde datainmobiliaria.cl/conector-ia: el plan gratuito trae un cupo de regalo y el uso diario es con un plan pagado.
+- Se conecta en minutos desde datainmobiliaria.cl/conector-ia, con tu cuenta de Data Inmobiliaria.
 - Las preguntas que mejor funcionan fijan zona, tipo de propiedad y período.
 - En cada respuesta revisa qué precio es, de qué fuente sale, de qué período y cuántas ventas hay detrás.
 - La estimación automática y la normativa son referencias: no reemplazan una tasación formal ni el Certificado de Informaciones Previas.
@@ -4064,7 +4064,7 @@ Se conecta en unos minutos con los pasos de datainmobiliaria.cl/conector-ia , qu
 
 Si usas Gemini con una cuenta de empresa o de institución, puede que el administrador tenga que habilitar las aplicaciones personalizadas. Con una cuenta personal de Google no hace falta.
 
-Sobre el costo: el plan gratuito trae un cupo de regalo para probar el conector, que se usa una vez y no se renueva. Para usarlo todos los días necesitas un plan pagado; los planes están en datainmobiliaria.cl . A diciembre de 2026, el conector funciona con Claude, ChatGPT y Gemini.
+Sobre el costo: Data Inmobiliaria tiene un plan gratuito y planes pagados, publicados en datainmobiliaria.cl . A diciembre de 2026, el conector funciona con Claude, ChatGPT y Gemini.
 
 La página del conector explica los pasos para cada asistente.
 
@@ -4133,11 +4133,10 @@ El conector te ahorra buscar y calcular, pero los datos siguen teniendo los mism
 - La normativa es indicativa. Para un permiso rige el Certificado de Informaciones Previas de la Dirección de Obras Municipales.
 - Las ventas recientes llegan con rezago , porque aparecen cuando se inscriben. Los últimos meses pueden venir incompletos.
 - El modelo puede equivocarse. Revisa las cifras que vas a usar para decidir, sobre todo si la pregunta era ambigua.
-- Tu plan pone el límite de uso. El cupo gratuito se usa una vez; los planes pagados permiten uso diario.
 
 ## Conector, chat o plataforma: cuál usar
 
-Usa la plataforma cuando quieras ver y elegir tú: dibujar la zona, revisar venta por venta o exportar a Excel. Usa el conector cuando quieras cruzar fuentes o hacer varias preguntas seguidas desde el asistente que ya usas en tu trabajo. Data Inmobiliaria tiene además su propio chat dentro de la plataforma, que se puede probar con la cuenta gratuita.
+Usa la plataforma cuando quieras ver y elegir tú: dibujar la zona, revisar venta por venta o exportar a Excel. Usa el conector cuando quieras cruzar fuentes o hacer varias preguntas seguidas desde el asistente que ya usas en tu trabajo. Data Inmobiliaria tiene además su propio chat dentro de la plataforma.
 
 Si en tu empresa quieres lo mismo con tus propios datos, que Claude o ChatGPT respondan con tu ERP, tu CRM y tus documentos, es lo que hacemos con Context Core . Lo contamos en cómo conectar ChatGPT o Claude a los datos de tu empresa .
 
@@ -4159,7 +4158,7 @@ No. El conector solo da acceso a los datos de Data Inmobiliaria de tu plan, y ca
 
 ### ¿Cuánto cuesta usar el conector?
 
-Necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo una vez; para usarlo todos los días necesitas un plan pagado.
+Necesitas una cuenta de Data Inmobiliaria. Hay un plan gratuito y planes pagados; el detalle está en datainmobiliaria.cl.
 
 ### ¿Puedo usar la respuesta como tasación?
 

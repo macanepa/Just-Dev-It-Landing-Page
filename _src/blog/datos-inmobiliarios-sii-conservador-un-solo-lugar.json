@@ -38,7 +38,7 @@
     },
     {
       "h2": "Cuánto cuesta cada camino",
-      "html": "<p>Fuente por fuente, el costo es tiempo y certificados: las copias del Conservador se pagan una a una, y las consultas del SII y de los portales están pensadas para revisar propiedades de a una.</p><p>Data Inmobiliaria tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA, con el chat de la plataforma y el conector para Claude, ChatGPT o Gemini. Los planes y sus precios están en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>.</p><p>Si quieres ver cómo está construida la plataforma, revisa el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a>.</p>"
+      "html": "<p>Fuente por fuente, el costo es tiempo y certificados: las copias del Conservador se pagan una a una, y las consultas del SII y de los portales están pensadas para revisar propiedades de a una.</p><p>Data Inmobiliaria tiene un plan gratuito y planes pagados. Los planes y sus precios están en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>.</p><p>Si quieres ver cómo está construida la plataforma, revisa el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a>.</p>"
     }
   ],
   "pullquote": "Un aviso mide lo que espera el vendedor. Una venta inscrita mide lo que pagó el comprador.",
@@ -69,7 +69,7 @@
     ],
     [
       "¿Data Inmobiliaria es gratis?",
-      "Tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA. Los planes y sus precios están publicados en datainmobiliaria.cl."
+      "Tiene un plan gratuito y planes pagados. Los planes y sus precios están publicados en datainmobiliaria.cl."
     ]
   ],
   "related": [

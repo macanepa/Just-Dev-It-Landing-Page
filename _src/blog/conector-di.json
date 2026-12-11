@@ -10,7 +10,7 @@
   "sections": [
     {
       "h2": "Qué es el conector y cómo se usa",
-      "html": "<p>El conector es un <strong>servidor MCP</strong> (Model Context Protocol) público, en <code>mcp.datainmobiliaria.cl</code>. MCP es el estándar abierto que usan Claude y ChatGPT para conectarse con datos y sistemas externos: el servidor ofrece un conjunto de herramientas y el modelo decide cuál usar para responder cada pregunta.</p><p>Para usarlo, la persona agrega la dirección del conector en Claude o en ChatGPT y entra con su cuenta de Data Inmobiliaria. Desde ahí pregunta por una dirección, una comuna o un tipo de propiedad: cuánto se transó, a qué precio por metro cuadrado, qué dice la normativa del terreno o cuál es su valor estimado. El plan gratuito trae un cupo de regalo para probarlo y los planes pagados lo habilitan todos los días.</p>"
+      "html": "<p>El conector es un <strong>servidor MCP</strong> (Model Context Protocol) público, en <code>mcp.datainmobiliaria.cl</code>. MCP es el estándar abierto que usan Claude y ChatGPT para conectarse con datos y sistemas externos: el servidor ofrece un conjunto de herramientas y el modelo decide cuál usar para responder cada pregunta.</p><p>Para usarlo, la persona agrega la dirección del conector en Claude o en ChatGPT y entra con su cuenta de Data Inmobiliaria. Desde ahí pregunta por una dirección, una comuna o un tipo de propiedad: cuánto se transó, a qué precio por metro cuadrado, qué dice la normativa del terreno o cuál es su valor estimado. Data Inmobiliaria tiene un plan gratuito y planes pagados.</p>"
     },
     {
       "h2": "La arquitectura, en cuatro capas",
@@ -53,7 +53,7 @@
     ],
     [
       "¿El conector es gratis?",
-      "Para usarlo necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo; con un plan de pago se usa todos los días."
+      "Para usarlo necesitas una cuenta de Data Inmobiliaria. Data Inmobiliaria tiene un plan gratuito y planes pagados; el detalle está en datainmobiliaria.cl."
     ],
     [
       "¿Pueden construir algo así con los datos de mi empresa?",
@@ -72,5 +72,5 @@
     "caso",
     "agentes"
   ],
-  "modified": "2026-12-10"
+  "modified": "2026-12-11"
 }

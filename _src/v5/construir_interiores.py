@@ -50,6 +50,11 @@ TARJETAS = {
 
 # Cifras que no se sostienen en las fichas de justdevit.context-core: salen del texto y del schema.
 CORRECCIONES = {
+    "data-inmobiliaria": [
+        ("Se usa gratis con registro, en un plan de uso personal. Lo que se paga es la escala y el uso de la IA: chat, conector y API. El detalle está en la página de planes de datainmobiliaria.cl.",
+         "Tiene un plan gratuito y planes pagados. El detalle está en la página de planes de datainmobiliaria.cl."),
+        ("con un plan gratis de uso personal en datainmobiliaria.cl.", "con un plan gratuito y planes pagados en datainmobiliaria.cl."),
+    ],
     "legaltech": [
         ("Los procesos corren desatendidos, con 98% de efectividad sobre los escenarios definidos en el procesamiento de datos judiciales y trazabilidad completa de cada paso.",
          "Los procesos corren desatendidos sobre los escenarios definidos, con trazabilidad completa de cada paso."),
