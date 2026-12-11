@@ -130,6 +130,11 @@ def fecha(iso: str) -> str:
     return f"{int(d)} {MESES[int(m) - 1]} {a}"
 
 
+def utm_por_articulo(html, slug):
+    """Cada enlace a Data Inmobiliaria lleva el slug del artículo en utm_content, para que su GA4 sepa qué artículo mandó la visita."""
+    return re.sub(r'(href="https://datainmobiliaria\.cl[^"]*utm_campaign=blog)(?![^"]*utm_content)', lambda m: f"{m.group(1)}&amp;utm_content={slug}", html)
+
+
 def envolver_tablas(html):
     """Toda tabla va en un contenedor con scroll horizontal, para que no ensanche la página en el celular."""
     return re.sub(r'(?<!<div class="bp-tabla">)(<table\b.*?</table>)', r'<div class="bp-tabla">\1</div>', html, flags=re.S)
@@ -239,7 +244,7 @@ def articulo(sp: dict, todos: dict) -> None:
     toc = "".join(f'<li><a href="#sec-{i}">{e(s["h2"])}</a></li>' for i, s in enumerate(sp["sections"], 1))
     secs = []
     for i, s in enumerate(sp["sections"], 1):
-        secs.append(f'          <section id="sec-{i}" class="bp-sec">\n            <h2>{e(s["h2"])}</h2>\n            {envolver_tablas(s["html"])}\n          </section>')
+        secs.append(f'          <section id="sec-{i}" class="bp-sec">\n            <h2>{e(s["h2"])}</h2>\n            {utm_por_articulo(envolver_tablas(s["html"]), slug)}\n          </section>')
         if sp.get("pullquote") and i == sp.get("pullquote_after"):
             secs.append(f'          <blockquote class="bp-quote"><p>{e(sp["pullquote"])}</p></blockquote>')
     resumen = "".join(f"<li>{e(x)}</li>" for x in sp["takeaways"])
@@ -275,7 +280,7 @@ def articulo(sp: dict, todos: dict) -> None:
           <div class="bp-body">
             <details class="bp-toc-m"><summary>En este artículo</summary><ol>{toc}</ol></details>
             <div class="bp-lead">
-              {sp["lead"]}
+              {utm_por_articulo(sp["lead"], slug)}
             </div>
             <aside class="card5 bp-resumen" aria-label="En resumen"><p class="bp-label">En resumen</p><ul>{resumen}</ul></aside>
 {chr(10).join(secs)}
