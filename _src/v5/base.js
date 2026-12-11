@@ -62,11 +62,13 @@
     new IntersectionObserver(function (es) {
       if (es[0].isIntersecting) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else { v.pause(); }
     }, { threshold: .5 }).observe(f);
-    if (b) b.addEventListener("click", function () {
-      v.muted = !v.muted; b.setAttribute("aria-pressed", v.muted ? "false" : "true");
-      b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off");
-      if (!v.muted) { v.currentTime = 0; v.play(); }
-    });
+    function sonido() {
+      v.muted = !v.muted;
+      if (b) { b.setAttribute("aria-pressed", v.muted ? "false" : "true"); b.lastChild.textContent = v.muted ? b.getAttribute("data-on") : b.getAttribute("data-off"); }
+      if (!v.muted) { v.currentTime = 0; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+    }
+    if (b) b.addEventListener("click", sonido);
+    v.addEventListener("click", sonido);  // tocar el video también activa o silencia el sonido
   });
   // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
   var fino = window.matchMedia("(pointer: fine)").matches && !quieto;

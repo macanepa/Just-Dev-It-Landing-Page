@@ -84,6 +84,7 @@ const translations = {
         "rpaTitle": "Automatización RPA",
         "agTitle": "Agentes de IA",
         "iaTitle": "IA aplicada",
+        "swipe": "Desliza para ver los seis servicios",
         "ccBody": "La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.",
         "ccChip1": "Solo lectura",
         "ccChip2": "Permisos de cada persona",
@@ -842,7 +843,8 @@ const translations = {
         "agC3": "They cite the source",
         "iaC1": "Classify",
         "iaC2": "Extract data",
-        "iaC3": "Summarize"
+        "iaC3": "Summarize",
+        "swipe": "Swipe to see all six services"
       },
       "di": {
         "kicker": "Our own product",

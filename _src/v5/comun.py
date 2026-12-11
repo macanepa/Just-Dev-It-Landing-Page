@@ -135,6 +135,6 @@ def video_cc(i18n: bool = False) -> str:
     return (f'<figure class="vid5 rv" data-vid>'
             f'<div class="vid5-marco"><video class="vid5-v" muted loop playsinline preload="none" data-poster="/assets/video/context-core-v2-poster.webp" width="1920" height="1080" aria-label="Video de 38 segundos: qué es Context Core">'
             f'<source src="/assets/video/context-core-v2.webm" type="video/webm"><source src="/assets/video/context-core-v2.mp4" type="video/mp4"></video>'
-            f'<button class="vid5-son" type="button" aria-pressed="false" data-on="Activar sonido" data-off="Silenciar"><span{k("son")}>Activar sonido</span></button></div>'
-            f'<figcaption{k("cap")}>Context Core en 38 segundos: de dónde salen las respuestas y qué no puede hacer la IA.</figcaption>'
-            f'<details><summary{k("ver")}>Ver el texto del video</summary><ol>{lineas}</ol></details></figure>')
+            f'</div><figcaption class="vid5-pie"><button class="vid5-son" type="button" aria-pressed="false" data-on="Activar sonido" data-off="Silenciar"><span{k("son")}>Activar sonido</span></button>'
+            f'<div class="vid5-txt"><p{k("cap")}>Context Core en 38 segundos: de dónde salen las respuestas y qué no puede hacer la IA.</p>'
+            f'<details><summary{k("ver")}>Ver el texto del video</summary><ol>{lineas}</ol></details></div></figcaption></figure>')
