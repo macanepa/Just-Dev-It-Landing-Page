@@ -28,11 +28,32 @@ BLOG_ID = f"{BASE}/blog/#blog"
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", "nov", "dic"]
 DESTACADO = "como-construimos-conector-ia-data-inmobiliaria"
 # orden de la grilla: evita dos portadas iguales seguidas
-ORDEN = ["conectar-chatgpt-claude-datos-empresa", "que-es-mcp-conectar-datos-llm-seguro", "web-scraping-a-escala-chile",
-         "automatizacion-poder-judicial-pjud", "cumplir-ley-21719-ia-datos-empresa",
-         "automatizacion-generadoras-coordinador-electrico-dga", "consolidacion-financiera-multisociedad",
-         "extraer-datos-dga-derechos-aprovechamiento-aguas", "rag-documentos-internos-empresa",
-         "pipeline-datos-sii-conservador-bienes-raices"]
+ORDEN = [
+    "como-leer-ficha-propiedad-avaluo-fiscal-rol",
+    "api-coordinador-electrico-nacional-python",
+    "extraer-datos-facturas-xml-dte-ia",
+    "cuanto-vale-mi-departamento-comparables-uf-m2",
+    "evaluacion-impacto-proteccion-datos-ia",
+    "preguntar-ia-propiedad-conector-data-inmobiliaria",
+    "conciliar-rcv-sii-cartola-banco",
+    "para-que-sirve-data-inmobiliaria-segun-perfil",
+    "monitoreo-extracciones-efectivas-dga-api",
+    "datos-inmobiliarios-sii-conservador-un-solo-lugar",
+    "obligaciones-informacion-pmgd-coordinador",
+    "registro-empresas-sociedades-diario-oficial",
+    "datos-compraventas-chile",
+    "zonificacion-plan-regulador-gis",
+    "conectar-chatgpt-claude-datos-empresa",
+    "que-es-mcp-conectar-datos-llm-seguro",
+    "web-scraping-a-escala-chile",
+    "automatizacion-poder-judicial-pjud",
+    "cumplir-ley-21719-ia-datos-empresa",
+    "automatizacion-generadoras-coordinador-electrico-dga",
+    "consolidacion-financiera-multisociedad",
+    "extraer-datos-dga-derechos-aprovechamiento-aguas",
+    "rag-documentos-internos-empresa",
+    "pipeline-datos-sii-conservador-bienes-raices",
+]
 TEMAS = [("todos", "Todos"), ("ia", "IA y agentes"), ("datos", "Datos"), ("automatizacion", "Automatización")]
 SERV = {
     "cc": ("/servicios/capa-de-contexto-ia/", "Context Core", "La capa de contexto que conecta la IA con los datos de tu empresa."),
@@ -95,6 +116,11 @@ e = lambda x: html.escape(x, quote=True)
 def fecha(iso: str) -> str:
     a, m, d = iso.split("-")
     return f"{int(d)} {MESES[int(m) - 1]} {a}"
+
+
+def envolver_tablas(html):
+    """Toda tabla va en un contenedor con scroll horizontal, para que no ensanche la página en el celular."""
+    return re.sub(r'(?<!<div class="bp-tabla">)(<table\b.*?</table>)', r'<div class="bp-tabla">\1</div>', html, flags=re.S)
 
 
 def plano(h: str) -> str:
@@ -201,7 +227,7 @@ def articulo(sp: dict, todos: dict) -> None:
     toc = "".join(f'<li><a href="#sec-{i}">{e(s["h2"])}</a></li>' for i, s in enumerate(sp["sections"], 1))
     secs = []
     for i, s in enumerate(sp["sections"], 1):
-        secs.append(f'          <section id="sec-{i}" class="bp-sec">\n            <h2>{e(s["h2"])}</h2>\n            {s["html"]}\n          </section>')
+        secs.append(f'          <section id="sec-{i}" class="bp-sec">\n            <h2>{e(s["h2"])}</h2>\n            {envolver_tablas(s["html"])}\n          </section>')
         if sp.get("pullquote") and i == sp.get("pullquote_after"):
             secs.append(f'          <blockquote class="bp-quote"><p>{e(sp["pullquote"])}</p></blockquote>')
     resumen = "".join(f"<li>{e(x)}</li>" for x in sp["takeaways"])

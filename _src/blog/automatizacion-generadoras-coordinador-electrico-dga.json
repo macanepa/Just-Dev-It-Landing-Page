@@ -7,7 +7,7 @@
   "kicker": "Energía · RPA",
   "cover": "energia",
   "date": "2026-06-17",
-  "modified": "2026-12-10",
+  "modified": "2026-12-11",
   "tema": "automatizacion",
   "next": [
     "energia",
@@ -30,7 +30,7 @@
     },
     {
       "h2": "Más allá del reporte: trámites regulatorios",
-      "html": "<p>Sobre la misma lógica de automatización se pueden abordar otros trámites repetitivos de la operación. Un ejemplo es el reporte regulatorio de extracciones de agua al <strong>MEE de la Dirección General de Aguas (DGA)</strong> en generadoras hidroeléctricas: cuando ese trámite se hace a mano sobre un portal que no expone API, se resuelve con <strong>automatización de navegador</strong> que reproduce el proceso del operador, centraliza el registro y notifica al equipo. Es un proceso distinto al reporte diario al Coordinador, pero comparte el objetivo: quitar trabajo manual y dejar todo trazable.</p>"
+      "html": "<p>Sobre la misma lógica de automatización se pueden abordar otros trámites repetitivos de la operación. Un ejemplo es el reporte regulatorio de extracciones de agua al <strong>MEE de la Dirección General de Aguas (DGA)</strong> en generadoras hidroeléctricas, que tiene dos vías según el estándar de la obra. Si la transmisión es online, un centro de control registrado en la DGA envía cada medición por la <strong>API</strong> que define el Manual Técnico N° 1/2025, en JSON, y guarda el comprobante de cada envío. Si la obra reporta por formulario o planilla Excel, la carga se hace en el software web de la DGA y se resuelve con <strong>automatización de navegador</strong> que reproduce el proceso del operador, centraliza el registro y notifica al equipo. Lo explicamos paso a paso en nuestra <a href=\"/blog/monitoreo-extracciones-efectivas-dga-api/\">guía del monitoreo de extracciones efectivas</a>. Es un proceso distinto al reporte diario al Coordinador, pero comparte el objetivo: quitar trabajo manual y dejar todo trazable.</p>"
     },
     {
       "h2": "Resultados, normativa y cómo cotizar",
@@ -43,7 +43,7 @@
     "El Coordinador Eléctrico Nacional publica costos marginales, operación programada, generación y demanda a través de su API oficial (SIP); integrarla automatiza la reportería diaria y la deja trazable.",
     "El reporte operativo diario, que a mano toma varias horas, se automatiza descargando los datos del CEN por su API, consolidándolos con la información interna y validándolos con alertas.",
     "Además del mercado y la operación, se integran el Sistema de Medidas y el Registro de Instrucciones de Operación (RIO); todo sobre Python, SQL y un data warehouse en la nube.",
-    "Trámites regulatorios sobre portales sin API, como el reporte al MEE de la DGA en hidroeléctricas, se automatizan con navegador headless, reduciendo el tiempo de respuesta de horas a minutos.",
+    "El reporte al MEE de la DGA en hidroeléctricas se automatiza por la API de la DGA cuando la transmisión es online; cuando va por formulario o planilla en su software web, se automatiza con navegador headless, reduciendo el tiempo de respuesta de horas a minutos.",
     "Donde se automatiza un reporte regulatorio se cuida la normativa vigente (Decreto 53 para aguas superficiales y Resolución 1238 Exenta para subterráneas); orientación general, no asesoría legal. Proyectos a medida con 30 días de garantía."
   ],
   "faqs": [
@@ -61,7 +61,7 @@
     ],
     [
       "¿También se pueden automatizar trámites regulatorios, como el MEE de la DGA?",
-      "Sí, como proceso aparte. En generadoras hidroeléctricas el reporte de extracciones al MEE de la DGA se hace sobre un portal sin API, y se automatiza con navegador headless que reproduce el proceso del operador, centraliza el registro y notifica al equipo, reduciendo el tiempo de respuesta de horas a minutos."
+      "Sí, como proceso aparte. En generadoras hidroeléctricas el reporte de extracciones al MEE de la DGA tiene dos vías según el estándar de la obra: la transmisión online, que un centro de control registrado hace por la API que define el Manual Técnico N° 1/2025, y la carga por formulario o planilla Excel en el software web de la DGA. La primera se automatiza integrando esa API; la segunda, con navegador headless que reproduce el proceso del operador, centraliza el registro y notifica al equipo, reduciendo el tiempo de respuesta de horas a minutos."
     ],
     [
       "¿Es compatible con la normativa vigente (Decreto 53, Resolución 1238)?",

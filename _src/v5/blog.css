@@ -253,3 +253,14 @@ main:has(#t-todos:not(:checked)) .bi-card--wide .t { font-size: 1.08rem; }
 @media (prefers-reduced-motion: reduce) {
   .bp-hero .wrap > *, .bi-hero .kicker, .bi-hero .bi-title, .bi-hero .bi-lead { animation: none; }
 }
+
+/* capturas dentro de un artículo (Data Inmobiliaria y otras) */
+.bp-fig { margin: 1.6rem 0; }
+.bp-fig img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line-2); background: #EEF2F6; box-shadow: 0 30px 70px -40px rgba(0, 0, 0, .8); }
+.bp-fig figcaption { margin-top: .6rem; font-size: .84rem; color: var(--ink-4); }
+/* código y tablas anchas dentro de un artículo */
+.bp-sec pre { margin: 0 0 1.5rem; padding: 18px 20px; border-radius: 14px; border: 1px solid var(--line-2); background: #0B1020; overflow-x: auto; font: 400 .84rem/1.65 var(--mono); color: #E2E8F0; tab-size: 4; }
+.bp-sec pre code { font: inherit; color: inherit; background: none; padding: 0; border: 0; }
+.bp-sec :not(pre) > code { font: 400 .88em var(--mono); padding: .1em .4em; border-radius: 6px; background: rgba(255, 255, 255, .06); border: 1px solid var(--line); color: var(--ink); }
+.bp-sec .bp-tabla { overflow-x: auto; margin: 0 0 1.5rem; }
+.bp-sec .bp-tabla table { margin: 0; }

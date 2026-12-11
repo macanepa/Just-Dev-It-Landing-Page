@@ -7,7 +7,7 @@
   "kicker": "Datos · Minería y energía",
   "cover": "energia",
   "date": "2026-06-17",
-  "modified": "2026-12-10",
+  "modified": "2026-12-11",
   "tema": "datos",
   "next": [
     "mineria",
@@ -30,7 +30,7 @@
     },
     {
       "h2": "Monitoreo, alertas y automatización de reportes",
-      "html": "<p>Una vez estructurado el dato, el siguiente paso es <strong>vigilarlo</strong>. El sistema corre de forma programada, compara el estado actual con el anterior y dispara <strong>alertas</strong> cuando algo cambia: una nueva solicitud sobre una cuenca de interés, un área de restricción declarada o una patente que afecta a un derecho propio o de un tercero.</p><p>Cuando aporta valor, sumamos una capa de <strong>IA aplicada</strong> (LLM, agentes o copilotos) para clasificar avisos, resumir resoluciones largas o permitir consultas en lenguaje natural sobre la base. Y si la operación lo requiere, el reporte regulatorio del lado del titular, por ejemplo el del MEE de la DGA en una generadora hidroeléctrica, se automatiza como un proceso aparte, que tratamos en detalle en nuestro artículo sobre <a href=\"/blog/automatizacion-generadoras-coordinador-electrico-dga/\">automatización para generadoras</a>.</p>"
+      "html": "<p>Una vez estructurado el dato, el siguiente paso es <strong>vigilarlo</strong>. Con el acceso acordado con el Diario Oficial (ver las consideraciones legales más abajo), el sistema corre de forma programada, compara el estado actual con el anterior y dispara <strong>alertas</strong> cuando algo cambia: una nueva solicitud sobre una cuenca de interés, un área de restricción declarada o una patente que afecta a un derecho propio o de un tercero.</p><p>Cuando aporta valor, sumamos una capa de <strong>IA aplicada</strong> (LLM, agentes o copilotos) para clasificar avisos, resumir resoluciones largas o permitir consultas en lenguaje natural sobre la base. Y si la operación lo requiere, el reporte regulatorio del lado del titular, por ejemplo el del MEE de la DGA en una generadora hidroeléctrica, se automatiza como un proceso aparte: por la API de la DGA cuando la transmisión es online, o sobre su software web cuando se reporta por formulario o planilla. Lo explicamos paso a paso en nuestra <a href=\"/blog/monitoreo-extracciones-efectivas-dga-api/\">guía del monitoreo de extracciones efectivas</a>, y el caso de una generadora en el artículo sobre <a href=\"/blog/automatizacion-generadoras-coordinador-electrico-dga/\">automatización para generadoras</a>.</p>"
     },
     {
       "h2": "Casos de uso por sector",
@@ -38,11 +38,11 @@
     },
     {
       "h2": "Consideraciones legales (orientación general)",
-      "html": "<p>El Diario Oficial es una <strong>fuente oficial y pública</strong> del Estado de Chile, por lo que procesar sus publicaciones y analizarlas es, en general, legítimo. Dicho esto, lo siguiente es <strong>orientación general y no constituye asesoría legal</strong>; cada empresa debe validar su caso con su área jurídica:</p><ul><li>Mantener un acceso razonable a la fuente y respetar sus condiciones de uso.</li><li>Cuidar el tratamiento de <strong>datos personales</strong> conforme a la <strong>Ley 21.719</strong>, ya que los avisos incluyen nombres y RUT de titulares (personas naturales identificables).</li><li>Documentar el origen público de los datos y su finalidad.</li></ul><p>El objetivo es un proceso sostenible y trazable: extracción de una fuente pública oficial, ordenada y conforme a la normativa aplicable.</p>"
+      "html": "<p>El Diario Oficial es una <strong>fuente oficial y pública</strong> del Estado de Chile, por lo que procesar sus publicaciones y analizarlas es, en general, legítimo. Dicho esto, lo siguiente es <strong>orientación general y no constituye asesoría legal</strong>; cada empresa debe validar su caso con su área jurídica:</p><p>Que la fuente sea pública no autoriza cualquier forma de lectura automática. El Diario Oficial publica <a href=\"https://www.diariooficial.interior.gob.cl/condiciones/\">condiciones de reutilización</a> que permiten reutilizar su contenido con cuatro condiciones (no alterarlo, no desnaturalizar su sentido, citar que viene del Diario Oficial e indicar la fecha de la edición), y a la vez su <a href=\"https://www.diariooficial.interior.gob.cl/robots.txt\">robots.txt</a> excluye de los rastreadores la mayoría de las publicaciones: a diciembre de 2026 solo permite las Normas Generales. Por eso el acceso automatizado a las secciones donde se publican los avisos de aguas se acuerda con el Diario Oficial antes de construir el monitoreo, y mientras tanto se trabaja con las vías que sus reglas permiten.</p><ul><li>Mantener un acceso razonable a la fuente y respetar sus condiciones de uso.</li><li>Cuidar el tratamiento de <strong>datos personales</strong> conforme a la <strong>Ley 21.719</strong>, ya que los avisos incluyen nombres y RUT de titulares (personas naturales identificables).</li><li>Documentar el origen público de los datos y su finalidad.</li></ul><p>El objetivo es un proceso sostenible y trazable: extracción de una fuente pública oficial, ordenada y conforme a la normativa aplicable.</p>"
     },
     {
       "h2": "Conversemos tu proyecto de datos de aguas",
-      "html": "<p>Si tu equipo de minería, energía, agro, finanzas o legal necesita seguir los <strong>derechos de aprovechamiento de aguas</strong> sin depender de revisión manual del Diario Oficial, lo construimos a medida: extracción a escala, base consultable, alertas y, cuando aplica, automatización de reportes regulatorios. Cada desarrollo se cotiza según su alcance e incluye <strong>garantía de 30 días post-entrega</strong>.</p><p>Cuéntanos qué cuencas, regiones o titulares necesitas vigilar y con qué frecuencia, y te proponemos el alcance. Conversemos tu proyecto.</p>"
+      "html": "<p>Si tu equipo de minería, energía, agro, finanzas o legal necesita seguir los <strong>derechos de aprovechamiento de aguas</strong> sin depender de revisión manual del Diario Oficial, lo construimos a medida: extracción que respeta las condiciones de cada fuente, base consultable, alertas y, cuando aplica, automatización de reportes regulatorios. Cada desarrollo se cotiza según su alcance e incluye <strong>garantía de 30 días post-entrega</strong>.</p><p>Cuéntanos qué cuencas, regiones o titulares necesitas vigilar y con qué frecuencia, y te proponemos el alcance. Conversemos tu proyecto.</p>"
     }
   ],
   "pullquote": "Buena parte de la información de derechos de aprovechamiento de aguas se publica en el Diario Oficial (solicitudes, regularizaciones, áreas de restricción, patentes), una fuente oficial y pública.",
@@ -61,7 +61,7 @@
     ],
     [
       "¿Es legal usar estos datos?",
-      "Como orientación general (no asesoría legal): el Diario Oficial es una fuente oficial y pública, así que procesar sus publicaciones y analizarlas es en general legítimo. Hay que mantener un acceso razonable y cuidar el tratamiento de datos personales conforme a la Ley 21.719, porque los avisos incluyen nombres y RUT de titulares. Cada empresa debe validar su caso con su área jurídica."
+      "Como orientación general (no asesoría legal): el Diario Oficial es una fuente oficial y pública, así que procesar sus publicaciones y analizarlas es en general legítimo. Hay que respetar sus condiciones de reutilización y su robots.txt, que hoy excluye de la lectura automática la mayoría de las publicaciones (por eso ese acceso se acuerda con el Diario Oficial), y cuidar el tratamiento de datos personales conforme a la Ley 21.719, porque los avisos incluyen nombres y RUT de titulares. Cada empresa debe validar su caso con su área jurídica."
     ],
     [
       "¿Qué campos quedan disponibles por cada derecho?",
@@ -73,11 +73,11 @@
     ],
     [
       "¿Cada cuánto se actualizan los datos?",
-      "El Diario Oficial se publica a diario. El pipeline puede correr de forma programada con ingesta incremental: captura solo las publicaciones nuevas, las estructura y dispara alertas cuando detecta un cambio relevante para tus cuencas o titulares de interés."
+      "El Diario Oficial se publica a diario. Con el acceso acordado con el Diario Oficial, el pipeline puede correr de forma programada con ingesta incremental: captura solo las publicaciones nuevas, las estructura y dispara alertas cuando detecta un cambio relevante para tus cuencas o titulares de interés."
     ],
     [
       "¿También se puede automatizar el reporte al MEE de la DGA?",
-      "Sí, pero es un proceso distinto: el MEE es la obligación del titular de transmitir sus extracciones a la DGA, y se automatiza del lado de quien debe reportar (lo vemos en nuestro artículo de automatización para generadoras). Es independiente de la extracción de avisos de aguas desde el Diario Oficial que describe esta guía."
+      "Sí, pero es un proceso distinto: el MEE es la obligación del titular de transmitir sus extracciones a la DGA, y se automatiza del lado de quien debe reportar, por la API de la DGA cuando la transmisión es online o sobre su software web cuando va por formulario o planilla (lo vemos paso a paso en nuestra guía del monitoreo de extracciones efectivas). Es independiente de la extracción de avisos de aguas desde el Diario Oficial que describe esta guía."
     ],
     [
       "¿Cuánto cuesta un proyecto de datos de aguas?",

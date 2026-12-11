@@ -1,0 +1,88 @@
+{
+  "slug": "datos-inmobiliarios-sii-conservador-un-solo-lugar",
+  "title": "SII, Conservador y avisos en un solo lugar | Just Dev It",
+  "h1": "Data Inmobiliaria o buscar los datos por tu cuenta: qué ganas al tenerlos en un solo lugar",
+  "description": "Qué ganas al tener el catastro del SII, las compraventas inscritas, los avisos y la normativa en un solo lugar frente a buscar cada fuente, y sus límites.",
+  "kicker": "Data Inmobiliaria · Fuentes de datos",
+  "cover": "scraping",
+  "date": "2026-12-11",
+  "lead": "<p>Para entender una propiedad en Chile necesitas cuatro fuentes: el catastro del SII, las compraventas inscritas en los Conservadores, la oferta publicada en los portales y la normativa del plan regulador. Las cuatro son públicas. El problema es que viven en sitios distintos, con formatos distintos, y casi todas se consultan de a una propiedad.</p><p>En Just Dev It construimos <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">Data Inmobiliaria</a> para juntarlas. Esta guía compara las dos formas de trabajar, con la plataforma o fuente por fuente con portales de avisos y planillas propias: qué ganas, qué cuesta cada camino y qué no resuelve ninguna plataforma de datos.</p>",
+  "sections": [
+    {
+      "h2": "Las cuatro fuentes y qué responde cada una",
+      "html": "<p>Cada fuente responde una pregunta distinta sobre la propiedad, y ninguna alcanza sola:</p><ul><li><strong>Catastro del SII:</strong> qué es la propiedad. Rol, destino, superficie, año y material de construcción, avalúo fiscal y contribuciones.</li><li><strong>Compraventas inscritas en el Conservador:</strong> a cuánto se vendió y cuándo. El Conservador lleva el registro legal del dominio.</li><li><strong>Oferta publicada:</strong> a cuánto se ofrece hoy lo que está a la venta o en arriendo. Es precio pedido.</li><li><strong>Plan regulador:</strong> qué se puede construir en el terreno. Usos de suelo, altura, constructibilidad y densidad.</li></ul><p>Lo que une a las cuatro es el rol del SII, que identifica cada predio. Cómo se cruzan a escala lo explicamos en <a href=\"/blog/pipeline-datos-sii-conservador-bienes-raices/\">el pipeline de datos del SII y el Conservador</a>.</p>"
+    },
+    {
+      "h2": "Fuente por fuente: cómo se consigue cada dato por tu cuenta",
+      "html": "<p>Por tu cuenta, cada dato se consigue en su propio sitio y casi siempre de a una propiedad:</p><ul><li><strong>SII.</strong> Tiene consultas en línea por rol o por dirección, un <a href=\"https://www.sii.cl/preguntas_frecuentes/aval_contrib_bbrr/001_165_0614.htm\" target=\"_blank\" rel=\"noopener\">buscador de rol</a> a partir de la dirección y un <a href=\"https://www4.sii.cl/mapasui/internet/\" target=\"_blank\" rel=\"noopener\">mapa digital</a> con el avalúo y el destino de cada predio. Para una propiedad funciona bien. Para revisar una cuadra o un barrio se vuelve lento.</li><li><strong>Conservador de Bienes Raíces.</strong> Cada Conservador atiende su territorio y entrega copias de inscripciones y certificados, uno por propiedad y con costo. Para pedir la copia de dominio vigente en el de Santiago necesitas la foja, el número y el año de la última inscripción (<a href=\"https://www.conservador.cl/portal/copia_dominio_vigente\" target=\"_blank\" rel=\"noopener\">Conservador de Santiago</a>); si no los tienes, hay que buscarlos en sus índices. Sirve para el caso puntual. Para ver cincuenta ventas de un barrio no es práctico.</li><li><strong>Portales de avisos.</strong> Muestran el precio que pide cada vendedor hoy, con fotos y descripción. El precio al que se cerró la venta no aparece.</li><li><strong>Plan regulador.</strong> Cada plan tiene su ordenanza y su plano, y el formato cambia de una comuna a otra. Para leer la norma de un terreno hay que ubicarlo en el plano, encontrar su zona y buscarla en la ordenanza. El documento que vale para un proyecto es el Certificado de Informaciones Previas que emite la Dirección de Obras Municipales (<a href=\"https://www.bcn.cl/leychile/navegar?idNorma=13560\" target=\"_blank\" rel=\"noopener\">Ley General de Urbanismo y Construcciones, art. 116</a>; <a href=\"https://www.bcn.cl/leychile/navegar?idNorma=8201\" target=\"_blank\" rel=\"noopener\">Ordenanza General, art. 1.4.4</a>).</li></ul>"
+    },
+    {
+      "h2": "Precio pedido y precio de cierre: el problema de guiarse por avisos",
+      "html": "<p>Un portal de avisos muestra el precio que pide el vendedor; la compraventa inscrita muestra el precio que se pagó. Son números distintos y sirven para cosas distintas.</p><p>El precio pedido es el punto de partida de una negociación. Puede bajar varias veces antes de la venta, y una propiedad cara puede pasar meses publicada. Si calculas el valor de una zona con avisos, mides lo que esperan los vendedores; lo que paga el mercado está en las ventas inscritas. Además, un mismo inmueble puede estar publicado en varios avisos, lo que infla cualquier conteo de oferta.</p><p>Data Inmobiliaria guarda las dos cosas por separado. En el mapa eliges la capa de ventas, la de oferta o la del catastro, y cada estadística se calcula sobre una sola capa. Para cada aviso, el detalle de publicación muestra su historial de cambios: cuándo se publicó, a qué precio y cada rebaja. Así puedes ver cuánto ha bajado un aviso y compararlo con las ventas inscritas del mismo edificio.</p>"
+    },
+    {
+      "h2": "Lo que ganas al tener todo en un solo lugar",
+      "html": "<p>Lo que ganas es tiempo y contexto: la propiedad, su historia de ventas, su entorno y su norma quedan en una misma ficha, buscando por dirección o por rol. Estas son cosas que puedes comprobar en la plataforma:</p><ul><li><strong>Una ficha por propiedad</strong> con avalúo fiscal y su historia, contribuciones y cuotas pendientes, superficie, año, material, vista satelital y cada compraventa inscrita con su precio y su UF/m².</li><li><strong>La copropiedad completa:</strong> todas las unidades que comparten el mismo bien común, su distribución por destino y las ventas de todo el edificio.</li><li><strong>El mercado de la zona:</strong> cómo se ha movido el UF/m² alrededor de la propiedad y las ventas recientes, con filtros de radio, destino, superficie y período.</li><li><strong>El mapa:</strong> dibujas una zona o una isócrona, o dos zonas para compararlas, y tienes promedio, mediana, cuartiles y dispersión del UF/m².</li><li><strong>La normativa del terreno:</strong> zona del plan regulador, usos, altura, constructibilidad, ocupación de suelo y lo construido según el SII.</li><li><strong>Cobertura:</strong> 9,6 millones de roles en 346 comunas, compraventas desde 1998 y avalúos y contribuciones desde 2012.</li><li><strong>Exportar y compartir:</strong> descargas a Excel e informes que se comparten con un enlace.</li></ul><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/ficha.webp\" alt=\"Ficha de una propiedad en Las Condes en Data Inmobiliaria, con avalúo fiscal, contribuciones trimestrales, superficie construida, año de construcción, material predominante, vista satelital y la tabla de ventas históricas con fecha de inscripción, precio en UF, superficie y UF/m²\" width=\"1600\" height=\"2132\" loading=\"lazy\" decoding=\"async\" /><figcaption>Ficha de una propiedad: catastro del SII, contribuciones y ventas inscritas en una misma pantalla.</figcaption></figure>"
+    },
+    {
+      "h2": "Planillas propias: dónde se rompen",
+      "html": "<p>Una alternativa común es armar una planilla propia con avisos, certificados y datos del SII. Funciona para un análisis puntual y se rompe en lugares conocidos:</p><ul><li><strong>Queda vieja.</strong> Cada venta nueva y cada reajuste del avalúo, que el SII aplica cada semestre por IPC (<a href=\"https://www.sii.cl/ayudas/ayudas_por_servicios/2242-reajustes_exenciones-2468.html\" target=\"_blank\" rel=\"noopener\">SII</a>), hay que cargarlo a mano.</li><li><strong>Mezcla precios.</strong> En una misma columna terminan precios pedidos y precios de cierre, o montos en UF de fechas distintas junto a montos en pesos.</li><li><strong>Las superficies no calzan.</strong> El aviso dice una superficie y el catastro, otra. Si no eliges una sola fuente, el UF/m² no se puede comparar.</li><li><strong>No tiene mapa.</strong> Sin coordenadas, elegir comparables por distancia real es adivinar.</li><li><strong>Depende de quien la armó.</strong> Cuando esa persona deja el equipo, nadie sabe qué fuente manda en cada columna.</li></ul><p>Si tu equipo necesita una base propia con estas fuentes, cruzada con sus sistemas, eso lo construimos a medida con <a href=\"/servicios/data-engineering/\">ingeniería de datos</a>, el mismo trabajo que hay detrás de la plataforma.</p>"
+    },
+    {
+      "h2": "Un ejemplo: revisar un departamento antes de ofertar",
+      "html": "<p>Supón que vas a ofertar por un departamento publicado. Fuente por fuente, el trabajo es este:</p><ol><li>Buscar el rol en el SII a partir de la dirección y revisar avalúo, superficie y año.</li><li>Pedir al Conservador las inscripciones del departamento para saber cuándo y en cuánto se vendió antes.</li><li>Buscar ventas de otras unidades del edificio y de la cuadra, una por una.</li><li>Revisar avisos parecidos en portales, sabiendo que son precios pedidos.</li><li>Pasar todo a una planilla y calcular el UF/m².</li></ol><p>En Data Inmobiliaria buscas la dirección y la ficha te muestra avalúo, superficie, año y las ventas anteriores de ese departamento. La pestaña Copropiedad trae las ventas de las demás unidades del edificio, y la pestaña Mercado, las de la zona. Si buscas el aviso en el detalle de publicación, ves cuánto ha bajado su precio.</p><p>Hay un paso que no cambia: si avanzas a la compra, el estudio de títulos se hace igual, con los certificados del Conservador.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/copropiedad.webp\" alt=\"Pestaña Copropiedad de una ficha en Santiago: 988 unidades que comparten el mismo bien común, su distribución por destino y la tabla de ventas de las copropiedades con fecha de inscripción, precio en UF, superficie y UF/m²\" width=\"1600\" height=\"1651\" loading=\"lazy\" decoding=\"async\" /><figcaption>Copropiedad: todas las unidades del edificio y sus ventas inscritas.</figcaption></figure>"
+    },
+    {
+      "h2": "Lo que Data Inmobiliaria no reemplaza",
+      "html": "<p>Una plataforma de datos ordena información pública. Los documentos con valor legal y el trabajo en terreno se siguen haciendo aparte:</p><ul><li><strong>Estudio de títulos.</strong> Para saber quién es el dueño hoy y si hay hipotecas, gravámenes o prohibiciones, se piden al Conservador la copia de dominio vigente y el <a href=\"https://www.conservador.cl/portal/gp\" target=\"_blank\" rel=\"noopener\">certificado de hipotecas, gravámenes y prohibiciones</a>.</li><li><strong>Certificado de Informaciones Previas.</strong> La normativa de Data Inmobiliaria es indicativa: se elabora desde las ordenanzas locales y la cartografía de los planes reguladores y del patrimonio que publica el MINVU. Para un permiso rige el certificado de la Dirección de Obras. La cobertura cambia por comuna, y en algunas falta el plano o la ordenanza transcrita. Más detalle en <a href=\"/blog/zonificacion-plan-regulador-gis/\">la guía de zonificación del plan regulador</a>.</li><li><strong>Tasación formal.</strong> La estimación de valor es una referencia automática para propiedades habitacionales, sin valor legal.</li><li><strong>La visita.</strong> El estado, las terminaciones y el entorno inmediato no están en ningún registro.</li></ul><p>Los datos mismos también tienen límites. Las superficies son las que la municipalidad informa al SII, así que una ampliación reciente o no regularizada puede no aparecer. Las compraventas llegan con rezago, porque aparecen después de inscritas. Y los conteos de ventas se leen como un piso: puede haber operaciones que no estén en las fuentes.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/normativa.webp\" alt=\"Normativa de un terreno en Ñuñoa en Data Inmobiliaria: zona Z-4C mixta, altura máxima de 14 metros y 5 pisos, superficie construible, viviendas máximas, lo construido hoy según el SII y la tabla de normas para tasar con usos permitidos, constructibilidad, ocupación de suelo y superficie predial mínima\" width=\"1648\" height=\"1165\" loading=\"lazy\" decoding=\"async\" /><figcaption>Normativa del terreno, con el aviso de que es indicativa y no reemplaza el Certificado de Informaciones Previas.</figcaption></figure>"
+    },
+    {
+      "h2": "Cuánto cuesta cada camino",
+      "html": "<p>Fuente por fuente, el costo es tiempo y certificados: las copias del Conservador se pagan una a una, y las consultas del SII y de los portales están pensadas para revisar propiedades de a una.</p><p>Data Inmobiliaria tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA, con el chat de la plataforma y el conector para Claude, ChatGPT o Gemini. Los planes y sus precios están en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>.</p><p>Si quieres ver cómo está construida la plataforma, revisa el <a href=\"/casos/data-inmobiliaria/\">caso de Data Inmobiliaria</a>.</p>"
+    }
+  ],
+  "pullquote": "Un aviso mide lo que espera el vendedor. Una venta inscrita mide lo que pagó el comprador.",
+  "pullquote_after": 3,
+  "takeaways": [
+    "Para entender una propiedad se cruzan cuatro fuentes públicas: catastro del SII, compraventas inscritas, oferta publicada y plan regulador.",
+    "Por tu cuenta, cada fuente se consulta en su sitio y casi siempre de a una propiedad, y los certificados del Conservador tienen costo.",
+    "Los portales de avisos muestran el precio pedido; el valor de mercado se lee en las ventas inscritas.",
+    "En Data Inmobiliaria la ficha, la copropiedad, el mercado de la zona, el mapa y la normativa se consultan por dirección o rol en un mismo lugar.",
+    "La plataforma no reemplaza el estudio de títulos, el Certificado de Informaciones Previas, la tasación formal ni la visita."
+  ],
+  "faqs": [
+    [
+      "¿Dónde encuentro el precio real de venta de una propiedad en Chile?",
+      "En la inscripción de la compraventa en el Conservador de Bienes Raíces. Puedes pedir la copia al Conservador que corresponde a la comuna, o ver las compraventas inscritas por propiedad y por zona en Data Inmobiliaria."
+    ],
+    [
+      "¿Los portales de avisos muestran el precio de venta?",
+      "No. Muestran el precio que pide el vendedor, que puede bajar antes de cerrar. El precio de cierre queda en la compraventa inscrita."
+    ],
+    [
+      "¿Data Inmobiliaria reemplaza el estudio de títulos?",
+      "No. Para saber quién es el dueño hoy y si hay hipotecas, gravámenes o prohibiciones se piden los certificados al Conservador de Bienes Raíces."
+    ],
+    [
+      "¿La normativa de Data Inmobiliaria sirve para un permiso de edificación?",
+      "No. Es indicativa. Para un permiso rige el Certificado de Informaciones Previas que emite la Dirección de Obras Municipales."
+    ],
+    [
+      "¿Data Inmobiliaria es gratis?",
+      "Tiene un plan gratuito de uso personal y planes pagados para más uso y para trabajar con IA. Los planes y sus precios están publicados en datainmobiliaria.cl."
+    ]
+  ],
+  "related": [
+    "como-leer-ficha-propiedad-avaluo-fiscal-rol",
+    "cuanto-vale-mi-departamento-comparables-uf-m2",
+    "pipeline-datos-sii-conservador-bienes-raices"
+  ],
+  "dek": "Catastro, compraventas, oferta y normativa juntos, frente a consultar el SII, el Conservador y los portales por separado: ventajas que puedes comprobar y límites que conviene conocer.",
+  "tema": "datos",
+  "next": [
+    "datos",
+    "caso",
+    "cc"
+  ],
+  "modified": "2026-12-11"
+}

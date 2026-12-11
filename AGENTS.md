@@ -89,6 +89,13 @@ los `index.html` generados.
   Joaquín entregue por escrito. Si falta un dato, `[CONFIRMAR: …]` y se avisa en el PR.
 - Sin precios publicados ni plazos o SLA genéricos: el llamado es cotizar según alcance.
 - Nunca relleno, keyword stuffing, contenido duplicado ni schema con datos falsos.
+- Fuentes públicas: no se discute en el sitio el estado legal de una fuente ni de qué archivo o
+  formulario salen los datos de Data Inmobiliaria (para el origen, solo lo que dice
+  datainmobiliaria.cl). Lo que el sitio promete extraer respeta las condiciones de uso y el
+  robots.txt de la fuente: el del Diario Oficial excluye casi todas sus publicaciones (10-12-2026).
+- Artículos del blog: `_src/blog/<slug>.json`; al sumar uno, va en `ORDEN` de
+  `construir_blog.py` (sin dos portadas iguales seguidas), en `sitemap.xml` y en `llms.txt`, y se
+  corren `construir_blog.py` y `llms_full.py`. Las tablas se envuelven solas para el celular.
 
 ## Trabajo
 

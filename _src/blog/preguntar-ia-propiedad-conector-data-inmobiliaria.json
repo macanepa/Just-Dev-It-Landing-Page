@@ -1,0 +1,92 @@
+{
+  "slug": "preguntar-ia-propiedad-conector-data-inmobiliaria",
+  "title": "Pregúntale a la IA por una propiedad en Chile | Just Dev It",
+  "h1": "Cómo preguntarle a Claude, ChatGPT o Gemini por una propiedad con el conector de Data Inmobiliaria",
+  "description": "Cómo usar el conector de IA de Data Inmobiliaria para preguntarle a Claude, ChatGPT o Gemini por una propiedad en Chile, y cómo revisar cada cifra que entrega.",
+  "kicker": "Data Inmobiliaria · Conector de IA",
+  "cover": "mcp",
+  "date": "2026-12-11",
+  "lead": "<p>Con el conector de IA de Data Inmobiliaria le preguntas a Claude, ChatGPT o Gemini por una propiedad o un barrio en palabras simples, y la respuesta sale de datos oficiales: el catastro del SII y las compraventas inscritas en los Conservadores, además de la oferta publicada y la normativa.</p><p>Esta guía es para usarlo bien: qué es, cómo se conecta, qué preguntas sirven según tu trabajo y cómo revisar lo que responde. Si te interesa cómo lo construimos, eso está en <a href=\"/blog/como-construimos-conector-ia-data-inmobiliaria/\">el caso técnico del conector</a>.</p>",
+  "sections": [
+    {
+      "h2": "Qué es el conector de IA de Data Inmobiliaria",
+      "html": "<p>El conector de IA de Data Inmobiliaria es un servidor MCP que le da a tu asistente de IA acceso de solo lectura a los datos de la plataforma. MCP (Model Context Protocol) es el estándar abierto con que Claude, ChatGPT y Gemini se conectan a datos externos: el servidor ofrece herramientas y el modelo elige cuál usar para cada pregunta. Lo explicamos en <a href=\"/blog/que-es-mcp-conectar-datos-llm-seguro/\">qué es un servidor MCP</a>.</p><p>En nuestros términos, es un <a href=\"/servicios/capa-de-contexto-ia/\">Context Core</a> inmobiliario. Además de los datos, el conector le entrega al modelo un catálogo que explica qué significa cada dato y qué fuente usar para cada pregunta. Eso ayuda a que el modelo no confunda un precio de venta con un avalúo fiscal.</p><ul><li><strong>Qué datos lee:</strong> los 9,6 millones de roles del catastro del SII en las 346 comunas, las compraventas inscritas en los Conservadores desde 1998, la oferta publicada y la normativa del plan regulador.</li><li><strong>Qué no cambia:</strong> consulta esos datos sin modificarlos. Lo único tuyo que puede leer y guardar son tus zonas y favoritos de la plataforma.</li><li><strong>Qué no ve:</strong> solo accede a los datos de Data Inmobiliaria de tu plan. No ve tu correo, tus archivos ni otras cuentas, y cada consulta queda registrada en tu panel de consumo.</li></ul>"
+    },
+    {
+      "h2": "Cómo se conecta, en resumen",
+      "html": "<p>Se conecta en unos minutos con los pasos de <a href=\"https://datainmobiliaria.cl/conector-ia?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl/conector-ia</a>, que trae una pestaña para cada asistente. En resumen:</p><ol><li><strong>Necesitas dos cuentas:</strong> una de Data Inmobiliaria y una de Claude, ChatGPT o Gemini.</li><li><strong>Agregas el conector</strong> con la dirección que muestra la página: en Claude y en Gemini como conector personalizado, en ChatGPT como servidor MCP personalizado.</li><li><strong>Autorizas</strong> con tu cuenta de Data Inmobiliaria. El asistente queda conectado a tu cuenta y a tu plan.</li><li><strong>Preguntas</strong> en un chat nuevo, con el conector encendido.</li></ol><p>Si usas Gemini con una cuenta de empresa o de institución, puede que el administrador tenga que habilitar las aplicaciones personalizadas. Con una cuenta personal de Google no hace falta.</p><p>Sobre el costo: el plan gratuito trae un cupo de regalo para probar el conector, que se usa una vez y no se renueva. Para usarlo todos los días necesitas un plan pagado; los planes están en <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">datainmobiliaria.cl</a>. A diciembre de 2026, el conector funciona con Claude, ChatGPT y Gemini.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/conector.webp\" alt=\"Página del conector de IA en datainmobiliaria.cl, con el titular, el aviso de que el plan gratuito trae un cupo de regalo, los requisitos para empezar y las pestañas para conectarlo con Claude, ChatGPT o Gemini en 3 pasos\" width=\"1600\" height=\"1333\" loading=\"lazy\" decoding=\"async\" /><figcaption>La página del conector explica los pasos para cada asistente.</figcaption></figure>"
+    },
+    {
+      "h2": "Qué le puedes preguntar",
+      "html": "<p>Le puedes preguntar lo mismo que buscarías en la plataforma, en tus palabras y cruzando fuentes en una sola pregunta. El conector tiene herramientas para:</p><ul><li>Encontrar una propiedad por dirección o por rol y traer su ficha: destino, superficie, año, avalúo y contribuciones.</li><li>Revisar sus compraventas inscritas y el detalle de cada venta.</li><li>Calcular el UF/m² de una zona, compararlo entre comunas o seguir su evolución año a año.</li><li>Pedir una estimación automática de valor, que sirve como referencia y no tiene valor de tasación formal.</li><li>Leer la normativa del plan regulador de un terreno.</li><li>Marcar lo que queda a cierto tiempo de viaje desde un punto, con una isócrona.</li><li>Ver imágenes de fachada y satelitales.</li><li>Partir de las zonas y favoritos que guardaste en la plataforma.</li></ul><p>Cuando una pregunta admite varias lecturas, por ejemplo precio de venta, avalúo o precio pedido, el conector le pide al modelo proponer una interpretación antes de calcular. Si te propone algo que no querías, corrígelo en ese momento.</p><figure class=\"bp-fig\"><img src=\"/assets/images/di/v10/poligonos.webp\" alt=\"Sección Mis guardados de Data Inmobiliaria con tres polígonos guardados, Lo Barnechea, Las Condes y Vitacura, y el polígono de Lo Barnechea dibujado sobre el mapa\" width=\"1600\" height=\"1140\" loading=\"lazy\" decoding=\"async\" /><figcaption>Zonas guardadas en la plataforma. El conector puede partir de ellas.</figcaption></figure>"
+    },
+    {
+      "h2": "Preguntas útiles según tu trabajo",
+      "html": "<p>Las preguntas que mejor funcionan dicen qué propiedad o zona, qué tipo de propiedad y qué período. Algunos ejemplos por perfil, con lo que va entre corchetes reemplazado por tus datos:</p><ul><li><strong>Si eres dueño:</strong> \"¿A cuánto se vendieron los departamentos de mi edificio en los últimos tres años, en UF/m²?\" o \"¿Cuánto pago de contribuciones por el rol [rol] de [comuna]?\"</li><li><strong>Si eres corredor:</strong> \"Dame las ventas de departamentos de entre 50 y 70 m² a 10 minutos caminando de [dirección], de los últimos dos años, con la mediana y los cuartiles del UF/m².\" o \"¿A cuánto se ofrecen hoy los departamentos de esa zona y a cuánto se vendieron?\"</li><li><strong>Si inviertes:</strong> \"Compara el UF/m² de departamentos en Ñuñoa y en San Miguel año por año desde 2015.\" o \"¿En qué comunas de la Región Metropolitana subió más el UF/m² de departamentos en los últimos cinco años?\"</li><li><strong>Si eres abogado o haces estudios de títulos:</strong> \"Dame el historial de compraventas del rol [rol] de [comuna], con fecha de inscripción, foja, número y año.\" Con eso pides las copias correctas al Conservador.</li><li><strong>Si desarrollas proyectos:</strong> \"¿Qué dice el plan regulador para el terreno de [dirección]: zona, usos, altura y constructibilidad? ¿Cuánto se podría construir?\"</li><li><strong>Si tasas o analizas mercado:</strong> \"Saca la mediana, Q1 y Q3 del UF/m² de casas vendidas a 1 km de [dirección] en los últimos tres años, sin ventas atípicas, y dime cuántas ventas usaste.\"</li></ul><p>Todos los ejemplos fijan zona, tipo y período. Una pregunta abierta como \"¿cuánto vale el m² en Las Condes?\" obliga al modelo a suponer el resto.</p>"
+    },
+    {
+      "h2": "Cómo leer las respuestas: cada cifra con su fuente",
+      "html": "<p>Una buena respuesta dice de qué fuente sale cada cifra, de qué período y con cuántos datos. Si falta algo de eso, pídelo. Revisa estos puntos:</p><ul><li><strong>Qué precio es.</strong> Venta inscrita en el Conservador, avalúo fiscal del SII o precio pedido en avisos. Son tres números distintos.</li><li><strong>Cuántas ventas hay detrás.</strong> Una mediana calculada con 8 ventas vale mucho menos que una con 300.</li><li><strong>Qué zona y qué período usó.</strong> Si pediste el barrio y usó la comuna completa, la cifra cambia.</li><li><strong>Mediana o promedio.</strong> Con ventas extremas en la muestra, el promedio se mueve y la mediana casi no.</li><li><strong>En qué unidad.</strong> Los precios van en UF de la fecha de escritura, así que comparar UF/m² entre años ya descuenta la inflación.</li></ul><p>El conector está diseñado para que los números salgan de la base y el modelo solo los redacte. Aun así, el modelo puede leer mal una pregunta o resumir de más. Si una cifra te importa, pídele los roles de las ventas que usó y revísalas en la <a href=\"https://datainmobiliaria.cl/?utm_source=justdev.it&amp;utm_medium=referral&amp;utm_campaign=blog\" target=\"_blank\" rel=\"noopener\">plataforma</a>.</p>"
+    },
+    {
+      "h2": "Un ejemplo: los departamentos de Providencia entre 2000 y 2025",
+      "html": "<p>Un ejemplo que ya publicamos, respondido por el chat de Data Inmobiliaria, que consulta por este mismo conector. A la pregunta \"¿Cuánto ha subido el m² de los departamentos en Providencia desde el 2000?\", la respuesta, hecha con compraventas inscritas, fue un alza de 153% en UF/m². La mediana pasó de 29,7 UF/m² en 2000 a 75,0 UF/m² en 2025, con 323 ventas de departamentos en 2000 y 1.929 en 2025.</p><p>Leída con los puntos anteriores:</p><ul><li><strong>La fuente calza con la pregunta:</strong> son ventas inscritas en el Conservador.</li><li><strong>Está en UF/m²</strong>, así que el 153% ya descuenta la inflación del período.</li><li><strong>Usa medianas</strong>, que se mueven poco con las ventas extremas.</li><li><strong>Dice cuántas ventas hay detrás de cada año.</strong> Con 323 y 1.929 ventas, las dos medianas se apoyan en muestras grandes.</li></ul><p>Si quieres ir más allá, la pregunta siguiente es por tramo de superficie o por sector de la comuna, para ver si el alza fue pareja.</p>"
+    },
+    {
+      "h2": "Límites y cuidados",
+      "html": "<p>El conector te ahorra buscar y calcular, pero los datos siguen teniendo los mismos límites. Ten presente:</p><ul><li><strong>Una estimación no es una tasación.</strong> La estimación automática es una referencia para propiedades habitacionales, sin valor legal. Para un crédito o un trámite se necesita una tasación formal.</li><li><strong>La normativa es indicativa.</strong> Para un permiso rige el Certificado de Informaciones Previas de la Dirección de Obras Municipales.</li><li><strong>Las ventas recientes llegan con rezago</strong>, porque aparecen cuando se inscriben. Los últimos meses pueden venir incompletos.</li><li><strong>El modelo puede equivocarse.</strong> Revisa las cifras que vas a usar para decidir, sobre todo si la pregunta era ambigua.</li><li><strong>Tu plan pone el límite de uso.</strong> El cupo gratuito se usa una vez; los planes pagados permiten uso diario.</li></ul>"
+    },
+    {
+      "h2": "Conector, chat o plataforma: cuál usar",
+      "html": "<p>Usa la plataforma cuando quieras ver y elegir tú: dibujar la zona, revisar venta por venta o exportar a Excel. Usa el conector cuando quieras cruzar fuentes o hacer varias preguntas seguidas desde el asistente que ya usas en tu trabajo. Data Inmobiliaria tiene además su propio chat dentro de la plataforma, que se puede probar con la cuenta gratuita.</p><p>Si en tu empresa quieres lo mismo con tus propios datos, que Claude o ChatGPT respondan con tu ERP, tu CRM y tus documentos, es lo que hacemos con <a href=\"/servicios/capa-de-contexto-ia/\">Context Core</a>. Lo contamos en <a href=\"/blog/conectar-chatgpt-claude-datos-empresa/\">cómo conectar ChatGPT o Claude a los datos de tu empresa</a>.</p>"
+    }
+  ],
+  "pullquote": "Una buena respuesta dice de qué fuente sale cada cifra, de qué período y con cuántas ventas se calculó.",
+  "pullquote_after": 5,
+  "takeaways": [
+    "El conector de Data Inmobiliaria es un servidor MCP que le da a Claude, ChatGPT o Gemini acceso de solo lectura a los datos de la plataforma.",
+    "Se conecta en minutos desde datainmobiliaria.cl/conector-ia: el plan gratuito trae un cupo de regalo y el uso diario es con un plan pagado.",
+    "Las preguntas que mejor funcionan fijan zona, tipo de propiedad y período.",
+    "En cada respuesta revisa qué precio es, de qué fuente sale, de qué período y cuántas ventas hay detrás.",
+    "La estimación automática y la normativa son referencias: no reemplazan una tasación formal ni el Certificado de Informaciones Previas."
+  ],
+  "faqs": [
+    [
+      "¿Qué es el conector de IA de Data Inmobiliaria?",
+      "Es un servidor MCP que conecta Claude, ChatGPT o Gemini con los datos de Data Inmobiliaria: catastro del SII, compraventas inscritas, oferta publicada y normativa. Le preguntas en palabras simples y responde con esos datos."
+    ],
+    [
+      "¿Funciona con Gemini?",
+      "Sí. A diciembre de 2026 funciona con Claude, ChatGPT y Gemini. Con una cuenta de Google de empresa, el administrador puede tener que habilitar las aplicaciones personalizadas."
+    ],
+    [
+      "¿La IA puede ver mi correo o mis archivos a través del conector?",
+      "No. El conector solo da acceso a los datos de Data Inmobiliaria de tu plan, y cada consulta queda registrada en tu panel de consumo."
+    ],
+    [
+      "¿Cuánto cuesta usar el conector?",
+      "Necesitas una cuenta de Data Inmobiliaria. El plan gratuito trae un cupo de regalo para probarlo una vez; para usarlo todos los días necesitas un plan pagado."
+    ],
+    [
+      "¿Puedo usar la respuesta como tasación?",
+      "No. La estimación es una referencia automática sin valor legal. Para un crédito o un trámite necesitas una tasación formal."
+    ],
+    [
+      "¿Cómo sé si una cifra es confiable?",
+      "Pide la fuente, el período, la zona y cuántas ventas hay detrás. Si la cifra es importante, pide los roles de las ventas usadas y revísalas en la plataforma."
+    ]
+  ],
+  "related": [
+    "como-construimos-conector-ia-data-inmobiliaria",
+    "para-que-sirve-data-inmobiliaria-segun-perfil",
+    "cuanto-vale-mi-departamento-comparables-uf-m2"
+  ],
+  "dek": "Qué es el conector, cómo se conecta, qué preguntas sirven según tu trabajo y cómo revisar cada cifra que te entrega la IA.",
+  "tema": "ia",
+  "next": [
+    "cc",
+    "caso",
+    "agentes"
+  ],
+  "modified": "2026-12-11"
+}

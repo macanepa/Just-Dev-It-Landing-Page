@@ -37,8 +37,8 @@ Datos verificables:
 - Dominios de datos que trabajamos a escala (datos públicos y de mercado de Chile, generalizado):
   regulatorios y financieros de la CMF (carteras de compañías de seguros y fondos, renta fija,
   acciones, fondos mutuos, valores cuota, patrimonio y activos), catastro de propiedades del SII
-  y Conservadores de Bienes Raíces, Diario Oficial (sociedades, leyes, concesiones, información
-  judicial, derechos de agua), compras públicas (licitaciones del Estado) y datos del Coordinador
+  y Conservadores de Bienes Raíces, Diario Oficial (normas, sociedades, concesiones y derechos de agua, respetando
+  sus condiciones de reutilización y de acceso), compras públicas (licitaciones del Estado) y datos del Coordinador
   Eléctrico Nacional. También sobre las fuentes propias del cliente.
 
 ## Páginas principales
@@ -66,10 +66,18 @@ Datos verificables:
 - [Automatización para generadoras eléctricas](https://justdev.it/blog/automatizacion-generadoras-coordinador-electrico-dga/): reportería diaria al Coordinador Eléctrico Nacional (costos marginales, operación programada, RIO) vía su API oficial; el reporte al MEE de la DGA como proceso aparte.
 - [Qué es un servidor MCP y cómo conectar tus datos a un LLM de forma segura](https://justdev.it/blog/que-es-mcp-conectar-datos-llm-seguro/): MCP vs RAG vs fine-tuning, seguridad y Ley 21.719.
 - [Automatización del Poder Judicial (PJUD): carga de demandas y exhortos](https://justdev.it/blog/automatizacion-poder-judicial-pjud/): carga masiva de demandas en la Oficina Judicial Virtual, exhortos y validación por RUT, operando dentro de la sesión autenticada del estudio.
-- [Derechos de aprovechamiento de aguas: datos desde el Diario Oficial](https://justdev.it/blog/extraer-datos-dga-derechos-aprovechamiento-aguas/): extracción y monitoreo de solicitudes, regularizaciones, áreas de restricción y patentes publicadas en el Diario Oficial, para minería, energía, fondos y estudios legales.
+- [Derechos de aprovechamiento de aguas: datos desde el Diario Oficial](https://justdev.it/blog/extraer-datos-dga-derechos-aprovechamiento-aguas/): monitoreo de solicitudes, regularizaciones, áreas de restricción y patentes publicadas en el Diario Oficial, respetando sus condiciones de acceso, para minería, energía, fondos y estudios legales.
 - [Cómo cumplir la Ley 21.719 al conectar IA a tus datos](https://justdev.it/blog/cumplir-ley-21719-ia-datos-empresa/): postura técnica (solo lectura, datos en tu entorno, trazabilidad, minimización) para usar IA conforme a la ley; orientación general, no asesoría legal.
 - [Pipeline de datos a medida: SII, Conservador de Bienes Raíces y oferta de mercado](https://justdev.it/blog/pipeline-datos-sii-conservador-bienes-raices/): cruzar catastro del SII, inscripciones del CBR y la oferta publicada del mercado en un data warehouse consultable (la arquitectura detrás de Data Inmobiliaria).
 - [RAG sobre tus documentos internos: respuestas con cita a la fuente](https://justdev.it/blog/rag-documentos-internos-empresa/): asistentes que responden sobre el corpus interno citando el documento de origen; RAG vs fine-tuning vs MCP.
+- [Cómo bajar los costos marginales del Coordinador Eléctrico Nacional con Python](https://justdev.it/blog/api-coordinador-electrico-nacional-python/): qué entrega la API del SIP, cómo pedir la llave, qué endpoints de costo marginal están vigentes a diciembre de 2026 y un script en Python con paginación y reintentos.
+- [Qué tiene que informar un PMGD al Coordinador Eléctrico y cómo automatizarlo](https://justdev.it/blog/obligaciones-informacion-pmgd-coordinador/): el informe de operación mensual, las medidas a la PRMTE y lo anual, artículo por artículo, con lo que pide la guía del Coordinador para cargar el IOM y cómo armarlo con los datos de tu planta.
+- [Monitoreo de extracciones efectivas: cómo transmitir a la DGA por la API, paso a paso](https://justdev.it/blog/monitoreo-extracciones-efectivas-dga-api/): estándares y frecuencias, registro del centro de control y la API del MEE, con las reglas de reenvío que pueden bloquear tus envíos.
+- [Cómo cruzar el Registro de Compras y Ventas del SII con la cartola del banco](https://justdev.it/blog/conciliar-rcv-sii-cartola-banco/): qué es el RCV, cómo se descarga, qué llaves sirven para calzarlo con los abonos del banco y qué hacer con lo que no calza solo.
+- [Extraer datos de facturas en Chile: primero el XML del DTE, después la IA](https://justdev.it/blog/extraer-datos-facturas-xml-dte-ia/): antes de pasarle un PDF a un modelo, lee el XML que el SII ya exige: trae los datos separados y firmados. La IA queda para lo que no lo tiene.
+- [Cómo seguir las empresas nuevas de Chile con los datos abiertos del Registro de Empresas y Sociedades y el Diario Oficial](https://justdev.it/blog/registro-empresas-sociedades-diario-oficial/): qué trae cada fuente, por qué ninguna es el total por sí sola, cómo se cruzan en una serie mensual y qué límites legales tiene ese dato.
+- [Evaluación de impacto (EIPD) de un proyecto de IA según la Ley 21.719, con plantilla](https://justdev.it/blog/evaluacion-impacto-proteccion-datos-ia/): cuándo la exige la Ley 21.719, qué debe contener, qué riesgos propios de la IA revisar y una plantilla aplicada a un asistente sobre datos de clientes.
+- [Zonificación del plan regulador en GIS: dónde hay capas en Chile y cómo usarlas](https://justdev.it/blog/zonificacion-plan-regulador-gis/): capas del MINVU por API, reproyección, normas de cada zona y cruce con predios, con el Certificado de Informaciones Previas como límite.
 
 ## Data Inmobiliaria (producto propio)
 
@@ -85,6 +93,13 @@ Datos verificables:
     mercado inmobiliario que responde con datos oficiales (SII, Conservadores, portales) y dice de
     dónde salen.
 - [Caso técnico: cómo se construyó](https://justdev.it/casos/data-inmobiliaria/).
+- Guías para usar e interpretar los datos:
+  - [Cómo leer la ficha de una propiedad: rol, avalúo fiscal, calidad SII y ventas inscritas](https://justdev.it/blog/como-leer-ficha-propiedad-avaluo-fiscal-rol/): rol, avalúo fiscal, contribuciones, calidad de construcción, ventas inscritas y normativa: qué significa cada dato de la ficha y cómo usarlo.
+  - [Cómo saber cuánto vale tu departamento con comparables de venta y el UF/m² de tu zona](https://justdev.it/blog/cuanto-vale-mi-departamento-comparables-uf-m2/): comparables inscritos en el Conservador, una zona bien elegida y una lectura correcta del UF/m²: así se estima el valor de una propiedad con datos, y esto es lo que no reemplaza.
+  - [Cómo leer una compraventa inscrita en Chile: fojas, precio en UF y ventas conjuntas](https://justdev.it/blog/datos-compraventas-chile/): la inscripción en el Conservador, fojas, número y año, el precio en UF, las ventas conjuntas y el rezago, para comparar precios sin errores.
+  - [Para qué sirve Data Inmobiliaria según tu perfil: siete usos con ejemplos](https://justdev.it/blog/para-que-sirve-data-inmobiliaria-segun-perfil/): corredores, tasadores, inversionistas, propietarios, abogados, inmobiliarias, bancos y fondos: qué pregunta resuelve cada uno y con qué parte de la plataforma.
+  - [Data Inmobiliaria o buscar los datos por tu cuenta: qué ganas al tenerlos en un solo lugar](https://justdev.it/blog/datos-inmobiliarios-sii-conservador-un-solo-lugar/): catastro, compraventas, oferta y normativa juntos, frente a consultar el SII, el Conservador y los portales por separado: ventajas que puedes comprobar y límites que conviene conocer.
+  - [Cómo preguntarle a Claude, ChatGPT o Gemini por una propiedad con el conector de Data Inmobiliaria](https://justdev.it/blog/preguntar-ia-propiedad-conector-data-inmobiliaria/): qué es el conector, cómo se conecta, qué preguntas sirven según tu trabajo y cómo revisar cada cifra que te entrega la IA.
 
 ## Preguntas frecuentes
 

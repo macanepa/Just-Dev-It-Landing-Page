@@ -7,14 +7,14 @@
   "kicker": "IA · Cumplimiento",
   "cover": "compliance",
   "date": "2026-06-17",
-  "modified": "2026-12-10",
+  "modified": "2026-12-11",
   "tema": "ia",
   "next": [
     "cc",
     "agentes",
     "ia"
   ],
-  "lead": "<p>Conectar un modelo de lenguaje a los datos de tu empresa es la forma más rápida de pasar de \"tenemos datos\" a \"le preguntamos al sistema en lenguaje natural y responde\". El problema es que esa misma conexión, mal diseñada, puede exponer datos personales sin base de licitud, sacar información del entorno donde debe vivir y dejarte sin rastro de quién consultó qué. Con la <strong>Ley 21.719 de Protección de Datos Personales</strong> exigible desde el 15 de octubre de 2027 y multas que pueden llegar al 2-4% de los ingresos anuales según la infracción, improvisar esta arquitectura dejó de ser una opción.</p><p>La buena noticia: cumplir no significa renunciar a la IA. Significa diseñar la conexión con los controles correctos desde el primer día. En Just Dev It conectamos agentes de IA y servidores MCP a datos empresariales con una postura técnica clara (solo lectura, datos en tu entorno, minimización y trazabilidad), pensada para soportar el escrutinio de un sector regulado. <strong>Esto es orientación técnica general, no asesoría legal:</strong> cada caso debe validarse con tu área legal o tu DPO.</p>",
+  "lead": "<p>Conectar un modelo de lenguaje a los datos de tu empresa es la forma más rápida de pasar de \"tenemos datos\" a \"le preguntamos al sistema en lenguaje natural y responde\". El problema es que esa misma conexión, mal diseñada, puede exponer datos personales sin base de licitud, sacar información del entorno donde debe vivir y dejarte sin rastro de quién consultó qué. Con la <strong>Ley 21.719 de Protección de Datos Personales</strong> exigible desde el 15 de octubre de 2027 y multas de hasta 5.000, 10.000 o 20.000 UTM según la infracción sea leve, grave o gravísima, improvisar esta arquitectura dejó de ser una opción.</p><p>La buena noticia: cumplir no significa renunciar a la IA. Significa diseñar la conexión con los controles correctos desde el primer día. En Just Dev It conectamos agentes de IA y servidores MCP a datos empresariales con una postura técnica clara (solo lectura, datos en tu entorno, minimización y trazabilidad), pensada para soportar el escrutinio de un sector regulado. <strong>Esto es orientación técnica general, no asesoría legal:</strong> cada caso debe validarse con tu área legal o tu DPO.</p>",
   "sections": [
     {
       "h2": "El riesgo real de enchufar un LLM a tus datos",
@@ -37,10 +37,10 @@
       "html": "<p>Conviene ser claros sobre el límite de lo que la arquitectura aporta. Los controles técnicos (solo lectura, datos en tu entorno, minimización y trazabilidad) construyen las condiciones para tratar datos personales de forma responsable y demostrable. Pero la conformidad con la Ley 21.719 no es solo técnica: incluye bases de licitud, finalidades declaradas, derechos de los titulares y la mirada de tu área legal.</p><p><strong>Por eso insistimos: lo anterior es orientación técnica general y no constituye asesoría legal.</strong> Diseñamos la solución para que sea defendible y la validamos con tu área legal o tu DPO, que es quien determina las bases de tratamiento aplicables a tu caso. La tecnología no reemplaza esa validación; la habilita.</p>"
     }
   ],
-  "pullquote": "La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 2-4% de los ingresos anuales según la infracción; conectar IA a tus datos sin controles aumenta la exposición.",
+  "pullquote": "La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 20.000 UTM por infracción gravísima; conectar IA a tus datos sin controles aumenta la exposición.",
   "pullquote_after": 2,
   "takeaways": [
-    "La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 2-4% de los ingresos anuales según la infracción; conectar IA a tus datos sin controles aumenta la exposición.",
+    "La Ley 21.719 es plenamente exigible desde el 15 de octubre de 2027 y contempla multas de hasta 5.000, 10.000 o 20.000 UTM según la infracción sea leve, grave o gravísima. Si una empresa que no es de menor tamaño reincide en una infracción grave o gravísima, la multa puede llegar al 2% o al 4% de sus ingresos anuales, respectivamente.",
     "Una IA conforme se apoya en cinco controles: acceso de solo lectura y acotado vía servidor MCP, datos que permanecen en tu entorno, minimización, trazabilidad de cada consulta y proveedores empresariales que no entrenan con tus datos.",
     "El servidor MCP define exactamente qué puede leer el modelo: traduce los principios de licitud, finalidad, proporcionalidad y responsabilidad en reglas técnicas concretas.",
     "Modelos estándar como Claude o ChatGPT pueden usarse sobre datos de empresa cumpliendo la ley, siempre que la conexión esté bien diseñada y se usen planes empresariales serios.",
@@ -53,7 +53,7 @@
     ],
     [
       "¿Cuándo entra en vigencia y cuáles son las multas?",
-      "La ley rige desde el 15 de octubre de 2027: la Ley 21.855, publicada el 23 de noviembre de 2026, corrió la fecha original del 1 de diciembre de 2026. Las multas pueden ser significativas y llegar al 2-4% de los ingresos anuales de la empresa según la gravedad de la infracción. El monto exacto y su aplicación a un caso concreto dependen de criterios que debe evaluar un abogado; aquí entregamos solo el orden de magnitud para dimensionar el riesgo."
+      "La ley rige desde el 15 de octubre de 2027: la Ley 21.855, publicada el 23 de noviembre de 2026, corrió la fecha original del 1 de diciembre de 2026. Las multas máximas dependen de la gravedad (art. 35): amonestación escrita o multa de hasta 5.000 UTM para las infracciones leves, hasta 10.000 UTM para las graves y hasta 20.000 UTM para las gravísimas. Si hay reincidencia, que es haber sido sancionado dos o más veces en los últimos 30 meses, la multa puede llegar al triple. Y si quien reincide en una infracción grave o gravísima es una empresa que no es de menor tamaño, la multa puede llegar a lo que resulte mayor entre ese triple y el 2% o el 4% de sus ingresos anuales del giro del último año calendario, respectivamente. El monto exacto y su aplicación a un caso concreto dependen de criterios que debe evaluar un abogado; aquí entregamos solo los máximos que fija la ley para dimensionar el riesgo."
     ],
     [
       "¿Puedo usar Claude o ChatGPT con datos de mi empresa cumpliendo la ley?",
