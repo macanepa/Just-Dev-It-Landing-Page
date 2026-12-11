@@ -28,21 +28,23 @@
       });
     }, { passive: true });
   }
-  // Inclinación 3D sutil (.tilt) y botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
-  var fino = window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (fino) {
-    document.querySelectorAll(".tilt").forEach(function (el) {
-      var f = 0;
-      el.addEventListener("pointermove", function (e) {
-        if (f) return;
-        f = requestAnimationFrame(function () {
-          var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-          el.style.transform = "perspective(1000px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 5).toFixed(2) + "deg)";
-          f = 0;
-        });
+  // Apariciones: lo que está bajo el pliegue espera y aparece al entrar en pantalla, con su propio tiempo
+  var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!quieto && "IntersectionObserver" in window) {
+    var rvs = document.querySelectorAll(".rv, .rv-t, .sec-title");
+    var io = new IntersectionObserver(function (es) {
+      var nuevos = es.filter(function (e) { return e.isIntersecting; }).map(function (e) { return e.target; });
+      nuevos.forEach(function (el, i) {
+        el.style.setProperty("--rd", (Math.min(i, 5) * .09).toFixed(2) + "s");
+        el.classList.remove("rv-espera"); el.classList.add("rv-in"); io.unobserve(el);
       });
-      el.addEventListener("pointerleave", function () { el.style.transform = ""; });
-    });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    var alto = window.innerHeight;
+    rvs.forEach(function (el) { if (el.getBoundingClientRect().top > alto * .9) { el.classList.add("rv-espera"); io.observe(el); } });
+  }
+  // Botones magnéticos (.magnetic): solo puntero fino y sin "menos movimiento"
+  var fino = window.matchMedia("(pointer: fine)").matches && !quieto;
+  if (fino) {
     document.querySelectorAll(".magnetic").forEach(function (el) {
       el.addEventListener("pointermove", function (e) {
         var r = el.getBoundingClientRect();

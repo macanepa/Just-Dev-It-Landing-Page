@@ -16,6 +16,7 @@ const translations = {
         "pillTag": "Nuevo",
         "lead": "Construimos software a medida y la capa de contexto que conecta la IA con los datos de tu empresa. <strong>Trabajas directo con quienes lo programan.</strong>",
         "ctaSecondary": "Conoce Context Core",
+        "srcMail": "Correo",
         "cue": "Baja para sumergirte"
       },
       "trust": "Han confiado en nosotros",
@@ -26,37 +27,10 @@ const translations = {
       "demo": {
         "kicker": "Así se ve",
         "title": "Pregúntale a tu empresa, <span class=\"grad\">como a un colega</span>",
-        "sub": "Tu equipo pregunta en palabras simples desde Claude o ChatGPT. La IA consulta tus sistemas con los permisos de cada persona y responde citando la fuente."
-      },
-      "services": {
-        "ccLink": "Ver Context Core",
-        "kicker": "Qué hacemos",
-        "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
-        "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
-        "ccTag": "Servicio insignia",
-        "ccBody": "La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.",
-        "ccChip1": "Solo lectura",
-        "ccChip2": "Permisos de cada persona",
-        "ccChip3": "Cada respuesta con su fuente",
-        "swTitle": "Software a medida",
-        "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
-        "more": "Ver más",
-        "deTitle": "Ingeniería de datos",
-        "deBody": "Unificamos fuentes dispersas en una base consultable: pipelines, data warehouse y reportería.",
-        "rpa1": "Descarga el reporte del portal",
-        "rpa2": "Valida los datos",
-        "rpa3": "Carga en el sistema",
-        "rpaTitle": "Automatización RPA",
-        "rpaBody": "Robots que hacen el trabajo manual repetitivo: portales, reportería y documentos.",
-        "agQ": "¿Cómo cerró el mes la sociedad 2?",
-        "agA": "Te lo resumo con las cifras del cierre <i>[fuente: ERP]</i>",
-        "agTitle": "Agentes de IA",
-        "agBody": "Asistentes que responden con los datos de tu empresa, de solo lectura y citando la fuente.",
-        "iaF1": "Tipo: contrato",
-        "iaF2": "Vence: marzo",
-        "iaF3": "Riesgo: bajo",
-        "iaTitle": "IA aplicada",
-        "iaBody": "Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos a escala."
+        "sub": "Tu equipo pregunta en palabras simples desde Claude o ChatGPT. La IA consulta tus sistemas con los permisos de cada persona y responde citando la fuente.",
+        "s1": "Preguntas en Claude o ChatGPT, en palabras simples.",
+        "s2": "Context Core consulta tus sistemas con los permisos de cada persona.",
+        "s3": "La respuesta llega con la fuente de cada dato."
       },
       "console": {
         "bar": "Claude · conectado a tu Context Core",
@@ -72,12 +46,41 @@ const translations = {
         "c2": "[2] ERP · maestro de proveedores",
         "foot": "Solo lectura, con los permisos que cada persona ya tiene"
       },
-      "mq": {
-        "cc": "Context Core",
-        "sw": "Software a medida",
-        "de": "Ingeniería de datos",
-        "ag": "Agentes de IA",
-        "rpa": "Automatización RPA"
+      "services": {
+        "ccLink": "Ver Context Core",
+        "kicker": "Qué hacemos",
+        "title": "Software, datos e IA <span class=\"grad\">que se usan todos los días</span>",
+        "sub": "Resolvemos problemas operativos concretos, con alcance y plazo cerrados. Cada pieza conversa con los sistemas que tu empresa ya tiene.",
+        "swTitle": "Software a medida",
+        "deTitle": "Ingeniería de datos",
+        "rpaTitle": "Automatización RPA",
+        "agTitle": "Agentes de IA",
+        "iaTitle": "IA aplicada",
+        "ccBody": "La capa que conecta Claude o ChatGPT con tus documentos, datos y procesos, con los permisos que cada persona ya tiene. Tu equipo pregunta en palabras simples y cada respuesta cita su fuente.",
+        "ccChip1": "Solo lectura",
+        "ccChip2": "Permisos de cada persona",
+        "ccChip3": "Cada respuesta con su fuente",
+        "swBody": "Aplicaciones, APIs e integraciones hechas para tu proceso, no una plataforma genérica que hay que adaptar.",
+        "swC1": "Aplicaciones web",
+        "swC2": "APIs e integraciones",
+        "swC3": "Código documentado",
+        "more": "Ver más",
+        "deBody": "Unificamos fuentes dispersas en una base consultable: pipelines, data warehouse y reportería.",
+        "deC1": "Pipelines",
+        "deC2": "Data warehouse",
+        "deC3": "Reportería",
+        "rpaBody": "Robots que hacen el trabajo manual repetitivo: portales, reportería y documentos.",
+        "rpaC1": "Portales",
+        "rpaC2": "Reportes recurrentes",
+        "rpaC3": "Validación de datos",
+        "agBody": "Asistentes que responden con los datos de tu empresa, de solo lectura y citando la fuente.",
+        "agC1": "Preguntas en lenguaje natural",
+        "agC2": "Solo lectura",
+        "agC3": "Citan la fuente",
+        "iaBody": "Modelos de lenguaje en procesos reales: clasificar, extraer y resumir documentos a escala.",
+        "iaC1": "Clasificar",
+        "iaC2": "Extraer datos",
+        "iaC3": "Resumir"
       },
       "di": {
         "kicker": "Producto propio",
@@ -680,7 +683,8 @@ const translations = {
         "pillTag": "New",
         "lead": "We build custom software and the context layer that connects AI to your company's data. <strong>You work directly with the people who write the code.</strong>",
         "ctaSecondary": "Discover Context Core",
-        "cue": "Scroll to dive in"
+        "cue": "Scroll to dive in",
+        "srcMail": "Email"
       },
       "console": {
         "bar": "Claude · connected to your Context Core",
@@ -701,7 +705,6 @@ const translations = {
         "kicker": "What we do",
         "title": "Software, data and AI <span class=\"grad\">used every single day</span>",
         "sub": "We solve concrete operational problems, with fixed scope and timeline. Every piece talks to the systems your company already has.",
-        "ccTag": "Flagship service",
         "ccBody": "The layer that connects Claude or ChatGPT to your documents, data and processes, with the permissions each person already has. Your team asks in plain words and every answer cites its source.",
         "ccLink": "See Context Core",
         "swTitle": "Custom software",
@@ -709,23 +712,30 @@ const translations = {
         "more": "Learn more",
         "deTitle": "Data engineering",
         "deBody": "We unify scattered sources into one queryable base: pipelines, data warehouse and reporting.",
-        "rpa1": "Downloads the report from the portal",
-        "rpa2": "Validates the data",
-        "rpa3": "Loads it into the system",
         "rpaTitle": "RPA automation",
         "rpaBody": "Robots that take over repetitive manual work: portals, reporting and documents.",
-        "agQ": "How did entity 2 close the month?",
-        "agA": "Here is the summary with the closing figures <i>[source: ERP]</i>",
         "agTitle": "AI agents",
         "agBody": "Assistants that answer with your company's data, read-only and citing the source.",
-        "iaF1": "Type: contract",
-        "iaF2": "Expires: March",
-        "iaF3": "Risk: low",
         "iaTitle": "Applied AI",
         "iaBody": "Language models in real processes: classify, extract and summarize documents at scale.",
         "ccChip1": "Read-only",
         "ccChip2": "Each person's permissions",
-        "ccChip3": "Every answer with its source"
+        "ccChip3": "Every answer with its source",
+        "swC1": "Web applications",
+        "swC2": "APIs and integrations",
+        "swC3": "Documented code",
+        "deC1": "Pipelines",
+        "deC2": "Data warehouse",
+        "deC3": "Reporting",
+        "rpaC1": "Portals",
+        "rpaC2": "Recurring reports",
+        "rpaC3": "Data validation",
+        "agC1": "Plain-language questions",
+        "agC2": "Read-only",
+        "agC3": "They cite the source",
+        "iaC1": "Classify",
+        "iaC2": "Extract data",
+        "iaC3": "Summarize"
       },
       "di": {
         "kicker": "Our own product",
@@ -803,20 +813,16 @@ const translations = {
         "kicker": "Why Context Core",
         "text": "<span class=\"w\">Today</span> <span class=\"w\">AI</span> <span class=\"w\">is</span> <span class=\"w\">an</span> <span class=\"w\">expert</span> <span class=\"w\">who</span> <span class=\"w\">knows</span> <span class=\"w\">nothing</span> <span class=\"w\">about</span> <span class=\"w\">your</span> <span class=\"w\">company.</span> <span class=\"w\">We</span> <span class=\"g\"><span class=\"w\">give</span> <span class=\"w\">it</span> <span class=\"w\">the</span> <span class=\"w\">context:</span></span> <span class=\"w\">your</span> <span class=\"w\">data,</span> <span class=\"w\">your</span> <span class=\"w\">documents</span> <span class=\"w\">and</span> <span class=\"w\">your</span> <span class=\"w\">processes,</span> <span class=\"w\">with</span> <span class=\"w g\">the</span> <span class=\"w\">permissions</span> <span class=\"w\">each</span> <span class=\"w\">person</span> <span class=\"w\">already</span> <span class=\"w\">has.</span>"
       },
-      "mq": {
-        "cc": "Context Core",
-        "sw": "Custom software",
-        "de": "Data engineering",
-        "ag": "AI agents",
-        "rpa": "RPA automation"
-      },
       "ct": {
         "who": "You talk directly to the founding partners, <strong>Joaquín and Matías</strong>."
       },
       "demo": {
         "kicker": "What it looks like",
         "title": "Ask your company, <span class=\"grad\">like you would ask a colleague</span>",
-        "sub": "Your team asks in plain words from Claude or ChatGPT. The AI queries your systems with each person's permissions and answers citing the source."
+        "sub": "Your team asks in plain words from Claude or ChatGPT. The AI queries your systems with each person's permissions and answers citing the source.",
+        "s1": "You ask in Claude or ChatGPT, in plain words.",
+        "s2": "Context Core queries your systems with each person's permissions.",
+        "s3": "The answer comes with the source of every figure."
       }
     },
     // home5:fin

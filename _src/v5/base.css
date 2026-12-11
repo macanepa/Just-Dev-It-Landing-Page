@@ -101,8 +101,6 @@ main, footer { position: relative; z-index: 1; }
   background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(155, 97, 164, .16), transparent 60%);
 }
 .card5:hover { border-color: rgba(196, 139, 208, .32); }
-.tilt { transition: transform .5s var(--ease), border-color .3s; will-change: transform; }
-.tilt:hover { transition: transform .12s linear, border-color .3s; }
 .magnetic { transition: translate .35s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease); }
 .card5:hover::before { opacity: 1; }
 
@@ -160,12 +158,14 @@ textarea.form-input { min-height: 132px; resize: vertical; }
 }
 
 
-/* ===== Apariciones con el scroll ===== */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .rv { animation: rv linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
-    @keyframes rv { from { opacity: 0; translate: 0 34px; } to { opacity: 1; translate: none; } }
-  }
+/* ===== Apariciones: parten al entrar en pantalla y terminan solas (base.js) =====
+   Nunca dependen de la posición del scroll: si el visitante se detiene, todo queda terminado. */
+@media (prefers-reduced-motion: no-preference) {
+  .rv-espera { opacity: 0; }
+  .rv-in { animation: rv-in .9s var(--ease) var(--rd, 0s) both; }
+  .rv-in.rv-t, .sec-title.rv-in { animation: rv-t 1.15s var(--ease) var(--rd, 0s) both; }
+  @keyframes rv-in { from { opacity: 0; translate: 0 28px; } }
+  @keyframes rv-t { from { opacity: 0; filter: blur(14px); translate: 0 .22em; } }
 }
 
 /* ===== Responsivo (base) ===== */
