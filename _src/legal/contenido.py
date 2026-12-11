@@ -95,7 +95,7 @@ PAGINAS = {
         "title": "Política de cookies | Just Dev It",
         "h1": "Política de cookies",
         "desc": "Qué cookies usa justdev.it, para qué sirven, cuánto duran y cómo desactivarlas: las de Google Analytics y una preferencia de idioma.",
-        "dek": "Usamos pocas: las de Google Analytics y una preferencia de idioma. Hoy no usamos cookies de anuncios de terceros.",
+        "dek": "Usamos pocas: las de Google Analytics, con sus funciones publicitarias, y una preferencia de idioma.",
         "secciones": [
             ("Qué es una cookie", """
 <p>Una cookie es un archivo pequeño que un sitio guarda en tu navegador para recordar algo entre una visita y otra. También existen otras formas parecidas de guardar información en el navegador, como el almacenamiento local, que tratamos aquí de la misma forma.</p>"""),
@@ -109,10 +109,10 @@ PAGINAS = {
 </tbody>
 </table>
 <p>Las cookies de Google Analytics recién se activan cuando interactúas con la página o pasan unos segundos desde que carga. Las usamos para estadísticas agregadas: qué páginas se leen, desde dónde llegan las visitas y si se usan el formulario o la agenda.</p>
-<p>Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.</p>
+<p>Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados, y puede formar públicos de visitantes para anuncios. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.</p>
 <p>Si abres la agenda de reuniones, se carga Google Calendar, que puede usar sus propias cookies según la <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">política de Google</a>.</p>"""),
             ("Cookies de publicidad", """
-<p>Hoy no usamos cookies de anuncios de terceros, como las de Google Ads, LinkedIn o Meta. Si más adelante las usamos para mostrar anuncios de Just Dev It o de Data Inmobiliaria a quienes visitaron el sitio, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.</p>"""),
+<p>Hoy no usamos píxeles de anuncios de Google Ads, LinkedIn o Meta ni mostramos anuncios a quienes visitaron el sitio. Si más adelante lo hacemos, para anuncios de Just Dev It o de Data Inmobiliaria, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.</p>"""),
             ("Cómo desactivarlas", """
 <p>Puedes bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue funcionando igual sin ellas. Para dejar de enviar datos a Google Analytics en todos los sitios, puedes instalar el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a>. Para que Google no use tu actividad en anuncios personalizados, ajusta tu <a href="https://adssettings.google.com" target="_blank" rel="noopener">configuración de anuncios de Google</a>.</p>
 <p>Las usamos en base a nuestro interés legítimo en medir y mejorar el sitio. Si prefieres que no las usemos contigo, también puedes escribirnos a <a href="mailto:joaquin@justdev.it">joaquin@justdev.it</a>.</p>"""),

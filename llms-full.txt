@@ -8342,13 +8342,13 @@ Una cookie es un archivo pequeño que un sitio guarda en tu navegador para recor
 
 Las cookies de Google Analytics recién se activan cuando interactúas con la página o pasan unos segundos desde que carga. Las usamos para estadísticas agregadas: qué páginas se leen, desde dónde llegan las visitas y si se usan el formulario o la agenda.
 
-Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.
+Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados, y puede formar públicos de visitantes para anuncios. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.
 
 Si abres la agenda de reuniones, se carga Google Calendar, que puede usar sus propias cookies según la política de Google .
 
 ## Cookies de publicidad
 
-Hoy no usamos cookies de anuncios de terceros, como las de Google Ads, LinkedIn o Meta. Si más adelante las usamos para mostrar anuncios de Just Dev It o de Data Inmobiliaria a quienes visitaron el sitio, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.
+Hoy no usamos píxeles de anuncios de Google Ads, LinkedIn o Meta ni mostramos anuncios a quienes visitaron el sitio. Si más adelante lo hacemos, para anuncios de Just Dev It o de Data Inmobiliaria, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.
 
 ## Cómo desactivarlas
 
