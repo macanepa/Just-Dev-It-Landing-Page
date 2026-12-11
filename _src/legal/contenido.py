@@ -21,16 +21,16 @@ PAGINAS = {
         "dek": "Qué datos personales tratamos, para qué y cómo ejercer tus derechos, en simple.",
         "secciones": [
             ("Quién es responsable de tus datos", f"""
-<p>El responsable de los datos personales que se tratan a través de este sitio es <strong>Just Dev It SpA</strong>, RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Su representante legal es Joaquín Espíldora.</p>
+<p>El responsable de los datos personales que se tratan a través de este sitio es <strong>Just Dev It SpA</strong>, RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Sus representantes legales son Joaquín Espíldora y Matías Cánepa.</p>
 <p>Para cualquier consulta o solicitud sobre tus datos personales, escríbenos a <a href="mailto:{CORREO}">{CORREO}</a>. Es el canal que usamos para recibir y responder las solicitudes de los titulares.</p>
 <p>Esta política aplica a justdev.it y a la relación con nuestros clientes, proveedores y contactos. Data Inmobiliaria, nuestro producto, tiene su propia <a href="https://datainmobiliaria.cl/privacidad" target="_blank" rel="noopener">política de privacidad</a>.</p>"""),
             ("Qué datos tratamos y de dónde vienen", """
 <p>Tratamos solo los datos que necesitamos para cada fin:</p>
 <ul>
-<li><strong>Formulario de contacto:</strong> nombre, correo, empresa y teléfono (estos dos son opcionales) y el mensaje que escribas.</li>
+<li><strong>Formulario de contacto:</strong> nombre, correo, empresa y teléfono (estos dos son opcionales), el mensaje que escribas y si aceptas recibir novedades.</li>
 <li><strong>Agenda de reuniones:</strong> si reservas una reunión, tu nombre, tu correo y lo que agregues al reservar. La reserva la procesa Google Calendar.</li>
 <li><strong>Correo y WhatsApp:</strong> lo que nos escribas por esos medios, con tu correo o tu número.</li>
-<li><strong>Navegación del sitio:</strong> las páginas que visitas, los botones que usas (por ejemplo, enviar el formulario o abrir la agenda), el tipo de dispositivo, el navegador, la ubicación aproximada y el sitio desde el que llegaste. Lo registra Google Analytics con cookies; el detalle está en la <a href="/cookies/">política de cookies</a>.</li>
+<li><strong>Navegación del sitio:</strong> las páginas que visitas, los botones que usas (por ejemplo, enviar el formulario o abrir la agenda), el tipo de dispositivo, el navegador, la ubicación aproximada y el sitio desde el que llegaste. Lo registra Google Analytics con cookies. Google, además, puede sumar datos aproximados de edad e intereses de quienes iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados, que vemos solo agregados; el detalle está en la <a href="/cookies/">política de cookies</a>.</li>
 <li><strong>Datos técnicos de seguridad:</strong> la dirección IP y datos de la conexión, que procesa nuestro proveedor de red para entregar el sitio y protegerlo de ataques.</li>
 <li><strong>Clientes y proveedores:</strong> los datos de contacto de las personas con las que trabajamos en cada proyecto, y los que exigen los contratos y la ley tributaria.</li>
 </ul>
@@ -43,8 +43,11 @@ PAGINAS = {
 <li><strong>Cumplir obligaciones legales</strong>, como las tributarias y contables. Base: la obligación legal.</li>
 <li><strong>Medir cómo se usa el sitio y mejorarlo</strong>, con estadísticas agregadas. Base: nuestro interés legítimo en saber qué contenido sirve y qué no. Puedes oponerte, como explicamos en la política de cookies.</li>
 <li><strong>Proteger el sitio</strong> frente a ataques y abusos. Base: nuestro interés legítimo en mantenerlo seguro y disponible.</li>
+<li><strong>Enviarte novedades y ofertas de Just Dev It y de Data Inmobiliaria</strong> por correo, si lo aceptas en el formulario. A quienes ya son clientes también les podemos escribir sobre servicios parecidos a los que contrataron. Base: tu consentimiento y, con clientes, nuestro interés legítimo.</li>
+<li><strong>Medir y mejorar nuestra publicidad y nuestro contenido</strong>, con las estadísticas agregadas del sitio, incluidos los datos de edad e intereses que entrega Google. Base: nuestro interés legítimo.</li>
 </ul>
-<p>Estas bases son las que reconoce la <a href="{LEY_21719}" target="_blank" rel="noopener">Ley 21.719</a> (artículo 13 de la Ley 19.628 modificada). No usamos tus datos para enviarte publicidad sin tu consentimiento, no los vendemos y no tomamos decisiones automatizadas sobre ti ni elaboramos perfiles con efectos para ti.</p>"""),
+<p>Cada correo comercial dice quién lo envía y de qué trata, y trae cómo darte de baja. Desde que lo pides, no te escribimos más. Además, puedes oponerte en cualquier momento a que usemos tus datos para marketing, incluida la elaboración de perfiles, sin tener que dar razones.</p>
+<p>Estas bases son las que reconoce la <a href="{LEY_21719}" target="_blank" rel="noopener">Ley 21.719</a> (artículo 13 de la Ley 19.628 modificada). No vendemos tus datos y no tomamos decisiones automatizadas que produzcan efectos jurídicos para ti o te afecten de forma significativa.</p>"""),
             ("Con quién los compartimos", """
 <p>No vendemos ni cedemos tus datos. Para operar usamos proveedores que los procesan por encargo nuestro y solo para prestarnos su servicio:</p>
 <ul>
@@ -60,6 +63,7 @@ PAGINAS = {
 <p>A diciembre de 2026, la Agencia de Protección de Datos Personales todavía no ha publicado la lista de países con un nivel adecuado de protección. Cuando la publique, revisaremos esta sección.</p>"""),
             ("Cuánto tiempo los guardamos", """
 <ul>
+<li><strong>Novedades por correo:</strong> hasta que te des de baja o retires tu consentimiento.</li>
 <li><strong>Consultas que no terminan en un proyecto:</strong> hasta 24 meses desde el último contacto. Después las eliminamos.</li>
 <li><strong>Clientes y proveedores:</strong> mientras dure la relación y, después, el tiempo que exijan las leyes tributarias y contables, que en Chile suele ser de seis años.</li>
 <li><strong>Estadísticas del sitio:</strong> como máximo 14 meses en Google Analytics. Las cookies vencen a los 13 meses.</li>
@@ -73,7 +77,8 @@ PAGINAS = {
 <li><strong>Acceso:</strong> saber qué datos tuyos tratamos, para qué y de dónde vienen.</li>
 <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos.</li>
 <li><strong>Supresión:</strong> que borremos tus datos cuando ya no corresponda tratarlos.</li>
-<li><strong>Oposición:</strong> que dejemos de tratarlos para un fin, por ejemplo las estadísticas.</li>
+<li><strong>Oposición:</strong> que dejemos de tratarlos para un fin. Si se trata de marketing, incluidos los perfiles, basta con pedirlo.</li>
+<li><strong>Retirar tu consentimiento</strong>, por ejemplo para dejar de recibir novedades, en cualquier momento. Lo que hicimos antes con tu consentimiento sigue siendo válido.</li>
 <li><strong>Portabilidad:</strong> recibir tus datos en un formato estructurado y de uso común.</li>
 <li><strong>Bloqueo temporal:</strong> que suspendamos el tratamiento mientras resolvemos una solicitud de rectificación, supresión u oposición.</li>
 </ul>
@@ -89,8 +94,8 @@ PAGINAS = {
     "cookies": {
         "title": "Política de cookies | Just Dev It",
         "h1": "Política de cookies",
-        "desc": "Qué cookies usa justdev.it, para qué sirven, cuánto duran y cómo desactivarlas. Solo usamos cookies de estadística, sin publicidad.",
-        "dek": "Usamos pocas: solo las de estadística de Google Analytics y una preferencia de idioma.",
+        "desc": "Qué cookies usa justdev.it, para qué sirven, cuánto duran y cómo desactivarlas: las de Google Analytics y una preferencia de idioma.",
+        "dek": "Usamos pocas: las de Google Analytics y una preferencia de idioma. Hoy no usamos cookies de anuncios de terceros.",
         "secciones": [
             ("Qué es una cookie", """
 <p>Una cookie es un archivo pequeño que un sitio guarda en tu navegador para recordar algo entre una visita y otra. También existen otras formas parecidas de guardar información en el navegador, como el almacenamiento local, que tratamos aquí de la misma forma.</p>"""),
@@ -98,15 +103,18 @@ PAGINAS = {
 <table>
 <thead><tr><th>Nombre</th><th>De quién</th><th>Para qué</th><th>Duración</th></tr></thead>
 <tbody>
-<tr><td><code>_ga</code></td><td>Google Analytics</td><td>Distinguir visitas de forma anónima para contar usuarios y sesiones.</td><td>13 meses</td></tr>
+<tr><td><code>_ga</code></td><td>Google Analytics</td><td>Distinguir visitas para contar usuarios y sesiones.</td><td>13 meses</td></tr>
 <tr><td><code>_ga_E47YX9JYCS</code></td><td>Google Analytics</td><td>Mantener el estado de la sesión en las estadísticas del sitio.</td><td>13 meses</td></tr>
 <tr><td><code>preferredLanguage</code></td><td>Just Dev It (almacenamiento local)</td><td>Recordar el idioma, solo si lo cambias a inglés. No se envía a ningún servidor.</td><td>Hasta que lo borres</td></tr>
 </tbody>
 </table>
 <p>Las cookies de Google Analytics recién se activan cuando interactúas con la página o pasan unos segundos desde que carga. Las usamos para estadísticas agregadas: qué páginas se leen, desde dónde llegan las visitas y si se usan el formulario o la agenda.</p>
+<p>Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.</p>
 <p>Si abres la agenda de reuniones, se carga Google Calendar, que puede usar sus propias cookies según la <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">política de Google</a>.</p>"""),
+            ("Cookies de publicidad", """
+<p>Hoy no usamos cookies de anuncios de terceros, como las de Google Ads, LinkedIn o Meta. Si más adelante las usamos para mostrar anuncios de Just Dev It o de Data Inmobiliaria a quienes visitaron el sitio, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.</p>"""),
             ("Cómo desactivarlas", """
-<p>Puedes bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue funcionando igual sin ellas. Para dejar de enviar datos a Google Analytics en todos los sitios, puedes instalar el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a>.</p>
+<p>Puedes bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue funcionando igual sin ellas. Para dejar de enviar datos a Google Analytics en todos los sitios, puedes instalar el <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a>. Para que Google no use tu actividad en anuncios personalizados, ajusta tu <a href="https://adssettings.google.com" target="_blank" rel="noopener">configuración de anuncios de Google</a>.</p>
 <p>Las usamos en base a nuestro interés legítimo en medir y mejorar el sitio. Si prefieres que no las usemos contigo, también puedes escribirnos a <a href="mailto:joaquin@justdev.it">joaquin@justdev.it</a>.</p>"""),
             ("Más información", f"""
 <p>El resto de lo que hacemos con datos personales está en la <a href="/privacidad/">política de privacidad</a>. Esta es la versión {VERSION} de la política de cookies, vigente desde el {VIGENCIA_TEXTO}.</p>"""),

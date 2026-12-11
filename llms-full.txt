@@ -8221,7 +8221,7 @@ En esta página
 
 ## Quién es responsable de tus datos
 
-El responsable de los datos personales que se tratan a través de este sitio es Just Dev It SpA , RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Su representante legal es Joaquín Espíldora.
+El responsable de los datos personales que se tratan a través de este sitio es Just Dev It SpA , RUT 77.868.183-8, con domicilio en Las Condes, Santiago, Chile. Sus representantes legales son Joaquín Espíldora y Matías Cánepa.
 
 Para cualquier consulta o solicitud sobre tus datos personales, escríbenos a joaquin@justdev.it . Es el canal que usamos para recibir y responder las solicitudes de los titulares.
 
@@ -8231,10 +8231,10 @@ Esta política aplica a justdev.it y a la relación con nuestros clientes, prove
 
 Tratamos solo los datos que necesitamos para cada fin:
 
-- Formulario de contacto: nombre, correo, empresa y teléfono (estos dos son opcionales) y el mensaje que escribas.
+- Formulario de contacto: nombre, correo, empresa y teléfono (estos dos son opcionales), el mensaje que escribas y si aceptas recibir novedades.
 - Agenda de reuniones: si reservas una reunión, tu nombre, tu correo y lo que agregues al reservar. La reserva la procesa Google Calendar.
 - Correo y WhatsApp: lo que nos escribas por esos medios, con tu correo o tu número.
-- Navegación del sitio: las páginas que visitas, los botones que usas (por ejemplo, enviar el formulario o abrir la agenda), el tipo de dispositivo, el navegador, la ubicación aproximada y el sitio desde el que llegaste. Lo registra Google Analytics con cookies; el detalle está en la política de cookies .
+- Navegación del sitio: las páginas que visitas, los botones que usas (por ejemplo, enviar el formulario o abrir la agenda), el tipo de dispositivo, el navegador, la ubicación aproximada y el sitio desde el que llegaste. Lo registra Google Analytics con cookies. Google, además, puede sumar datos aproximados de edad e intereses de quienes iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados, que vemos solo agregados; el detalle está en la política de cookies .
 - Datos técnicos de seguridad: la dirección IP y datos de la conexión, que procesa nuestro proveedor de red para entregar el sitio y protegerlo de ataques.
 - Clientes y proveedores: los datos de contacto de las personas con las que trabajamos en cada proyecto, y los que exigen los contratos y la ley tributaria.
 
@@ -8249,8 +8249,12 @@ No te pedimos datos sensibles. Te pedimos que no los incluyas en el formulario.
 - Cumplir obligaciones legales , como las tributarias y contables. Base: la obligación legal.
 - Medir cómo se usa el sitio y mejorarlo , con estadísticas agregadas. Base: nuestro interés legítimo en saber qué contenido sirve y qué no. Puedes oponerte, como explicamos en la política de cookies.
 - Proteger el sitio frente a ataques y abusos. Base: nuestro interés legítimo en mantenerlo seguro y disponible.
+- Enviarte novedades y ofertas de Just Dev It y de Data Inmobiliaria por correo, si lo aceptas en el formulario. A quienes ya son clientes también les podemos escribir sobre servicios parecidos a los que contrataron. Base: tu consentimiento y, con clientes, nuestro interés legítimo.
+- Medir y mejorar nuestra publicidad y nuestro contenido , con las estadísticas agregadas del sitio, incluidos los datos de edad e intereses que entrega Google. Base: nuestro interés legítimo.
 
-Estas bases son las que reconoce la Ley 21.719 (artículo 13 de la Ley 19.628 modificada). No usamos tus datos para enviarte publicidad sin tu consentimiento, no los vendemos y no tomamos decisiones automatizadas sobre ti ni elaboramos perfiles con efectos para ti.
+Cada correo comercial dice quién lo envía y de qué trata, y trae cómo darte de baja. Desde que lo pides, no te escribimos más. Además, puedes oponerte en cualquier momento a que usemos tus datos para marketing, incluida la elaboración de perfiles, sin tener que dar razones.
+
+Estas bases son las que reconoce la Ley 21.719 (artículo 13 de la Ley 19.628 modificada). No vendemos tus datos y no tomamos decisiones automatizadas que produzcan efectos jurídicos para ti o te afecten de forma significativa.
 
 ## Con quién los compartimos
 
@@ -8272,6 +8276,7 @@ A diciembre de 2026, la Agencia de Protección de Datos Personales todavía no h
 
 ## Cuánto tiempo los guardamos
 
+- Novedades por correo: hasta que te des de baja o retires tu consentimiento.
 - Consultas que no terminan en un proyecto: hasta 24 meses desde el último contacto. Después las eliminamos.
 - Clientes y proveedores: mientras dure la relación y, después, el tiempo que exijan las leyes tributarias y contables, que en Chile suele ser de seis años.
 - Estadísticas del sitio: como máximo 14 meses en Google Analytics. Las cookies vencen a los 13 meses.
@@ -8288,7 +8293,8 @@ Puedes pedirnos, en cualquier momento:
 - Acceso: saber qué datos tuyos tratamos, para qué y de dónde vienen.
 - Rectificación: corregir datos inexactos o incompletos.
 - Supresión: que borremos tus datos cuando ya no corresponda tratarlos.
-- Oposición: que dejemos de tratarlos para un fin, por ejemplo las estadísticas.
+- Oposición: que dejemos de tratarlos para un fin. Si se trata de marketing, incluidos los perfiles, basta con pedirlo.
+- Retirar tu consentimiento , por ejemplo para dejar de recibir novedades, en cualquier momento. Lo que hicimos antes con tu consentimiento sigue siendo válido.
 - Portabilidad: recibir tus datos en un formato estructurado y de uso común.
 - Bloqueo temporal: que suspendamos el tratamiento mientras resolvemos una solicitud de rectificación, supresión u oposición.
 
@@ -8317,6 +8323,7 @@ En esta página
 
 - Qué es una cookie
 - Qué cookies usamos
+- Cookies de publicidad
 - Cómo desactivarlas
 - Más información
 
@@ -8329,17 +8336,23 @@ Una cookie es un archivo pequeño que un sitio guarda en tu navegador para recor
 ## Qué cookies usamos
 
 | Nombre | De quién | Para qué | Duración |
-| _ga | Google Analytics | Distinguir visitas de forma anónima para contar usuarios y sesiones. | 13 meses |
+| _ga | Google Analytics | Distinguir visitas para contar usuarios y sesiones. | 13 meses |
 | _ga_E47YX9JYCS | Google Analytics | Mantener el estado de la sesión en las estadísticas del sitio. | 13 meses |
 | preferredLanguage | Just Dev It (almacenamiento local) | Recordar el idioma, solo si lo cambias a inglés. No se envía a ningún servidor. | Hasta que lo borres |
 
 Las cookies de Google Analytics recién se activan cuando interactúas con la página o pasan unos segundos desde que carga. Las usamos para estadísticas agregadas: qué páginas se leen, desde dónde llegan las visitas y si se usan el formulario o la agenda.
 
+Tenemos activas las funciones publicitarias de Google Analytics (Google Signals). Con ellas, Google suma datos de edad, intereses y uso entre dispositivos de las personas que iniciaron sesión en su cuenta de Google y permitieron los anuncios personalizados. Para eso, Google puede usar también sus propias cookies, por ejemplo en el dominio doubleclick.net. Nosotros vemos esos datos solo agregados, sin identificar a nadie.
+
 Si abres la agenda de reuniones, se carga Google Calendar, que puede usar sus propias cookies según la política de Google .
+
+## Cookies de publicidad
+
+Hoy no usamos cookies de anuncios de terceros, como las de Google Ads, LinkedIn o Meta. Si más adelante las usamos para mostrar anuncios de Just Dev It o de Data Inmobiliaria a quienes visitaron el sitio, te pediremos permiso antes con un aviso en el sitio y lo indicaremos en esta página.
 
 ## Cómo desactivarlas
 
-Puedes bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue funcionando igual sin ellas. Para dejar de enviar datos a Google Analytics en todos los sitios, puedes instalar el complemento de inhabilitación de Google Analytics .
+Puedes bloquear o borrar las cookies en la configuración de tu navegador. El sitio sigue funcionando igual sin ellas. Para dejar de enviar datos a Google Analytics en todos los sitios, puedes instalar el complemento de inhabilitación de Google Analytics . Para que Google no use tu actividad en anuncios personalizados, ajusta tu configuración de anuncios de Google .
 
 Las usamos en base a nuestro interés legítimo en medir y mejorar el sitio. Si prefieres que no las usemos contigo, también puedes escribirnos a joaquin@justdev.it .
 
