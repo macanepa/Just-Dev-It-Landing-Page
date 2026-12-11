@@ -197,7 +197,9 @@
   [].forEach.call(r.querySelectorAll(".dvc-capa"),function(c){capas[c.getAttribute("data-capa")]=c});
   var quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,s=0,v=0,tm=0,ver=false,DUR=modo==="mezcla"?6400:5600,cerca=false;
   r.style.setProperty("--dur",DUR/1000+"s");
-  function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src")}}
+  // La versión liviana carga primero; en pantallas grandes, la de alta resolución la reemplaza para los zoom
+  function cargar(c){var im=c.querySelector("img[data-src]");if(im){im.src=im.getAttribute("data-src");im.removeAttribute("data-src");var hd=im.getAttribute("data-hd");
+    if(hd&&visor.clientWidth*(window.devicePixelRatio||1)>900){var h=new Image();h.onload=function(){im.src=hd};h.src=hd}}}
   function caps(){return [].slice.call(grupos[s].querySelectorAll(".dvc-cap"))}
   function encuadrar(){
     var cap=caps()[v],f=JSON.parse(cap.getAttribute("data-f")),c=capas[f[0]],img=c.querySelector("img");
