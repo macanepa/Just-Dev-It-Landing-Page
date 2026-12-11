@@ -153,8 +153,8 @@ const translations = {
         "c14d": "Conectas Claude, ChatGPT o Gemini y le preguntas por tasaciones, precios y comparables.",
         "c15t": "Cada cifra con su fuente",
         "c15d": "Responde con los datos oficiales y dice de dónde salen.",
-        "pista1": "Haz clic para recorrer con la rueda",
-        "pista2": "Rueda o flechas para avanzar · Esc para salir",
+        "pista1": "Usa la rueda para recorrer",
+        "pista2": "Rueda para avanzar o volver",
         "chatK": "Chat de Data Inmobiliaria",
         "chatQ": "¿Cuánto ha subido el m² de los departamentos en Providencia desde el 2000?",
         "chatP": "Revisando compraventas inscritas",
@@ -899,8 +899,8 @@ const translations = {
         "c14d": "Connect Claude, ChatGPT or Gemini and ask about appraisals, prices and comparables.",
         "c15t": "Every figure with its source",
         "c15d": "It answers with official data and says where it comes from.",
-        "pista1": "Click to browse with the scroll wheel",
-        "pista2": "Wheel or arrow keys to move · Esc to exit"
+        "pista1": "Use the scroll wheel to browse",
+        "pista2": "Scroll to move forward or back"
       },
       "data": {
         "kicker": "Data we master",

@@ -230,24 +230,29 @@
     clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}
   function sig(){var cs=caps();if(v+1<cs.length)mostrar(s,v+1);else mostrar((s+1)%grupos.length,0)}
   function ant(){if(v>0)mostrar(s,v-1);else{var g=(s-1+grupos.length)%grupos.length;mostrar(g,grupos[g].querySelectorAll(".dvc-cap").length-1)}}
-  // Con un clic en la imagen, la rueda (o las flechas) recorre las secciones dentro de la imagen, además del avance solo.
-  // Al llegar al primer o al último paso, la rueda vuelve a mover la página. Esc o un clic afuera lo apagan.
-  var guiado=false,acum=0,bloqueo=0,tx0=null,ty0=0;
-  function guiar(on){guiado=on;r.classList.toggle("guiado",on);acum=0}
-  visor.setAttribute("tabindex","0");visor.setAttribute("aria-label","Recorrido por Data Inmobiliaria: haz clic y usa la rueda o las flechas para avanzar");
-  visor.addEventListener("click",function(){guiar(true);visor.focus({preventScroll:true})});
-  document.addEventListener("click",function(e){if(guiado&&!visor.contains(e.target))guiar(false)});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&guiado)guiar(false)});
+  // Con el mouse sobre la imagen, la rueda recorre las secciones dentro de ella, además del avance solo.
+  // Para no atrapar a quien solo va bajando: un gesto de rueda que partió moviendo la página la sigue moviendo,
+  // la imagen tiene que verse casi entera, y en el primer o el último paso la rueda vuelve a mover la página.
+  var acum=0,bloqueo=0,ultima=0,gesto="",tx0=null,ty0=0,apagar;
+  visor.setAttribute("tabindex","0");visor.setAttribute("aria-label","Recorrido por Data Inmobiliaria: usa la rueda o las flechas para avanzar");
+  function visible(){var b=visor.getBoundingClientRect();return (Math.min(b.bottom,innerHeight)-Math.max(b.top,0))/b.height>.8}
+  function guiar(on){clearTimeout(apagar);r.classList.toggle("guiado",on);if(on)apagar=setTimeout(function(){r.classList.remove("guiado")},1400)}
   visor.addEventListener("wheel",function(e){
-    if(!guiado)return;
-    var d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX,primero=s===0&&v===0,ultimo=s===grupos.length-1&&v===caps().length-1;
-    if((d>0&&ultimo)||(d<0&&primero)){guiar(false);return}
-    e.preventDefault();var ahora=Date.now();if(ahora<bloqueo)return;
-    acum+=d;if(Math.abs(acum)<50)return;
-    (acum>0?sig:ant)();acum=0;bloqueo=ahora+650},{passive:false});
+    var ahora=Date.now(),d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+    if(ahora-ultima>300)gesto=visible()?"visor":"pagina";
+    ultima=ahora;
+    if(gesto!=="visor")return;
+    var primero=s===0&&v===0,ultimo=s===grupos.length-1&&v===caps().length-1;
+    if((d>0&&ultimo)||(d<0&&primero)){gesto="pagina";guiar(false);return}
+    e.preventDefault();guiar(true);if(ahora<bloqueo)return;
+    acum+=d;if(Math.abs(acum)<40)return;
+    (acum>0?sig:ant)();acum=0;bloqueo=ahora+550},{passive:false});
+  visor.addEventListener("pointerleave",function(){gesto="";acum=0;guiar(false)});
+  // La rueda fuera de la imagen también cuenta: si la página venía bajando, el gesto sigue siendo de la página
+  addEventListener("wheel",function(e){if(!visor.contains(e.target)){ultima=Date.now();gesto="pagina"}},{passive:true,capture:true});
   visor.addEventListener("keydown",function(e){
-    if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();guiar(true);sig()}
-    else if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();guiar(true);ant()}});
+    if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();sig()}
+    else if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();ant()}});
   // En el celular, deslizar la imagen de lado avanza o retrocede
   visor.addEventListener("touchstart",function(e){tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
   visor.addEventListener("touchend",function(e){if(tx0===null)return;var dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;
