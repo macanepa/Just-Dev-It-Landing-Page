@@ -229,6 +229,29 @@
     encuadrar();
     clearTimeout(tm);if(!quieto&&ver&&!r.classList.contains("pausa"))tm=setTimeout(sig,DUR)}
   function sig(){var cs=caps();if(v+1<cs.length)mostrar(s,v+1);else mostrar((s+1)%grupos.length,0)}
+  function ant(){if(v>0)mostrar(s,v-1);else{var g=(s-1+grupos.length)%grupos.length;mostrar(g,grupos[g].querySelectorAll(".dvc-cap").length-1)}}
+  // Con un clic en la imagen, la rueda (o las flechas) recorre las secciones dentro de la imagen, además del avance solo.
+  // Al llegar al primer o al último paso, la rueda vuelve a mover la página. Esc o un clic afuera lo apagan.
+  var guiado=false,acum=0,bloqueo=0,tx0=null,ty0=0;
+  function guiar(on){guiado=on;r.classList.toggle("guiado",on);acum=0}
+  visor.setAttribute("tabindex","0");visor.setAttribute("aria-label","Recorrido por Data Inmobiliaria: haz clic y usa la rueda o las flechas para avanzar");
+  visor.addEventListener("click",function(){guiar(true);visor.focus({preventScroll:true})});
+  document.addEventListener("click",function(e){if(guiado&&!visor.contains(e.target))guiar(false)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&guiado)guiar(false)});
+  visor.addEventListener("wheel",function(e){
+    if(!guiado)return;
+    var d=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX,primero=s===0&&v===0,ultimo=s===grupos.length-1&&v===caps().length-1;
+    if((d>0&&ultimo)||(d<0&&primero)){guiar(false);return}
+    e.preventDefault();var ahora=Date.now();if(ahora<bloqueo)return;
+    acum+=d;if(Math.abs(acum)<50)return;
+    (acum>0?sig:ant)();acum=0;bloqueo=ahora+650},{passive:false});
+  visor.addEventListener("keydown",function(e){
+    if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();guiar(true);sig()}
+    else if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();guiar(true);ant()}});
+  // En el celular, deslizar la imagen de lado avanza o retrocede
+  visor.addEventListener("touchstart",function(e){tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+  visor.addEventListener("touchend",function(e){if(tx0===null)return;var dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)(dx<0?sig:ant)();tx0=null},{passive:true});
   tabs.forEach(function(t,i){t.addEventListener("click",function(){mostrar(i,0)})});
   grupos.forEach(function(g,i){[].forEach.call(g.querySelectorAll(".dvc-cap"),function(c,j){c.addEventListener("click",function(){mostrar(i,j)})})});
   r.addEventListener("pointerenter",function(){r.classList.add("pausa");clearTimeout(tm)});
