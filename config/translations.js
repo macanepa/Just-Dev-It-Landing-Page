@@ -486,7 +486,7 @@ const translations = {
       founder2: {
         name: "Matías Cánepa G.",
         role: "CTO & Co-Fundador",
-        description: "Ingeniero Civil, Magíster en Ciencias de la Computación. Profesor Big Data UANDES. Experto en data engineering, IA aplicada y arquitectura cloud AWS/Azure."
+        description: "Ingeniero Civil, Magíster en Ciencias de la Ingeniería. Profesor Big Data UANDES. Experto en data engineering, IA aplicada y arquitectura cloud AWS/Azure."
       }
     },
 
@@ -1244,7 +1244,7 @@ const translations = {
       founder2: {
         name: "Matías Cánepa G.",
         role: "CTO & Co-Founder",
-        description: "Civil Engineer, MSc in Computer Science. Big Data Professor at UANDES. Expert in data engineering, applied AI and AWS/Azure cloud architecture."
+        description: "Civil Engineer, MSc in Engineering Sciences. Big Data Professor at UANDES. Expert in data engineering, applied AI and AWS/Azure cloud architecture."
       }
     },
 
